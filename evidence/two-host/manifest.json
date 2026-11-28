@@ -1,0 +1,15 @@
+{
+  "issuer": "did:key:z6MkkQArvQ9e6EcAHUbAtFaJxkeKtz7UdK9WcWEm2bqCU6A8",
+  "authority": {
+    "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+    "url": "https://127.0.0.1:56915"
+  },
+  "bank": {
+    "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+    "url": "https://127.0.0.3:36571"
+  },
+  "wallet": {
+    "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+    "url": "https://127.0.0.4:54377"
+  }
+}

@@ -1,0 +1,801 @@
+series,x_s,ecdf
+B3 expiry,39.374,0.01
+B3 expiry,39.958,0.02
+B3 expiry,40.053,0.03
+B3 expiry,41.154,0.04
+B3 expiry,41.289,0.05
+B3 expiry,41.293,0.06
+B3 expiry,41.343,0.07
+B3 expiry,41.428,0.08
+B3 expiry,41.517,0.09
+B3 expiry,41.873,0.1
+B3 expiry,42.269,0.11
+B3 expiry,42.353,0.12
+B3 expiry,42.587,0.13
+B3 expiry,42.803,0.14
+B3 expiry,42.956,0.15
+B3 expiry,42.969,0.16
+B3 expiry,43.008,0.17
+B3 expiry,43.043,0.18
+B3 expiry,43.086,0.19
+B3 expiry,43.158,0.2
+B3 expiry,43.163,0.21
+B3 expiry,43.171,0.22
+B3 expiry,43.197,0.23
+B3 expiry,43.221,0.24
+B3 expiry,43.272,0.25
+B3 expiry,43.295,0.26
+B3 expiry,43.348,0.27
+B3 expiry,43.4,0.28
+B3 expiry,43.407,0.29
+B3 expiry,43.541,0.3
+B3 expiry,43.589,0.31
+B3 expiry,43.623,0.32
+B3 expiry,43.665,0.33
+B3 expiry,43.717,0.34
+B3 expiry,43.731,0.35
+B3 expiry,43.745,0.36
+B3 expiry,43.765,0.37
+B3 expiry,43.767,0.38
+B3 expiry,43.774,0.39
+B3 expiry,43.831,0.4
+B3 expiry,43.85,0.41
+B3 expiry,43.871,0.42
+B3 expiry,43.882,0.43
+B3 expiry,43.986,0.44
+B3 expiry,43.991,0.45
+B3 expiry,44.041,0.46
+B3 expiry,44.068,0.47
+B3 expiry,44.087,0.48
+B3 expiry,44.107,0.49
+B3 expiry,44.207,0.5
+B3 expiry,44.219,0.51
+B3 expiry,44.234,0.52
+B3 expiry,44.249,0.53
+B3 expiry,44.265,0.54
+B3 expiry,44.265,0.55
+B3 expiry,44.296,0.56
+B3 expiry,44.308,0.57
+B3 expiry,44.318,0.58
+B3 expiry,44.324,0.59
+B3 expiry,44.327,0.6
+B3 expiry,44.38,0.61
+B3 expiry,44.395,0.62
+B3 expiry,44.405,0.63
+B3 expiry,44.447,0.64
+B3 expiry,44.505,0.65
+B3 expiry,44.576,0.66
+B3 expiry,44.591,0.67
+B3 expiry,44.606,0.68
+B3 expiry,44.649,0.69
+B3 expiry,44.656,0.7
+B3 expiry,44.666,0.71
+B3 expiry,44.679,0.72
+B3 expiry,44.691,0.73
+B3 expiry,44.724,0.74
+B3 expiry,44.728,0.75
+B3 expiry,44.741,0.76
+B3 expiry,44.746,0.77
+B3 expiry,44.755,0.78
+B3 expiry,44.759,0.79
+B3 expiry,44.778,0.8
+B3 expiry,44.784,0.81
+B3 expiry,44.786,0.82
+B3 expiry,44.796,0.83
+B3 expiry,44.802,0.84
+B3 expiry,44.804,0.85
+B3 expiry,44.814,0.86
+B3 expiry,44.818,0.87
+B3 expiry,44.819,0.88
+B3 expiry,44.821,0.89
+B3 expiry,44.832,0.9
+B3 expiry,44.901,0.91
+B3 expiry,44.918,0.92
+B3 expiry,44.918,0.93
+B3 expiry,44.919,0.94
+B3 expiry,44.933,0.95
+B3 expiry,44.949,0.96
+B3 expiry,44.964,0.97
+B3 expiry,44.967,0.98
+B3 expiry,44.974,0.99
+B3 expiry,44.985,1.0
+A-push 50% loss,0.0,0.01
+A-push 50% loss,0.0,0.02
+A-push 50% loss,0.0,0.03
+A-push 50% loss,0.0,0.04
+A-push 50% loss,0.0,0.05
+A-push 50% loss,0.0,0.06
+A-push 50% loss,0.0,0.07
+A-push 50% loss,0.0,0.08
+A-push 50% loss,0.0,0.09
+A-push 50% loss,0.0,0.1
+A-push 50% loss,0.0,0.11
+A-push 50% loss,0.0,0.12
+A-push 50% loss,0.0,0.13
+A-push 50% loss,0.0,0.14
+A-push 50% loss,0.0,0.15
+A-push 50% loss,0.0,0.16
+A-push 50% loss,0.0,0.17
+A-push 50% loss,0.0,0.18
+A-push 50% loss,0.0,0.19
+A-push 50% loss,0.0,0.2
+A-push 50% loss,0.0,0.21
+A-push 50% loss,0.0,0.22
+A-push 50% loss,0.0,0.23
+A-push 50% loss,0.0,0.24
+A-push 50% loss,0.0,0.25
+A-push 50% loss,0.0,0.26
+A-push 50% loss,0.0,0.27
+A-push 50% loss,0.0,0.28
+A-push 50% loss,0.0,0.29
+A-push 50% loss,0.0,0.3
+A-push 50% loss,0.0,0.31
+A-push 50% loss,0.0,0.32
+A-push 50% loss,0.0,0.33
+A-push 50% loss,0.0,0.34
+A-push 50% loss,0.0,0.35
+A-push 50% loss,0.0,0.36
+A-push 50% loss,0.0,0.37
+A-push 50% loss,0.0,0.38
+A-push 50% loss,0.0,0.39
+A-push 50% loss,0.0,0.4
+A-push 50% loss,0.0,0.41
+A-push 50% loss,0.0,0.42
+A-push 50% loss,0.0,0.43
+A-push 50% loss,0.0,0.44
+A-push 50% loss,0.0,0.45
+A-push 50% loss,0.0,0.46
+A-push 50% loss,0.0,0.47
+A-push 50% loss,41.976,0.48
+A-push 50% loss,42.226,0.49
+A-push 50% loss,42.414,0.5
+A-push 50% loss,42.774,0.51
+A-push 50% loss,42.913,0.52
+A-push 50% loss,42.994,0.53
+A-push 50% loss,43.384,0.54
+A-push 50% loss,43.573,0.55
+A-push 50% loss,43.659,0.56
+A-push 50% loss,43.795,0.57
+A-push 50% loss,43.865,0.58
+A-push 50% loss,43.872,0.59
+A-push 50% loss,43.928,0.6
+A-push 50% loss,44.051,0.61
+A-push 50% loss,44.074,0.62
+A-push 50% loss,44.148,0.63
+A-push 50% loss,44.152,0.64
+A-push 50% loss,44.173,0.65
+A-push 50% loss,44.227,0.66
+A-push 50% loss,44.227,0.67
+A-push 50% loss,44.251,0.68
+A-push 50% loss,44.27,0.69
+A-push 50% loss,44.273,0.7
+A-push 50% loss,44.294,0.71
+A-push 50% loss,44.301,0.72
+A-push 50% loss,44.337,0.73
+A-push 50% loss,44.368,0.74
+A-push 50% loss,44.404,0.75
+A-push 50% loss,44.425,0.76
+A-push 50% loss,44.434,0.77
+A-push 50% loss,44.521,0.78
+A-push 50% loss,44.528,0.79
+A-push 50% loss,44.572,0.8
+A-push 50% loss,44.582,0.81
+A-push 50% loss,44.618,0.82
+A-push 50% loss,44.627,0.83
+A-push 50% loss,44.706,0.84
+A-push 50% loss,44.727,0.85
+A-push 50% loss,44.756,0.86
+A-push 50% loss,44.782,0.87
+A-push 50% loss,44.785,0.88
+A-push 50% loss,44.801,0.89
+A-push 50% loss,44.803,0.9
+A-push 50% loss,44.809,0.91
+A-push 50% loss,44.828,0.92
+A-push 50% loss,44.845,0.93
+A-push 50% loss,44.865,0.94
+A-push 50% loss,44.91,0.95
+A-push 50% loss,44.923,0.96
+A-push 50% loss,44.928,0.97
+A-push 50% loss,44.947,0.98
+A-push 50% loss,44.95,0.99
+A-push 50% loss,44.993,1.0
+A-push 10% loss,0.0,0.01
+A-push 10% loss,0.0,0.02
+A-push 10% loss,0.0,0.03
+A-push 10% loss,0.0,0.04
+A-push 10% loss,0.0,0.05
+A-push 10% loss,0.0,0.06
+A-push 10% loss,0.0,0.07
+A-push 10% loss,0.0,0.08
+A-push 10% loss,0.0,0.09
+A-push 10% loss,0.0,0.1
+A-push 10% loss,0.0,0.11
+A-push 10% loss,0.0,0.12
+A-push 10% loss,0.0,0.13
+A-push 10% loss,0.0,0.14
+A-push 10% loss,0.0,0.15
+A-push 10% loss,0.0,0.16
+A-push 10% loss,0.0,0.17
+A-push 10% loss,0.0,0.18
+A-push 10% loss,0.0,0.19
+A-push 10% loss,0.0,0.2
+A-push 10% loss,0.0,0.21
+A-push 10% loss,0.0,0.22
+A-push 10% loss,0.0,0.23
+A-push 10% loss,0.0,0.24
+A-push 10% loss,0.0,0.25
+A-push 10% loss,0.0,0.26
+A-push 10% loss,0.0,0.27
+A-push 10% loss,0.0,0.28
+A-push 10% loss,0.0,0.29
+A-push 10% loss,0.0,0.3
+A-push 10% loss,0.0,0.31
+A-push 10% loss,0.0,0.32
+A-push 10% loss,0.0,0.33
+A-push 10% loss,0.0,0.34
+A-push 10% loss,0.0,0.35
+A-push 10% loss,0.0,0.36
+A-push 10% loss,0.0,0.37
+A-push 10% loss,0.0,0.38
+A-push 10% loss,0.0,0.39
+A-push 10% loss,0.0,0.4
+A-push 10% loss,0.0,0.41
+A-push 10% loss,0.0,0.42
+A-push 10% loss,0.0,0.43
+A-push 10% loss,0.0,0.44
+A-push 10% loss,0.0,0.45
+A-push 10% loss,0.0,0.46
+A-push 10% loss,0.0,0.47
+A-push 10% loss,0.0,0.48
+A-push 10% loss,0.0,0.49
+A-push 10% loss,0.0,0.5
+A-push 10% loss,0.0,0.51
+A-push 10% loss,0.0,0.52
+A-push 10% loss,0.0,0.53
+A-push 10% loss,0.0,0.54
+A-push 10% loss,0.0,0.55
+A-push 10% loss,0.0,0.56
+A-push 10% loss,0.0,0.57
+A-push 10% loss,0.0,0.58
+A-push 10% loss,0.0,0.59
+A-push 10% loss,0.0,0.6
+A-push 10% loss,0.0,0.61
+A-push 10% loss,0.0,0.62
+A-push 10% loss,0.0,0.63
+A-push 10% loss,0.0,0.64
+A-push 10% loss,0.0,0.65
+A-push 10% loss,0.0,0.66
+A-push 10% loss,0.0,0.67
+A-push 10% loss,0.0,0.68
+A-push 10% loss,0.0,0.69
+A-push 10% loss,0.0,0.7
+A-push 10% loss,0.0,0.71
+A-push 10% loss,0.0,0.72
+A-push 10% loss,0.0,0.73
+A-push 10% loss,0.0,0.74
+A-push 10% loss,0.0,0.75
+A-push 10% loss,0.0,0.76
+A-push 10% loss,0.0,0.77
+A-push 10% loss,0.0,0.78
+A-push 10% loss,0.0,0.79
+A-push 10% loss,0.0,0.8
+A-push 10% loss,0.0,0.81
+A-push 10% loss,0.0,0.82
+A-push 10% loss,0.0,0.83
+A-push 10% loss,0.0,0.84
+A-push 10% loss,0.0,0.85
+A-push 10% loss,0.0,0.86
+A-push 10% loss,0.0,0.87
+A-push 10% loss,0.0,0.88
+A-push 10% loss,0.0,0.89
+A-push 10% loss,0.0,0.9
+A-push 10% loss,0.0,0.91
+A-push 10% loss,0.0,0.92
+A-push 10% loss,0.0,0.93
+A-push 10% loss,0.0,0.94
+A-push 10% loss,42.869,0.95
+A-push 10% loss,43.461,0.96
+A-push 10% loss,43.991,0.97
+A-push 10% loss,44.007,0.98
+A-push 10% loss,44.315,0.99
+A-push 10% loss,44.484,1.0
+B5 W=5 s,0.0,0.01
+B5 W=5 s,0.0,0.02
+B5 W=5 s,0.0,0.03
+B5 W=5 s,0.0,0.04
+B5 W=5 s,0.0,0.05
+B5 W=5 s,0.0,0.06
+B5 W=5 s,0.0,0.07
+B5 W=5 s,0.0,0.08
+B5 W=5 s,0.0,0.09
+B5 W=5 s,0.0,0.1
+B5 W=5 s,0.0,0.11
+B5 W=5 s,0.0,0.12
+B5 W=5 s,0.0,0.13
+B5 W=5 s,0.0,0.14
+B5 W=5 s,0.0,0.15
+B5 W=5 s,0.0,0.16
+B5 W=5 s,0.0,0.17
+B5 W=5 s,0.0,0.18
+B5 W=5 s,0.083,0.19
+B5 W=5 s,0.123,0.2
+B5 W=5 s,0.229,0.21
+B5 W=5 s,0.463,0.22
+B5 W=5 s,0.517,0.23
+B5 W=5 s,0.696,0.24
+B5 W=5 s,0.828,0.25
+B5 W=5 s,0.99,0.26
+B5 W=5 s,1.016,0.27
+B5 W=5 s,1.052,0.28
+B5 W=5 s,1.081,0.29
+B5 W=5 s,1.459,0.3
+B5 W=5 s,1.567,0.31
+B5 W=5 s,1.741,0.32
+B5 W=5 s,1.792,0.33
+B5 W=5 s,1.795,0.34
+B5 W=5 s,1.817,0.35
+B5 W=5 s,1.873,0.36
+B5 W=5 s,1.896,0.37
+B5 W=5 s,1.923,0.38
+B5 W=5 s,1.936,0.39
+B5 W=5 s,2.042,0.4
+B5 W=5 s,2.072,0.41
+B5 W=5 s,2.097,0.42
+B5 W=5 s,2.11,0.43
+B5 W=5 s,2.127,0.44
+B5 W=5 s,2.139,0.45
+B5 W=5 s,2.194,0.46
+B5 W=5 s,2.237,0.47
+B5 W=5 s,2.238,0.48
+B5 W=5 s,2.382,0.49
+B5 W=5 s,2.424,0.5
+B5 W=5 s,2.5,0.51
+B5 W=5 s,2.503,0.52
+B5 W=5 s,2.651,0.53
+B5 W=5 s,2.684,0.54
+B5 W=5 s,2.794,0.55
+B5 W=5 s,2.795,0.56
+B5 W=5 s,2.844,0.57
+B5 W=5 s,2.881,0.58
+B5 W=5 s,2.895,0.59
+B5 W=5 s,2.901,0.6
+B5 W=5 s,2.983,0.61
+B5 W=5 s,3.008,0.62
+B5 W=5 s,3.05,0.63
+B5 W=5 s,3.079,0.64
+B5 W=5 s,3.091,0.65
+B5 W=5 s,3.336,0.66
+B5 W=5 s,3.352,0.67
+B5 W=5 s,3.382,0.68
+B5 W=5 s,3.514,0.69
+B5 W=5 s,3.555,0.7
+B5 W=5 s,3.557,0.71
+B5 W=5 s,3.651,0.72
+B5 W=5 s,3.668,0.73
+B5 W=5 s,3.683,0.74
+B5 W=5 s,3.786,0.75
+B5 W=5 s,3.839,0.76
+B5 W=5 s,3.871,0.77
+B5 W=5 s,3.881,0.78
+B5 W=5 s,3.935,0.79
+B5 W=5 s,3.954,0.8
+B5 W=5 s,4.021,0.81
+B5 W=5 s,4.076,0.82
+B5 W=5 s,4.261,0.83
+B5 W=5 s,4.265,0.84
+B5 W=5 s,4.335,0.85
+B5 W=5 s,4.379,0.86
+B5 W=5 s,4.421,0.87
+B5 W=5 s,4.459,0.88
+B5 W=5 s,4.464,0.89
+B5 W=5 s,4.466,0.9
+B5 W=5 s,4.47,0.91
+B5 W=5 s,4.479,0.92
+B5 W=5 s,4.493,0.93
+B5 W=5 s,4.498,0.94
+B5 W=5 s,4.54,0.95
+B5 W=5 s,4.603,0.96
+B5 W=5 s,4.661,0.97
+B5 W=5 s,4.754,0.98
+B5 W=5 s,4.801,0.99
+B5 W=5 s,5.558,1.0
+B4 online,0.0,0.01
+B4 online,0.0,0.02
+B4 online,0.0,0.03
+B4 online,0.0,0.04
+B4 online,0.0,0.05
+B4 online,0.0,0.06
+B4 online,0.0,0.07
+B4 online,0.0,0.08
+B4 online,0.0,0.09
+B4 online,0.0,0.1
+B4 online,0.0,0.11
+B4 online,0.0,0.12
+B4 online,0.0,0.13
+B4 online,0.0,0.14
+B4 online,0.0,0.15
+B4 online,0.0,0.16
+B4 online,0.0,0.17
+B4 online,0.0,0.18
+B4 online,0.0,0.19
+B4 online,0.0,0.2
+B4 online,0.0,0.21
+B4 online,0.0,0.22
+B4 online,0.0,0.23
+B4 online,0.0,0.24
+B4 online,0.0,0.25
+B4 online,0.0,0.26
+B4 online,0.0,0.27
+B4 online,0.0,0.28
+B4 online,0.0,0.29
+B4 online,0.0,0.3
+B4 online,0.0,0.31
+B4 online,0.0,0.32
+B4 online,0.0,0.33
+B4 online,0.0,0.34
+B4 online,0.0,0.35
+B4 online,0.0,0.36
+B4 online,0.0,0.37
+B4 online,0.0,0.38
+B4 online,0.0,0.39
+B4 online,0.0,0.4
+B4 online,0.0,0.41
+B4 online,0.0,0.42
+B4 online,0.0,0.43
+B4 online,0.0,0.44
+B4 online,0.0,0.45
+B4 online,0.0,0.46
+B4 online,0.0,0.47
+B4 online,0.0,0.48
+B4 online,0.0,0.49
+B4 online,0.0,0.5
+B4 online,0.0,0.51
+B4 online,0.0,0.52
+B4 online,0.0,0.53
+B4 online,0.0,0.54
+B4 online,0.0,0.55
+B4 online,0.0,0.56
+B4 online,0.0,0.57
+B4 online,0.0,0.58
+B4 online,0.0,0.59
+B4 online,0.0,0.6
+B4 online,0.0,0.61
+B4 online,0.0,0.62
+B4 online,0.0,0.63
+B4 online,0.0,0.64
+B4 online,0.0,0.65
+B4 online,0.0,0.66
+B4 online,0.0,0.67
+B4 online,0.0,0.68
+B4 online,0.0,0.69
+B4 online,0.0,0.7
+B4 online,0.0,0.71
+B4 online,0.0,0.72
+B4 online,0.0,0.73
+B4 online,0.0,0.74
+B4 online,0.0,0.75
+B4 online,0.0,0.76
+B4 online,0.0,0.77
+B4 online,0.0,0.78
+B4 online,0.0,0.79
+B4 online,0.0,0.8
+B4 online,0.0,0.81
+B4 online,0.0,0.82
+B4 online,0.0,0.83
+B4 online,0.0,0.84
+B4 online,0.0,0.85
+B4 online,0.0,0.86
+B4 online,0.0,0.87
+B4 online,0.0,0.88
+B4 online,0.0,0.89
+B4 online,0.0,0.9
+B4 online,0.0,0.91
+B4 online,0.0,0.92
+B4 online,0.0,0.93
+B4 online,0.0,0.94
+B4 online,0.0,0.95
+B4 online,0.0,0.96
+B4 online,0.0,0.97
+B4 online,0.0,0.98
+B4 online,0.0,0.99
+B4 online,0.0,1.0
+Tether Δv=30 s,0.0,0.01
+Tether Δv=30 s,0.0,0.02
+Tether Δv=30 s,0.0,0.03
+Tether Δv=30 s,18.601,0.04
+Tether Δv=30 s,19.112,0.05
+Tether Δv=30 s,19.242,0.06
+Tether Δv=30 s,19.346,0.07
+Tether Δv=30 s,19.471,0.08
+Tether Δv=30 s,19.476,0.09
+Tether Δv=30 s,20.503,0.1
+Tether Δv=30 s,20.718,0.11
+Tether Δv=30 s,20.907,0.12
+Tether Δv=30 s,21.041,0.13
+Tether Δv=30 s,21.78,0.14
+Tether Δv=30 s,21.973,0.15
+Tether Δv=30 s,22.559,0.16
+Tether Δv=30 s,22.593,0.17
+Tether Δv=30 s,22.71,0.18
+Tether Δv=30 s,22.875,0.19
+Tether Δv=30 s,23.146,0.2
+Tether Δv=30 s,23.246,0.21
+Tether Δv=30 s,23.313,0.22
+Tether Δv=30 s,24.52,0.23
+Tether Δv=30 s,24.612,0.24
+Tether Δv=30 s,25.043,0.25
+Tether Δv=30 s,25.077,0.26
+Tether Δv=30 s,25.231,0.27
+Tether Δv=30 s,25.349,0.28
+Tether Δv=30 s,25.51,0.29
+Tether Δv=30 s,25.578,0.3
+Tether Δv=30 s,25.757,0.31
+Tether Δv=30 s,25.866,0.32
+Tether Δv=30 s,26.038,0.33
+Tether Δv=30 s,26.09,0.34
+Tether Δv=30 s,26.173,0.35
+Tether Δv=30 s,26.513,0.36
+Tether Δv=30 s,26.549,0.37
+Tether Δv=30 s,26.904,0.38
+Tether Δv=30 s,27.14,0.39
+Tether Δv=30 s,27.314,0.4
+Tether Δv=30 s,27.579,0.41
+Tether Δv=30 s,27.819,0.42
+Tether Δv=30 s,27.822,0.43
+Tether Δv=30 s,27.94,0.44
+Tether Δv=30 s,28.15,0.45
+Tether Δv=30 s,28.204,0.46
+Tether Δv=30 s,28.259,0.47
+Tether Δv=30 s,28.271,0.48
+Tether Δv=30 s,28.274,0.49
+Tether Δv=30 s,28.286,0.5
+Tether Δv=30 s,28.312,0.51
+Tether Δv=30 s,28.374,0.52
+Tether Δv=30 s,28.4,0.53
+Tether Δv=30 s,28.451,0.54
+Tether Δv=30 s,28.548,0.55
+Tether Δv=30 s,28.558,0.56
+Tether Δv=30 s,28.603,0.57
+Tether Δv=30 s,28.739,0.58
+Tether Δv=30 s,28.75,0.59
+Tether Δv=30 s,28.9,0.6
+Tether Δv=30 s,28.921,0.61
+Tether Δv=30 s,28.932,0.62
+Tether Δv=30 s,29.012,0.63
+Tether Δv=30 s,29.123,0.64
+Tether Δv=30 s,29.141,0.65
+Tether Δv=30 s,29.145,0.66
+Tether Δv=30 s,29.159,0.67
+Tether Δv=30 s,29.183,0.68
+Tether Δv=30 s,29.246,0.69
+Tether Δv=30 s,29.266,0.7
+Tether Δv=30 s,29.275,0.71
+Tether Δv=30 s,29.331,0.72
+Tether Δv=30 s,29.334,0.73
+Tether Δv=30 s,29.341,0.74
+Tether Δv=30 s,29.346,0.75
+Tether Δv=30 s,29.387,0.76
+Tether Δv=30 s,29.423,0.77
+Tether Δv=30 s,29.433,0.78
+Tether Δv=30 s,29.488,0.79
+Tether Δv=30 s,29.503,0.8
+Tether Δv=30 s,29.545,0.81
+Tether Δv=30 s,29.558,0.82
+Tether Δv=30 s,29.614,0.83
+Tether Δv=30 s,29.738,0.84
+Tether Δv=30 s,29.769,0.85
+Tether Δv=30 s,29.798,0.86
+Tether Δv=30 s,29.811,0.87
+Tether Δv=30 s,29.827,0.88
+Tether Δv=30 s,29.876,0.89
+Tether Δv=30 s,29.929,0.9
+Tether Δv=30 s,29.956,0.91
+Tether Δv=30 s,30.006,0.92
+Tether Δv=30 s,30.048,0.93
+Tether Δv=30 s,30.061,0.94
+Tether Δv=30 s,30.115,0.95
+Tether Δv=30 s,30.129,0.96
+Tether Δv=30 s,30.154,0.97
+Tether Δv=30 s,30.186,0.98
+Tether Δv=30 s,30.279,0.99
+Tether Δv=30 s,30.546,1.0
+Tether Δv=5 s,0.0,0.01
+Tether Δv=5 s,0.0,0.02
+Tether Δv=5 s,0.0,0.03
+Tether Δv=5 s,0.0,0.04
+Tether Δv=5 s,0.0,0.05
+Tether Δv=5 s,0.0,0.06
+Tether Δv=5 s,0.0,0.07
+Tether Δv=5 s,0.0,0.08
+Tether Δv=5 s,0.0,0.09
+Tether Δv=5 s,0.0,0.1
+Tether Δv=5 s,0.0,0.11
+Tether Δv=5 s,0.0,0.12
+Tether Δv=5 s,0.0,0.13
+Tether Δv=5 s,0.001,0.14
+Tether Δv=5 s,0.167,0.15
+Tether Δv=5 s,0.22,0.16
+Tether Δv=5 s,0.295,0.17
+Tether Δv=5 s,0.382,0.18
+Tether Δv=5 s,0.413,0.19
+Tether Δv=5 s,0.465,0.2
+Tether Δv=5 s,0.509,0.21
+Tether Δv=5 s,1.024,0.22
+Tether Δv=5 s,1.243,0.23
+Tether Δv=5 s,1.269,0.24
+Tether Δv=5 s,1.308,0.25
+Tether Δv=5 s,1.4,0.26
+Tether Δv=5 s,1.401,0.27
+Tether Δv=5 s,1.402,0.28
+Tether Δv=5 s,1.426,0.29
+Tether Δv=5 s,1.497,0.3
+Tether Δv=5 s,1.654,0.31
+Tether Δv=5 s,1.668,0.32
+Tether Δv=5 s,1.783,0.33
+Tether Δv=5 s,1.792,0.34
+Tether Δv=5 s,1.861,0.35
+Tether Δv=5 s,1.866,0.36
+Tether Δv=5 s,1.87,0.37
+Tether Δv=5 s,1.951,0.38
+Tether Δv=5 s,2.11,0.39
+Tether Δv=5 s,2.17,0.4
+Tether Δv=5 s,2.188,0.41
+Tether Δv=5 s,2.205,0.42
+Tether Δv=5 s,2.337,0.43
+Tether Δv=5 s,2.678,0.44
+Tether Δv=5 s,2.682,0.45
+Tether Δv=5 s,2.688,0.46
+Tether Δv=5 s,2.8,0.47
+Tether Δv=5 s,2.915,0.48
+Tether Δv=5 s,2.946,0.49
+Tether Δv=5 s,2.95,0.5
+Tether Δv=5 s,3.025,0.51
+Tether Δv=5 s,3.026,0.52
+Tether Δv=5 s,3.029,0.53
+Tether Δv=5 s,3.043,0.54
+Tether Δv=5 s,3.076,0.55
+Tether Δv=5 s,3.129,0.56
+Tether Δv=5 s,3.193,0.57
+Tether Δv=5 s,3.216,0.58
+Tether Δv=5 s,3.315,0.59
+Tether Δv=5 s,3.324,0.6
+Tether Δv=5 s,3.376,0.61
+Tether Δv=5 s,3.381,0.62
+Tether Δv=5 s,3.398,0.63
+Tether Δv=5 s,3.429,0.64
+Tether Δv=5 s,3.494,0.65
+Tether Δv=5 s,3.498,0.66
+Tether Δv=5 s,3.514,0.67
+Tether Δv=5 s,3.584,0.68
+Tether Δv=5 s,3.635,0.69
+Tether Δv=5 s,3.679,0.7
+Tether Δv=5 s,3.853,0.71
+Tether Δv=5 s,3.924,0.72
+Tether Δv=5 s,3.946,0.73
+Tether Δv=5 s,4.003,0.74
+Tether Δv=5 s,4.012,0.75
+Tether Δv=5 s,4.057,0.76
+Tether Δv=5 s,4.063,0.77
+Tether Δv=5 s,4.067,0.78
+Tether Δv=5 s,4.137,0.79
+Tether Δv=5 s,4.192,0.8
+Tether Δv=5 s,4.235,0.81
+Tether Δv=5 s,4.293,0.82
+Tether Δv=5 s,4.351,0.83
+Tether Δv=5 s,4.4,0.84
+Tether Δv=5 s,4.411,0.85
+Tether Δv=5 s,4.511,0.86
+Tether Δv=5 s,4.588,0.87
+Tether Δv=5 s,4.646,0.88
+Tether Δv=5 s,4.976,0.89
+Tether Δv=5 s,4.98,0.9
+Tether Δv=5 s,5.068,0.91
+Tether Δv=5 s,5.113,0.92
+Tether Δv=5 s,5.129,0.93
+Tether Δv=5 s,5.141,0.94
+Tether Δv=5 s,5.187,0.95
+Tether Δv=5 s,5.209,0.96
+Tether Δv=5 s,5.368,0.97
+Tether Δv=5 s,5.41,0.98
+Tether Δv=5 s,5.625,0.99
+Tether Δv=5 s,5.896,1.0
+Tether Δv=1 s,0.0,0.01
+Tether Δv=1 s,0.0,0.02
+Tether Δv=1 s,0.0,0.03
+Tether Δv=1 s,0.0,0.04
+Tether Δv=1 s,0.0,0.05
+Tether Δv=1 s,0.0,0.06
+Tether Δv=1 s,0.0,0.07
+Tether Δv=1 s,0.0,0.08
+Tether Δv=1 s,0.0,0.09
+Tether Δv=1 s,0.0,0.1
+Tether Δv=1 s,0.0,0.11
+Tether Δv=1 s,0.0,0.12
+Tether Δv=1 s,0.0,0.13
+Tether Δv=1 s,0.0,0.14
+Tether Δv=1 s,0.0,0.15
+Tether Δv=1 s,0.0,0.16
+Tether Δv=1 s,0.0,0.17
+Tether Δv=1 s,0.0,0.18
+Tether Δv=1 s,0.0,0.19
+Tether Δv=1 s,0.0,0.2
+Tether Δv=1 s,0.0,0.21
+Tether Δv=1 s,0.0,0.22
+Tether Δv=1 s,0.0,0.23
+Tether Δv=1 s,0.0,0.24
+Tether Δv=1 s,0.0,0.25
+Tether Δv=1 s,0.0,0.26
+Tether Δv=1 s,0.0,0.27
+Tether Δv=1 s,0.0,0.28
+Tether Δv=1 s,0.0,0.29
+Tether Δv=1 s,0.0,0.3
+Tether Δv=1 s,0.0,0.31
+Tether Δv=1 s,0.0,0.32
+Tether Δv=1 s,0.0,0.33
+Tether Δv=1 s,0.0,0.34
+Tether Δv=1 s,0.0,0.35
+Tether Δv=1 s,0.0,0.36
+Tether Δv=1 s,0.0,0.37
+Tether Δv=1 s,0.0,0.38
+Tether Δv=1 s,0.0,0.39
+Tether Δv=1 s,0.0,0.4
+Tether Δv=1 s,0.0,0.41
+Tether Δv=1 s,0.0,0.42
+Tether Δv=1 s,0.0,0.43
+Tether Δv=1 s,0.0,0.44
+Tether Δv=1 s,0.0,0.45
+Tether Δv=1 s,0.0,0.46
+Tether Δv=1 s,0.0,0.47
+Tether Δv=1 s,0.0,0.48
+Tether Δv=1 s,0.0,0.49
+Tether Δv=1 s,0.0,0.5
+Tether Δv=1 s,0.0,0.51
+Tether Δv=1 s,0.0,0.52
+Tether Δv=1 s,0.0,0.53
+Tether Δv=1 s,0.0,0.54
+Tether Δv=1 s,0.0,0.55
+Tether Δv=1 s,0.0,0.56
+Tether Δv=1 s,0.0,0.57
+Tether Δv=1 s,0.0,0.58
+Tether Δv=1 s,0.0,0.59
+Tether Δv=1 s,0.0,0.6
+Tether Δv=1 s,0.0,0.61
+Tether Δv=1 s,0.0,0.62
+Tether Δv=1 s,0.0,0.63
+Tether Δv=1 s,0.0,0.64
+Tether Δv=1 s,0.0,0.65
+Tether Δv=1 s,0.0,0.66
+Tether Δv=1 s,0.0,0.67
+Tether Δv=1 s,0.0,0.68
+Tether Δv=1 s,0.0,0.69
+Tether Δv=1 s,0.0,0.7
+Tether Δv=1 s,0.0,0.71
+Tether Δv=1 s,0.049,0.72
+Tether Δv=1 s,0.057,0.73
+Tether Δv=1 s,0.065,0.74
+Tether Δv=1 s,0.156,0.75
+Tether Δv=1 s,0.214,0.76
+Tether Δv=1 s,0.233,0.77
+Tether Δv=1 s,0.273,0.78
+Tether Δv=1 s,0.33,0.79
+Tether Δv=1 s,0.359,0.8
+Tether Δv=1 s,0.382,0.81
+Tether Δv=1 s,0.394,0.82
+Tether Δv=1 s,0.402,0.83
+Tether Δv=1 s,0.446,0.84
+Tether Δv=1 s,0.448,0.85
+Tether Δv=1 s,0.476,0.86
+Tether Δv=1 s,0.557,0.87
+Tether Δv=1 s,0.572,0.88
+Tether Δv=1 s,0.741,0.89
+Tether Δv=1 s,0.766,0.9
+Tether Δv=1 s,0.83,0.91
+Tether Δv=1 s,0.871,0.92
+Tether Δv=1 s,0.885,0.93
+Tether Δv=1 s,0.912,0.94
+Tether Δv=1 s,1.037,0.95
+Tether Δv=1 s,1.058,0.96
+Tether Δv=1 s,1.23,0.97
+Tether Δv=1 s,1.301,0.98
+Tether Δv=1 s,1.453,0.99
+Tether Δv=1 s,1.471,1.0

@@ -1,0 +1,26 @@
+version: 1
+name: Revocation after the freshness window
+workflow: tools
+protocol: nlip
+user: Bob
+purpose: hr.offboarding.case-73
+duration_seconds: 60
+freshness_seconds: 5
+max_uses: 5
+agents:
+  - {id: service, name: Service agent}
+  - {id: ops, name: Operations agent}
+scope:
+  - {action: ad.disable, resource: "ad:user/*"}
+resources:
+  "ad:user/alice": {enabled: true}
+  "ad:user/bob": {enabled: true}
+  "ad:user/charlie": {enabled: true}
+tools:
+  - {name: disable, action: ad.disable, operation: disable}
+steps:
+  - {type: call, tool: disable, resource: "ad:user/alice"}
+  - {type: revoke, target: delegate}
+  - {type: call, tool: disable, resource: "ad:user/bob"}
+  - {type: advance, seconds: 7}
+  - {type: call, tool: disable, resource: "ad:user/charlie"}

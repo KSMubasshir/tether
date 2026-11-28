@@ -1,0 +1,33 @@
+version: 1
+name: Project documents with read-only delegated authority
+workflow: tools
+protocol: nlip
+user: Project owner
+purpose: project.review.release-7
+duration_seconds: 3600
+freshness_seconds: 5
+max_uses: 4
+agents:
+  - {id: coordinator, name: Project assistant}
+  - id: reviewer
+    name: Review agent
+    scope:
+      - {action: document.read, resource: "doc:project/*"}
+scope:
+  - {action: "document.*", resource: "doc:project/*"}
+resources:
+  "doc:project/plan": {value: Synthetic release plan}
+  "doc:project/notes": {value: Synthetic meeting notes}
+  "doc:finance/payroll": {value: Synthetic restricted payroll}
+tools:
+  - {name: read, action: document.read, operation: read}
+  - {name: write, action: document.write, operation: write}
+  - {name: delete, action: document.delete, operation: delete}
+steps:
+  - {type: call, tool: read, resource: "doc:project/plan"}
+  - {type: call, tool: read, resource: "doc:finance/payroll"}
+  - type: call
+    tool: write
+    resource: "doc:project/notes"
+    params: {value: Unauthorized replacement}
+  - {type: call, tool: delete, resource: "doc:project/plan"}

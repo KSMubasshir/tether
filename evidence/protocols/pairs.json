@@ -1,0 +1,42 @@
+[
+  {
+    "case": "authorized",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "outside_scope",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "expired",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "revoked",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "replay",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "tampered_request",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "tampered_context",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "wrong_recipient",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "local_policy",
+    "same_resource_outcomes": true
+  },
+  {
+    "case": "audit_tamper",
+    "same_resource_outcomes": true
+  }
+]

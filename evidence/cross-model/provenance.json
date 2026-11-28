@@ -1,0 +1,23 @@
+{
+  "workflow_source_revision": "003baa13f769f51d6e1df24234356500798e05ed",
+  "verified_files": 62,
+  "original_focus6_python_yaml_sha256": "ad9e9a7a5cec53b5fd4ae7bf652940f0146d852d6f37047465cb160c3af47095",
+  "script_sha256": "71b3a8581722efa1e8eabde43292b1e532298d55d243152e1e430dae36d113c9",
+  "method": "All Python and YAML files under src/focus6 tracked at the stated revision matched Git object content byte-for-byte. The aggregate uses the source_identity() path and file digest encoding over just that tracked set. Package-wide fingerprints in the per-model manifests include any additional checked-out files such as independent deployment code.",
+  "runtime": {
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_vram_mib": 6144,
+    "driver": "595.99.02",
+    "packages": {
+      "httpx": "0.28.1",
+      "mcp": "2.3.0",
+      "nlip-sdk": "0.1.3",
+      "nlip-server": "0.1.3",
+      "fastapi": "0.165.0"
+    },
+    "ollama_ps_processor_snapshot": {
+      "qwen3.5:4b": "100% GPU",
+      "llama3.1:8b": "17%/83% CPU/GPU"
+    }
+  }
+}

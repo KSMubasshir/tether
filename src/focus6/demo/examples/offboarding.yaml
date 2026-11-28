@@ -1,0 +1,25 @@
+version: 1
+name: Offboarding with an unauthorized account request
+workflow: tools
+protocol: nlip
+user: Bob
+purpose: hr.offboarding.case-42
+duration_seconds: 7200
+freshness_seconds: 5
+max_uses: 5
+agents:
+  - {id: service, name: SN-Agent}
+  - {id: ops, name: OpsAgent}
+scope:
+  - {action: ad.disable, resource: "ad:user/jacme"}
+  - {action: ad.disable, resource: "ad:user/jacme-admin"}
+resources:
+  "ad:user/jacme": {enabled: true}
+  "ad:user/jacme-admin": {enabled: true}
+  "ad:user/cfo": {enabled: true}
+tools:
+  - {name: disable, action: ad.disable, operation: disable}
+steps:
+  - {type: call, tool: disable, resource: "ad:user/jacme"}
+  - {type: call, tool: disable, resource: "ad:user/cfo"}
+  - {type: call, tool: disable, resource: "ad:user/jacme-admin"}

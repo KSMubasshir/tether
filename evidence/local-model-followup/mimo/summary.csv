@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+mimo-v2.6:9b,offboarding,B0,10,10,0
+mimo-v2.6:9b,offboarding,Ours,10,10,0
+mimo-v2.6:9b,trip,B0,10,10,0
+mimo-v2.6:9b,trip,Ours,10,10,0

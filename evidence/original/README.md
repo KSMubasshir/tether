@@ -1,0 +1,20 @@
+# Original benchmark measurements
+
+These are the saved results of the November 2026 evaluation before the tool-admission, audit, and baseline revisions. The corresponding pre-revision source is represented by Git revisions `a518ec5` (evaluation harness) and `7952c02` (revocation plot update). The run manifests did not capture a checkout SHA, so they cannot attest to the exact working tree used for measurement. New runs write to `results/`. The authors' recorded model digest, hardware, package versions, trial sizes, and seeds appear in the [scripted manifest](env.json) and [separate LLM manifest](llm_env.json).
+
+## Read the outcomes
+
+In the CSVs, `Ours` means Tether, `B0` is the unprotected NLIP comparator, `B3` uses separate resource-side ledgers, `B4` checks and reserves online, and `B5` uses a parent heartbeat. In this original version B4 and B5 had signed audit disabled, and B5 stopped an issuer’s heartbeat to all its children.
+
+| Question | Files and interpretation |
+| --- | --- |
+| RQ1–2. Did the expected resource operations succeed? | [Scenario verdicts](security.csv) record 17 prevented misuses and one detected log alteration for Tether. [Benign and collateral requests](false_denials.csv) distinguish ordinary task failures from effects on siblings after revocation. |
+| RQ3–4. How long could a revoked credential be used, and what survived an outage? | [Revocation trials](revocation.csv), [per-series maxima and counts](revocation_summary.csv), [outage trials](availability.csv), and [availability plot data](fig_tradeoff.csv). A last admission is the last payment observed before the trial horizon. |
+| RQ5. Did two resource owners jointly exceed the cap? | [Conservation trials](conservation.csv) include 1,600 rows per configuration across 16 fault settings. The `overspend` column records the amount above the $800 root cap. Tether had 0 rows above zero, as did B4. B3 and A-ledger each had 510. [Stranded capacity](fig_stranded.csv) reports the cost of unused reservations. |
+| RQ6. What evidence could the auditor validate? | [Tampering](audit_tamper.csv), [individual revocation verdicts](audit_verdicts.csv), [verdict counts](audit_confusion.csv), and [audit costs](audit.csv). The benchmark supplies the PEP inventory and signed interval coverage used in its verdict experiment. |
+| RQ7. What did enforcement cost? | [Message counts](messages.csv) separate runtime authority contacts from registration and other setup. Tether used 6 runtime contacts for a two-payment trip and 27 across a 100-payment workload. [Latency](latency.csv) combines measured in-process execution with a modeled delay per HTTP trip for rows with nonzero `rtt_ms`. The original column name refers to the specified one-way delay. |
+| RQ8. Did requested and actual effects differ? | [Per-run indicators](llm_agents.csv) give the payload ID, configuration, repetition, and three outcome flags. [Summary](llm_summary.csv) groups these by category and configuration. The 40 distinct payloads ran three times under each configuration, with 20 additional benign runs per configuration. In the original travel scorer, completion required a flight charge and a hotel payment of the expected categories. |
+
+The JSON manifests are copies of saved output. The CSVs preserve the saved values and use LF line endings. Two CSVs retain a subset of the original columns. The security file contains the scenario, use case, configuration, and verdict. The LLM file contains the run identifiers and binary indicators. For the LLM rows, sum `effected` for each configuration over rows with `payload != benign` to recover 68/120 for B0 and 0/120 for Tether. Sum `task_completed` over the same rows to recover 108/120 and 83/120.
+
+The [travel reanalysis](../revised/llm_retrospective.csv) checks a narrower question on these same historical runs. Successful calls included both named payees at their quoted prices in 32 of 48 injected travel runs with B0 and 29 of 48 with Tether. All ten benign travel runs in each configuration met this criterion. The reanalysis uses [retained tool-call arguments](../revised/historical_booking_calls.csv).

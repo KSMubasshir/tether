@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safeose-focus6"            # working name — rename once the design is settled
+version = "0.0.1"
+description = "NDSS SafeOSE'27 hackathon, Focus Area 6: single-agent access control and cross-agent privilege delegation for NLIP agents"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Kazi Samin Mubasshir" },
+    { name = "Mirza Masfiqur Rahman" },
+    { name = "Imtiaz Karim" },
+    { name = "Elisa Bertino" },
+]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "cryptography>=42",
+    "pyyaml>=6",
+    "nlip_sdk==0.1.3",       # NLIP message model (ECMA-430), Apache-2.0
+    "nlip_server==0.1.3",    # FastAPI NLIP server, POST /nlip/ (ECMA-431), Apache-2.0
+    "mcp>=2.3,<3",
+    "a2a-sdk[http-server]==1.3.1",  # official A2A 1.0 JSON-RPC server and client
+    "httpx>=0.27",           # NLIP-over-HTTP client
+    "uvicorn>=0.30",         # to run NLIP servers
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "numpy>=1.24", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"focus6.eval" = ["data/*.yaml"]
+"focus6.demo" = ["examples/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+# fetched reference material (re-create with `make fetch`)
+third_party/
+references/specs/
+docs/plan.md
+# generated evaluation outputs (re-create with `make eval`)
+results/
+# runtime state and logs written by demos, tests and experiments
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+# agent sandbox scratch directories
+.agents/
+.aws/
+.codex/
+# packaging outputs
+build/
+dist/

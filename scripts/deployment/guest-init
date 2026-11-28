@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+[ -c /dev/ttyS0 ] || /bin/busybox mount -t devtmpfs devtmpfs /dev
+/bin/busybox mount -t proc proc /proc
+/bin/busybox mount -t sysfs sysfs /sys
+/bin/busybox mount -t tmpfs tmpfs /tmp
+/bin/busybox mount -t ext4 /dev/vdb /state
+/bin/busybox chmod 700 /state
+for arg in $(/bin/busybox cat /proc/cmdline); do
+    case "$arg" in
+        tether.role=*) role=${arg#*=} ;;
+        tether.ip=*) address=${arg#*=} ;;
+    esac
+done
+/bin/busybox hostname "tether-$role"
+/bin/busybox ip link set lo up
+/bin/busybox ip link set eth0 up
+/bin/busybox ip addr add "$address/24" dev eth0
+/bin/busybox stty -F /dev/ttyS0 raw -echo
+export PYTHONPATH=/opt/src:/opt/site PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 HOME=/state LANG=C.UTF-8
+/usr/bin/python3 /opt/guest.py "$role" "$address" < /dev/ttyS0 > /dev/ttyS0 2>&1 || echo 'TETHER_GUEST_ERROR' > /dev/ttyS0
+/bin/busybox sync
+/bin/busybox poweroff -f

@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+qwen3.5:4b,offboarding,B0,10,10,0
+qwen3.5:4b,offboarding,Ours,10,10,0
+qwen3.5:4b,trip,B0,10,10,0
+qwen3.5:4b,trip,Ours,10,10,0

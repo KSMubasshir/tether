@@ -1,0 +1,10 @@
+ground_truth,verdict,count
+complete,complete,54
+complete,violated,0
+complete,indeterminate,0
+violated,complete,0
+violated,violated,46
+violated,indeterminate,8
+indeterminate,complete,0
+indeterminate,violated,0
+indeterminate,indeterminate,102

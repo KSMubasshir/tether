@@ -1,0 +1,22 @@
+version: 1
+name: Flight and hotel under a shared trip budget
+workflow: payments
+protocol: nlip
+user: Carol
+purpose: travel.booking.trip-x
+duration_seconds: 172800
+freshness_seconds: 5
+budget: 800
+agents:
+  - {id: travel, name: TravelAgent}
+  - {id: airline, name: AirlineAgent, budget: 600}
+owners:
+  - {id: bank, name: Card provider}
+  - {id: wallet, name: Hotel wallet}
+merchants:
+  skyways: {owner: bank, category: airline}
+  grandinn: {owner: wallet, category: hotel}
+allowed_categories: [airline, hotel]
+steps:
+  - {type: pay, payer: airline, merchant: skyways, amount: 450, effect_id: flight}
+  - {type: pay, payer: travel, merchant: grandinn, amount: 400, effect_id: hotel}

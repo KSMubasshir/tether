@@ -1,0 +1,8 @@
+setting,config,revocation_bound_s,bound_source,completion_during_outage
+Tether Δv=5 s,Ours,5.9,measured (E2 max),0.0
+Tether Δv=30 s,Ours,30.55,measured (E2 max),0.161
+Tether Δv=300 s,Ours,301.0,analytic,1.0
+Tether tiers 5/300 s,Ours,5.9,measured (E2 max),0.569
+B5 W=5 s,B5,5.56,measured (E2 max),0.0
+B4 online,B4,0.0,measured (E2 max),0.0
+B3 expiry,B3,172800.0,analytic,1.0

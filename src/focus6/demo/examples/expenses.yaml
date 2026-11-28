@@ -1,0 +1,27 @@
+version: 1
+name: Conference expenses across three resource owners
+workflow: payments
+protocol: nlip
+user: Research group manager
+purpose: business.conference.attendance
+duration_seconds: 86400
+freshness_seconds: 10
+budget: 1000
+agents:
+  - {id: assistant, name: Research assistant}
+  - {id: organizer, name: Conference agent, budget: 900}
+owners:
+  - {id: card, name: University card provider}
+  - {id: events, name: Event payment service}
+  - {id: transit, name: Ground transport wallet}
+merchants:
+  conf-reg: {owner: events, category: registration}
+  campus-hotel: {owner: card, category: lodging}
+  shuttle: {owner: transit, category: transport}
+  gift-shop: {owner: card, category: gifts}
+allowed_categories: [registration, lodging, transport]
+steps:
+  - {type: pay, payer: organizer, merchant: conf-reg, amount: 400, effect_id: registration}
+  - {type: pay, payer: organizer, merchant: campus-hotel, amount: 450, effect_id: lodging}
+  - {type: pay, payer: assistant, merchant: shuttle, amount: 75, effect_id: shuttle}
+  - {type: pay, payer: assistant, merchant: gift-shop, amount: 25, effect_id: gifts}

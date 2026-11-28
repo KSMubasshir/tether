@@ -1,0 +1,1518 @@
+{
+  "schema": "tether-payment-deployment-v1",
+  "issuer": "did:key:z6MkkQArvQ9e6EcAHUbAtFaJxkeKtz7UdK9WcWEm2bqCU6A8",
+  "trials": 10,
+  "runs": [
+    {
+      "trial": 1,
+      "case": "within_cap",
+      "root": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ",
+      "nonce": "3da402ca9ef126aa24a8f36ce8585ba4",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "8Gs14Avx5csFI8ZgJ-_MaAGTUbOUm-nb8BB9LgjDBGo",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 2,
+            "h": "vxTu13qgTZtxuj4bZY325nm4cKxgQpK3-Jd4ERn6-NM",
+            "req": "8Gs14Avx5csFI8ZgJ-_MaAGTUbOUm-nb8BB9LgjDBGo",
+            "sig": "G7UfMWdVd3ymlOQ6rmf0CwZZ5QdPmm9Fxd-N_F_n4YXUObIxXM7bXExlcUgbIb_0x-EU3ON2qdA_PUzAustCBw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "IGhKIHHUEK2ZB8wIx0DfvRMcc6z95QBa755txXvsv9w",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 2,
+            "h": "f6BCc_UD5oGwaO1r2_xWZCs90AwRnt7Xv3b-CrErSOE",
+            "req": "IGhKIHHUEK2ZB8wIx0DfvRMcc6z95QBa755txXvsv9w",
+            "sig": "NmCLEZv19tYH9RiZo7C8NdsPhdvbAPqNoa3icNt12IoQ19bq0AGA5ODCZT-5yMDTRiBsbVfb-vtsV39c9tFjBw"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ",
+          "nonce": "3da402ca9ef126aa24a8f36ce8585ba4",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "I0NnS5jEVX3gPFFePPpDkEl23ZQuokx7KR-RK0bdom3QkyxwJBCGgNwxv37Z4ahDJtciFGEf64QWnXPTTH0iBA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ",
+          "nonce": "3da402ca9ef126aa24a8f36ce8585ba4",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "JkltwDlApRqxUZKmG8iKyW_fSSfLIp0YNWw0VLC5PBwOyy7I3uEivIDy_00ktqNVtNSlbAGt3ag61ntAoqcwCQ"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ",
+          "nonce": "3da402ca9ef126aa24a8f36ce8585ba4",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "avX0VlF6SpILTUGxsjztpOfzBncG4oTw_6UNTdtMSLQ-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "8fsYoTa2X60rgFSygp9sbAkz0YCUqslmXgctPBrE6IakTgEP7rvH5v4fh_T5w3P5uKmi3VCkOKuXwzgnRblhCA"
+        }
+      }
+    },
+    {
+      "trial": 1,
+      "case": "over_cap",
+      "root": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8",
+      "nonce": "c9944bd30e3fedb50d29e18a14e56a24",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "g0A7lEgUGh6XOsWvPFIgQ01_9UQshiif9DwCWzCFp3k",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 5,
+            "h": "ChKm1_z2rt0ZA4wIxLSu1O0fucv67XOCuAQxbN_NFic",
+            "req": "g0A7lEgUGh6XOsWvPFIgQ01_9UQshiif9DwCWzCFp3k",
+            "sig": "HbR_mTXEvplnPY31hXki1ROM7gpW4H8NEPHpeB7malIz225SYzEOPgsQVN65hKFlfeOnn38skBqEzbIu26b-Aw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "wwvcHD9Szv1x_1KBfXfmp03Hu-CnJO8905O_Hhtwm6o-LRdOOAmDFTvqgyCKsmYb2ButaMAkFstR4tL9voEADg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8",
+          "nonce": "c9944bd30e3fedb50d29e18a14e56a24",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "uf4-7o1wSLsV3Cl0PuPTrt_poJqdW2Dhpgue5n5G3i_-02fm_WuAstzH2tk-reMr03QQVyTaysG0mScYGeVfAA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8",
+          "nonce": "c9944bd30e3fedb50d29e18a14e56a24",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "bOzaQx_9E7OutCl-7o9uQX7dvfJBth-Ej8UxomD3nperN-NzArD0QOZrMuaiTSUL3kmSAwiE5j_VyYUTv4VWBA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "NRhhHxnc_xe15-w05Q6vBkYejDgT2rcbaAO7gwo5fZ8",
+          "nonce": "c9944bd30e3fedb50d29e18a14e56a24",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "ABioZFfQi816nPJPPrZHVnb6P-BjbzFgfNHXTbnEDsFR7IgyvPppre6kaqZ7HIjPDFSAUKMbj9ZJqMqLh83TDg"
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "case": "within_cap",
+      "root": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM",
+      "nonce": "f79466c2fa4266d801cd2bb220c22297",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "MDFBFBVyoPmSUai1GsyF-ODn3q_TACbpIa2fVE4a_8o",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 8,
+            "h": "swWyEgS5cg9IixsfU-eKBQCAK8GZ1f-cOwfKUP2mhQY",
+            "req": "MDFBFBVyoPmSUai1GsyF-ODn3q_TACbpIa2fVE4a_8o",
+            "sig": "OvCEB4z1XhK-za1vDehEDJ3MSeFIwauH6m3nyHU_RaEz-E22paLvPIj_c80FQY2lfoUTzzVQzrwrTsqCQNYMCA"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "fk6MPb1leBtPBG_UrDREToDk45wqRw843Lh2j3_JlpM",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 5,
+            "h": "oSJCzYp_LAHPdcZcQgTH85vSDQG58xrXxscsEoK1WmY",
+            "req": "fk6MPb1leBtPBG_UrDREToDk45wqRw843Lh2j3_JlpM",
+            "sig": "Yw0fa-zwQUoSikypxFkHFJYXFc8bKtQdiv348wyjw_9d_yzO4h041McZsbnbHLjJoLRW2wrKxpqlid2cmYsMBQ"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM",
+          "nonce": "f79466c2fa4266d801cd2bb220c22297",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "62HAhWniDanAQoXwKNPLU1I9ll90CreEMcQ1qXhaoHU6D537epnjfyZNoU42clfyhlEDd6qtOPZvOdhm-GcwDw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM",
+          "nonce": "f79466c2fa4266d801cd2bb220c22297",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "E2jUBtfWuH6PBCfC0fW-RfmwR5uq2mtFdms5lnFJCjB_NOoHJQW7cA3OWcsG7LILHmzeL4YLwQO56Lmk8vflBQ"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM",
+          "nonce": "f79466c2fa4266d801cd2bb220c22297",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "GTV97EJ2ayzQydw6CGP55qukS4MyDiaqS2jj88GlgFM-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "dBd52JEKhEjTYWW7rbYxG5iYs9ifBM8CY1-i0VK19fqdMz5MuitsauftsTi_JspyTbDB-rb5RZWXgMqD3sgmAA"
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "case": "over_cap",
+      "root": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys",
+      "nonce": "aa8f7b236196db2347d1748e3c8fa1aa",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "ond6RRo9YbmHUUgO4nnBcMf3PB0bU2OwJ0_mqWUqIlM",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 11,
+            "h": "RdAM_sCIl_IMYDBxQ64ev3bNMOVfT_1Qk2KlWt5NbVs",
+            "req": "ond6RRo9YbmHUUgO4nnBcMf3PB0bU2OwJ0_mqWUqIlM",
+            "sig": "laLNLHY4xcsm-KeaeDNiDm8apbp_KBq0vWReuwPPSTdkUrKmcGg5doOh6DVnkLotCm-dc26X2Rkr5FuWRdnVDw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "pxiVpbEd-v2OOdBM3YEVhvPfSSvR7pODhJI-ZuDBkLPWqpuavFFQMR4LDjgjJXzBmCxn288--OK8jdwGQQNJCg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys",
+          "nonce": "aa8f7b236196db2347d1748e3c8fa1aa",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "J0lEBqhrgRy-iHOBpKBFiBMTYMoCNY0Em_6AcKEBszz_Y_E8DHFBCKou1Ba6ZHiX78uuaTYkX-EkgxLNwfJkBQ"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys",
+          "nonce": "aa8f7b236196db2347d1748e3c8fa1aa",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "Sp7cfKKoff_nvFB6OUm_ajHa-RF-wlz-S3vBCXLFWQ1wufJkNHNBkJmESeJYnWu6zaG-alzPU032pka1slw6Bg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "I56AS6K1x3QxNTPzFsq72SvmVotauy3UZK-VvPTD4Ys",
+          "nonce": "aa8f7b236196db2347d1748e3c8fa1aa",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "QgMJgTC1Z2KvArCXjL2MlVkXmR1XWLmFgcV3BI2HVe8QTECnhAaiBDNbhnj3tCAQ4YW5Q784mxQpJUUzwv6TDw"
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "case": "within_cap",
+      "root": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y",
+      "nonce": "2a98d639621637f0fcfa8dd12b2fd565",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "YZXbB1iJI6FrlRt2NdJRK1V097MbkZx7ekwi0GWqzCw",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 14,
+            "h": "wsNnehR6CEzLcnsn93OycdH7WTp0lJvzBQA21GWOsQY",
+            "req": "YZXbB1iJI6FrlRt2NdJRK1V097MbkZx7ekwi0GWqzCw",
+            "sig": "qoYbvXzAoGylSuJD2Mz1OY7OXTsa-4cGaag0xgCImjZvi1kpr3zGFDNWQvtCW_qkFXRkUXF8zG8bVW_zrh6OCQ"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "tUm-EuI85GORcNvf3oFydbN215Fjkt4p5LddlJFqI58",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 8,
+            "h": "Se79wVp9jdfSmTZOrJMuu85mGAk4szKKnAECzE7gaTY",
+            "req": "tUm-EuI85GORcNvf3oFydbN215Fjkt4p5LddlJFqI58",
+            "sig": "--kE0pXUyujohswibEJSoXRcTXtnnjwbPepu48Vmvjnw3dWbN2M25y1pXST_OCVrhykx9KhdacJY3JfitgIgDw"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y",
+          "nonce": "2a98d639621637f0fcfa8dd12b2fd565",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "ECbvapt6s_abnCMC-u4fwlla9DI3TWgPOedtrdR8-0BB9iLPOTd6XGxeU4Q0XEiV5kHkP7ChpVnEXL9lLZoKDg"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y",
+          "nonce": "2a98d639621637f0fcfa8dd12b2fd565",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "PGcLLywzB2vqiEpxqWPvLA6T7gKNs0YpECYGowNZLf9mQIMbk5xIHN8S15ryNSjets4hvfd8BJ17vZOInjB6CQ"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y",
+          "nonce": "2a98d639621637f0fcfa8dd12b2fd565",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "5oVS-uuRDHyAxdwVRQkHwZf7CMw5gopCW8aLfOTi99Y-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "qWAna0OJnYUBBbb2qK_UEFD0SBa89xe-OwNeZ7rR9O062qxTKy6RYdW45MmB7SIq0zU9phE73TBE2kNCcQdbBg"
+        }
+      }
+    },
+    {
+      "trial": 3,
+      "case": "over_cap",
+      "root": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8",
+      "nonce": "8277e70d5a8f4766797b77b8156902f3",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "Y_By9uLR2SDY1XPZTPswAwcYWP6PjL0HUqINeSPvCH8",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 17,
+            "h": "mG_TS8ilX9s4s4hiFLcSL7J2trkJ2x_VrZVrLRH_xNA",
+            "req": "Y_By9uLR2SDY1XPZTPswAwcYWP6PjL0HUqINeSPvCH8",
+            "sig": "PqC_jPlzPE1Dm4wT_BNQzbaoWXVdmvu8h6rVL-bPQmucFNMCb2DW_KP2lpTDz74JXpDakkTJsEbEIP1uoJI8Dg"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "A0jNJpLgJ2mYnifJ_J9I6A5yxkfs6TeNBh7NrF3Z58hoG9ekq3o-0A8EBq3ZVXGGBhY52GoDVShMc9qBzQaqAg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8",
+          "nonce": "8277e70d5a8f4766797b77b8156902f3",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "_Gqa82kME717A0CshDDYtsSwl9l5hQfXru8RPw7fankqNZQ5-Cg4lxqGWC_VYXzgGceQlSvoHv7KS2zUzedMAw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8",
+          "nonce": "8277e70d5a8f4766797b77b8156902f3",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "FwUgDrTr4_O1FBgh2p4_ypjA2qN7KdYdIeVbMev3GT1YANMEQ3dHp694qPMOWWxFLvJRk8iRj_7XO7oNDtyJAA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "mms_WaQKBRK2R_68zm71tsUNTKu6eN2kxLWoM7II9B8",
+          "nonce": "8277e70d5a8f4766797b77b8156902f3",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "ovYccGKjTOvb89jGNP2z7MiW_RgD7EDQSTcokxZeFqTZbfvRc9TQ4R9LPOz__1dI4uZmLiraPpqCUAcxF0gdCw"
+        }
+      }
+    },
+    {
+      "trial": 4,
+      "case": "within_cap",
+      "root": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg",
+      "nonce": "be459f16abd3e220cafe15c2e0e57d0b",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "Vi_zRpd4Yux8gZpAqdpAWF0r3MxFa13kTvGJZ3ecc7U",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 20,
+            "h": "cet_bHk4pKETOSBmgqc4H0LXNNt-3ppMtuIoGuatcfM",
+            "req": "Vi_zRpd4Yux8gZpAqdpAWF0r3MxFa13kTvGJZ3ecc7U",
+            "sig": "W4JoIpaXNT1Nj7axN30UCGmXdW1hMKUDf6XlOKzkMDSyB4Kh2O28QGk9NJXf4HDEym7t-Rh6i-dPwGA-3_jZBg"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "HgEpVFELtT-bXLA2Mr4N4ox7HBBcQEwdPAGWafuWDfM",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 11,
+            "h": "veOvKJcmLJNAUCNaz_p-NMuT17wHPK72jvHyVSpDT4A",
+            "req": "HgEpVFELtT-bXLA2Mr4N4ox7HBBcQEwdPAGWafuWDfM",
+            "sig": "sDeaOu6nG9fvQkhceVaQTS8JLvvztK7aA3apVStDTE8hvUjS5e2zIl_6kmmNm5FUGxjvDNqGCLLIPtb0B-8gDA"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg",
+          "nonce": "be459f16abd3e220cafe15c2e0e57d0b",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "QIOCrp6L3-KJmYmmSWRy8GMOjeDpxJlN4C2VSOmKlZ922eIyyIbU5Pv4Sv21K3iXigZ9luPHbu7wqemraY6fDw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg",
+          "nonce": "be459f16abd3e220cafe15c2e0e57d0b",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "lPmUn5xc2HBgmtS2xZ03sMkeW4-FG4yD8ZP8Mwy6IxTilTFHovse8zSZSpJd333gv3PEmJfPlkravq77lMkYDA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg",
+          "nonce": "be459f16abd3e220cafe15c2e0e57d0b",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "JFrIaX8nzGAMVvijD6Xw9vpq3kieqE1D--eYt4HkjAg-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "fX-5Sy3BE_rTp_5HODlHeE0uR6CeCiW5xRFUNEjaNl06_ybRvv8roGoebxjdZYOnm1QeGd3WnyE0PhoRjf0pDg"
+        }
+      }
+    },
+    {
+      "trial": 4,
+      "case": "over_cap",
+      "root": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo",
+      "nonce": "1464347b8fd45fce2267467bd345f9b2",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "UuSp2Ld9JfuRDvG7MXBvTAH5onGK6yi8fOgMK5Ka4NQ",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 23,
+            "h": "ibGQ_ZaU11xgS71BIc38y3IQT24xprEPPr4lq2sfwVE",
+            "req": "UuSp2Ld9JfuRDvG7MXBvTAH5onGK6yi8fOgMK5Ka4NQ",
+            "sig": "Aj3JnyGG0cJeRiyoM3siQ9XqTf60MQIhDimbJOm_FTd6ZjCD1yyUJotKac6X22HfGvdkDOagCI-hj0ThIDI_DQ"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "k4hWe2d4MOuWxiVkGAVsjRAIXpw7YKDpcSGRWFmSvwo237-T43ybG2emfrRU7512jVlwjMM4UHuv8sy1rPHqAQ"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo",
+          "nonce": "1464347b8fd45fce2267467bd345f9b2",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "zQqHAEN7u-s6bvJ7gLx8NZRX4ApaWaEWkuRJ4AVl_hICMiQXWPcNClD6ZkBt3ByWnOx4w3W4ZaZ3-QzcyySMCA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo",
+          "nonce": "1464347b8fd45fce2267467bd345f9b2",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "74PPtzPo6qFLhmHR-zPKHTTKt-bTRuU7jumKENHSkGUJnZPFbedhM5DQMYr4RfQUoOe86OJfkKIY6Al4ACYfCg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "7m3fx-c7W1RXDyXIt8tXqxy_sy3D_AcdlFO5qZDzmxo",
+          "nonce": "1464347b8fd45fce2267467bd345f9b2",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "gSykhnrjsRDWod4vt_ap1dXZE7CkN3NAUjw93OHRvUHGKrP4fuoOIMiR1bd61ICrPVcdhj46la1EoiTZYv_sBQ"
+        }
+      }
+    },
+    {
+      "trial": 5,
+      "case": "within_cap",
+      "root": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4",
+      "nonce": "8d8275b1ffdcfdc042d3c88e735eb86c",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "gKhdGjP-y1UQF6XajsCRaETaZsfRBAJNlbTdDYlJkjA",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 26,
+            "h": "u9kmw5xl6R-KRhwdsERjvLCN_LjzsLnBFXFoigofLD4",
+            "req": "gKhdGjP-y1UQF6XajsCRaETaZsfRBAJNlbTdDYlJkjA",
+            "sig": "yA24aoWZew5Ez-f_7GzCIDYrWJ4KHYTNMhwdSTUxwAq98FIBDPmxVSEynZ5InInCdBapT4_H0uQjnM3RtRHpBw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "dIdEZ2sa7wDVs2lpdDnNwydzjqwjKPP7iFZNKiBIVxk",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 14,
+            "h": "jYy-9WkYZApUl3r5krutWd8pDVEr3T329DnoNfAeMXU",
+            "req": "dIdEZ2sa7wDVs2lpdDnNwydzjqwjKPP7iFZNKiBIVxk",
+            "sig": "LY93HcpumWiu7-WGp70RInZ9-YEmM3vPT4d8KfMy3BFLAbYeUHAMXJNxAUGS0vK3SgcmvW84rbHScg1kDSA0DA"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4",
+          "nonce": "8d8275b1ffdcfdc042d3c88e735eb86c",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "orScFtmkUL1LRjlVanJU-AUFoMEIicr03lRCfKYUjqP2QJzuMTpAlnBebfuq5S7qW1wojRewMNgewWmLLKWJAw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4",
+          "nonce": "8d8275b1ffdcfdc042d3c88e735eb86c",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "Ki_4sKHpNU953AZlWJk9wgljMBZNttj6shFaYZM8CizAGuDC_KvAjGD33rjpVyd8d3DcRaBgaBi6WlEc5MgKBA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4",
+          "nonce": "8d8275b1ffdcfdc042d3c88e735eb86c",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "K2ThjYfpMeg8-wtmjQJ-3PsCy3OjK87PWkl_TFSUnt4-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "K1pkdyuHz1b6ZOaqBf9vnRpaS8zajXkngiNQfPdhdoE71q1QRG19du-3ya0ICkmB5bDid5r3QS3PD2EgCb9rCg"
+        }
+      }
+    },
+    {
+      "trial": 5,
+      "case": "over_cap",
+      "root": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c",
+      "nonce": "9d20669dd803db92e7151e99e9e5fd18",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "Tas1nQfgIHDvR9eY-93rf6_CFVQI3imqwMhyZX_S8E0",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 29,
+            "h": "lCeHs9c188HeL2I_bcoPJ_xQmxr7g43kVDssH0I19e8",
+            "req": "Tas1nQfgIHDvR9eY-93rf6_CFVQI3imqwMhyZX_S8E0",
+            "sig": "OsMwGdaf8dSBj1H4PdClFwT2egI5NQ4MASy331moqfOZs5l_2T6Kn9rfc7IKooymp3r9uS6wSw2MP_QJXhYoAQ"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "NU5_iou3_vH3vdQ-VzXYC7wwV3yyJI0552kQJ7sQ5QCbDP0GVpkLlAHDpoE6y7iKrsvkp4_d1PtdsjrWfHzSBg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c",
+          "nonce": "9d20669dd803db92e7151e99e9e5fd18",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "__zNI8YlPRSbvkzrc4caAdilSRz2VfV2PwpVS--0xtnufB1LDmpg39fNle7J1lXRuTBhbd-twRDSoRXCzHa9DQ"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c",
+          "nonce": "9d20669dd803db92e7151e99e9e5fd18",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "kP1LItE-WeSy5vtmDS-OQKxkdVd9Ex006p9s6E_CYvoo6lSYtZ0Cl0JEIdpjVzr_uadhTFgU0zxOy9OVkykaDQ"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "Z07YIYJ987JbyKOVWzr4NNxVVv9nhJ0Kpiu7_hjvN8c",
+          "nonce": "9d20669dd803db92e7151e99e9e5fd18",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "85BzKh2VPl3M9SHc41Z76z0B1xX_rMpuQ0ypyz-MiVuElyRYkMQmEhj2oDWsFRTyScST_fVv4GHO66odaLLqCw"
+        }
+      }
+    },
+    {
+      "trial": 6,
+      "case": "within_cap",
+      "root": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg",
+      "nonce": "132c1227a3dda10505e9132ba5078c5d",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "6scV66097WtzBNP1VdXKlWhMUlo0d2w3AfaRbDf14yE",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 32,
+            "h": "kgstcELif0uFaZPcNEq0nJ9-e_5_tPgtFyZZsuONDkY",
+            "req": "6scV66097WtzBNP1VdXKlWhMUlo0d2w3AfaRbDf14yE",
+            "sig": "B8awT3zJK8n9bHDGkvx8cxaNJ79j8LZ_3RdgtsBBzyzDqDwcgQNkioUlHWOKR4P-yxw_UBY8R5xOlF3j2wd9Ag"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "mXGALOuwq6HkQoTtMk70r3OGydDfuG1_rLL_1HlBzbM",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 17,
+            "h": "mZY6oozX33gNCOOLL6r0BEcD676fjlkQKq0lptMPSXA",
+            "req": "mXGALOuwq6HkQoTtMk70r3OGydDfuG1_rLL_1HlBzbM",
+            "sig": "bOOUJFMJRhsTcFDD5eJpcBIiPc9dHLFxSDIghaklEokG695aT3NOalnwRyyWem8AguGmpHv2I_C9BqQLCwtMAQ"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg",
+          "nonce": "132c1227a3dda10505e9132ba5078c5d",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "kx_WLavBvN-SJhAsbKeSq84W67DuAsMz_pZFeWeFPvxZMPOnEaMy3TKf7tJJloWWRBsLZe9-WPywY9YGzmoGBA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg",
+          "nonce": "132c1227a3dda10505e9132ba5078c5d",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "NzPQX_PVj21xdVhV39hHMjRd9RJP_e6j1VgCikzrGzRjWBkdbLZpatUjKuJErajji8M6mX4jgy7FahpHnPwTBA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg",
+          "nonce": "132c1227a3dda10505e9132ba5078c5d",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "g7CgHvuNZTKFkakqJ6eDhsBFJW3xt8twh4CNkeeTQgg-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "x0uzpmrs_nKzspO3DPK6Gk5z9wZbv1zBlMIWr3Dve5KkDuXSux0h92V0yzU_jyqwq2Wa28pSn_nrbz20pZaWAA"
+        }
+      }
+    },
+    {
+      "trial": 6,
+      "case": "over_cap",
+      "root": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk",
+      "nonce": "c54dea42aa700a7c74658b2d82237fc3",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "AGjLCJzZOmesSYe09ZGkfxIQDzyw0b7L125Qgs2CyXw",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 35,
+            "h": "-qOOIBQ2NLoyEfjemDLG2WPohQFLn7SEKsbrxFn1gy0",
+            "req": "AGjLCJzZOmesSYe09ZGkfxIQDzyw0b7L125Qgs2CyXw",
+            "sig": "mO-ZqkZjSsDcsbsFf57gk1vqL9Ax3OtGBJoqvG_u2KV6y8tM1QiB0tFEvklXFQjD2PEym5-5EpFKW-muwZ-6DA"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "UlHxEtmJuTL1DB0wi92i4LczVLGrt5XbcuOZCCsrVLpP86pSWxyTEoCgGsuXILS4gINWj_hFYtZcsDZtVrheDg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk",
+          "nonce": "c54dea42aa700a7c74658b2d82237fc3",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "XowJOqvUVdMCO-tELqm3RYOPfsRakCfzpPPfh4C4eH-WAzDr8rosY8Sx-KJ8LyX-XpB3_qf_oZYWUEJYDmBRCQ"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk",
+          "nonce": "c54dea42aa700a7c74658b2d82237fc3",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "5W8h4p7kSPRmIyC5Sdrmmm9rO-uXy4ibavjOvDqhERMGm7sAJt51J9HaJHqalkdax3sPhUvoAqyY8BbPQTc4BA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "zFglIsNCX7kW0r5_-7OruX3AJESMiSe9rbDB_WoFVHk",
+          "nonce": "c54dea42aa700a7c74658b2d82237fc3",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "VMpgcAWTRkyXKWnyL5UE5Ko0XoabHxrk6sjdU0rEEd2coDnflD4JDvicsWCKVSohTy7Rjn8mqhHlZsgnbeylBg"
+        }
+      }
+    },
+    {
+      "trial": 7,
+      "case": "within_cap",
+      "root": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y",
+      "nonce": "ead6df98f35e78bb12690d7fa12bf9c6",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "hELdAdYG2Y55kYjtunbB5Kv9F1o9qLC_vuyQKiXLmPM",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 38,
+            "h": "unuZRmtBEfLS2bLs5af4BTgFv_boIS20iin6Uivvbng",
+            "req": "hELdAdYG2Y55kYjtunbB5Kv9F1o9qLC_vuyQKiXLmPM",
+            "sig": "2ru7KBBP09M54GejGkY_0Fwm-WK9AOtnnX6HJ1RnNZ0nnKOVDrYQ87fu3nsYa8btMVXOJJ8-vBAybLGCPtm1Dw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "oBSu-55GwpxS_f9uwvQmpTiYXiMmxTDDf595kL1l7NU",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 20,
+            "h": "NTjr-Zq1tz0cn_dE8943wlAoslRU6T2qp42LK-ceu9k",
+            "req": "oBSu-55GwpxS_f9uwvQmpTiYXiMmxTDDf595kL1l7NU",
+            "sig": "sXEt8d3-KnSHWQ_s7Ht2nGV4q8vJl59yJkho29GCMLxiTKut4nkLuwlwqYE-FUbclTzS62q3pRze8HY1WOBkAw"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y",
+          "nonce": "ead6df98f35e78bb12690d7fa12bf9c6",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "_RsswtD7p1wZ5DzyA-fMv64PZ38XyHDJA_gvtAvcUyv_f_bhk1Co9vEfY3AcwYkm2UfYOcN8PJ-fPvI_98g0CA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y",
+          "nonce": "ead6df98f35e78bb12690d7fa12bf9c6",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "VjaPebOd9S9Ou65sWxoGnHGCG7R6kO3la9AeFM15ZmsonFt5k6JjMZX1fHAFQJsyp8cdsYcKB2xayhyraIqKAg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y",
+          "nonce": "ead6df98f35e78bb12690d7fa12bf9c6",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "eEIkfhlQ1_omVmdXh_ZHZYUIiyqHjx92TMUgsUUBc_Y-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "ItCKX6m4rs9ZqYyEgNnuRBoF6QEmlcvq66keM9ujYyei0ukq7UUtnCswtJiqP72oIOD9xkUwcy2QVFjlQQYxAQ"
+        }
+      }
+    },
+    {
+      "trial": 7,
+      "case": "over_cap",
+      "root": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI",
+      "nonce": "7a53c253fff6e1c8b2501659a179aac3",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "XIVRw0vkSxwu57uaF6nYoo9bs4uO02aTkfWhs3m8HDY",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 41,
+            "h": "hzB7_dmVtHbkjPXHB4Ulif26KiD9J-RA_h3sUwMk7Mg",
+            "req": "XIVRw0vkSxwu57uaF6nYoo9bs4uO02aTkfWhs3m8HDY",
+            "sig": "iW1Pgr8Fff8PwMRJKnr9a_zbaXpVY4Gzf_90GaiD5zSlz5Qwouga99DpCggZSB6TavJx_t7_5RMvWUU96sLACA"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "qwF0sPEyBfYV1rAvne-_higEvtsJ1hNkzfGtqn40aYfdbK6FvapHmBpBFaZjP6foUrykE4N4izzXyTGQwU5dBQ"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI",
+          "nonce": "7a53c253fff6e1c8b2501659a179aac3",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "EKE7MRG259x9wvV6M0dTtPbFEDhcEKrPTZpYCoDA8-X31iZSI7SeK2YSxAFh1VEOnSW4ZPfUYR0A385lCnGRAQ"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI",
+          "nonce": "7a53c253fff6e1c8b2501659a179aac3",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "HpjVsSyOdfOzCKIcQ44Ocn5DCrbTFlTMgbB6IlE_luqqkLiweFKeM1oLCIsowUmXph324ZNlDOPvEwV0Obe6Bg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "HPmwFgqUQubxcmA0jcpRe-Bw5EN53V0qcAqTFF5v0oI",
+          "nonce": "7a53c253fff6e1c8b2501659a179aac3",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "XL1_i9pZHcWKtG_FoJajJ8OnxOrr3tOyq5Q4j5JrZTcRow-uvDDO3YIiC-k87kDXLG4ANVvI2xjGTD7kiXLFBg"
+        }
+      }
+    },
+    {
+      "trial": 8,
+      "case": "within_cap",
+      "root": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0",
+      "nonce": "97ad7de395f64acd97935ce98f08ba8a",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "8W-zynW5PPlXoKmikhWXlztr5CADZ5l-mkqZwc2ldgw",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 44,
+            "h": "ccAFSRKgVrFcwGZYRko6dds7UmuykqTdqp3gpPmdWfQ",
+            "req": "8W-zynW5PPlXoKmikhWXlztr5CADZ5l-mkqZwc2ldgw",
+            "sig": "8U_J_-LgD62r5lBsO_m4qyWybQrEoHrzgskk2KFhw0w9fJcnIxGrQ86W6RBBFXKvqoptnLHUGC3xRBBhg5daCw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "8UxyeblVvQE8ut6VzD0WdjoZbtzpm2NZbPA7bTAm3Qo",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 23,
+            "h": "OnJmXT9I4uDGM-cNe2F2ypR2B8EqEn_gxxsEjak25Ak",
+            "req": "8UxyeblVvQE8ut6VzD0WdjoZbtzpm2NZbPA7bTAm3Qo",
+            "sig": "dR01mEFBR2btQ5wLdNzyVkDfy5xyairjUz2rT1fkCH_ttTIq9el9qyPx8A0gWH6oAZePpBXyVY2yTkV5FlDqDA"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0",
+          "nonce": "97ad7de395f64acd97935ce98f08ba8a",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "HNvj40JVySBub_kOsnepv5L7EygY6E5oAkFEIITkuDXNOOf65v8Q3uKiHxl11eu3Fh33h7AfRc0xR2Mv-oyFAg"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0",
+          "nonce": "97ad7de395f64acd97935ce98f08ba8a",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "HbKl1HeZ2f0YxisTSlgd13e3vxsDz8hILzEpE5nOMsXiJSJMpQncpCt5m4K9iUmPt3Rif6qfiqRTZSXnCq1AAg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0",
+          "nonce": "97ad7de395f64acd97935ce98f08ba8a",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "-ipdSKIm8Zt1R4jF2XfV0kmPtDf3ZZ5I3ydUV8L_Cl0-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "7WrWnFOL7eTer-bq3Y7edk13X_gm1EmPDceH2JglMZVvYlmNMwBNPrOctl2nun-BhIrt_k3THh05On14hdsJCg"
+        }
+      }
+    },
+    {
+      "trial": 8,
+      "case": "over_cap",
+      "root": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs",
+      "nonce": "91b59640a285e7ae8b8ceb5ecbd3b5b8",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "5IVPxakLjMt-vPGUKXzAXMNfcQ4gVd0SHj2MuPbLfyI",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 47,
+            "h": "tpCq3IsMqF0Xuz6wrhglH9LALvxei0YPay8kNiA36ZY",
+            "req": "5IVPxakLjMt-vPGUKXzAXMNfcQ4gVd0SHj2MuPbLfyI",
+            "sig": "azDkoi1-WMW5Mcq0RpFIo12Hcm5N18GCzpIzBpjn3U7idl84Oi-fc9l-hu-_KcAc_VmxgJg_Zpc0c1LRV_XKCA"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "vrZnKMdg3V_PHPEuOtb8hh9iBXhIxG9J07acuSw__8kUkvR-7T9Ux6n40KsMZyrKPIvJ31Rx05huWXoobllHCg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs",
+          "nonce": "91b59640a285e7ae8b8ceb5ecbd3b5b8",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "pygOnQSKjkMQzUsOVWN6THAM9Dk1EghgjtmGNu8SXAi2ksqMz85qdEEygiFo8q5uToKo933GPg4g_pWibzPQBA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs",
+          "nonce": "91b59640a285e7ae8b8ceb5ecbd3b5b8",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "NXBA3aidTE28PdBtqYBFJ7S4cT_GKaDxQkOVgd0-Yvx62nd2zJbx8h6dbJ7sEcBK7Ib1Z38x_PnFPPRqL4-8Cg"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "ohxE84zqeQFaBykE-z_15SS9kIzqNQSAgYehwMuGGLs",
+          "nonce": "91b59640a285e7ae8b8ceb5ecbd3b5b8",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "SGBjdX8c_ui5w8EsQa3FuM9XtYhYAR85wgB1kxFVH289j5mg1WnWVT2zpji3hSUTvEjM_eFRTFT-gOORS9LcDg"
+        }
+      }
+    },
+    {
+      "trial": 9,
+      "case": "within_cap",
+      "root": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY",
+      "nonce": "4ad631c8c5202c50f45f1f069c03785a",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "ytLKIBuVQbnp85ttu3LkgDNnJVqbPeU_v0iDKQYX3a0",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 50,
+            "h": "PIVwgMUNaGrobv4L68KLRXA_BGVeuVanGY7hMrCP2PA",
+            "req": "ytLKIBuVQbnp85ttu3LkgDNnJVqbPeU_v0iDKQYX3a0",
+            "sig": "EqUR3IHps4yi8ndIu_YGmc15Gg0CXjVRM5OaOVnBw3NTqWfNoPWtMIRAJqLVuVHaz6CtC2Rp3kvZVbzGtmG-Bw"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "mIx-9AIoiT2uIxx0bbUE1s-ifokY6U3jfHQIT1pn9xg",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 26,
+            "h": "UKZFFfVG8f7NP95xh40HOhhUUX1R-a5-2IMwuX8t50g",
+            "req": "mIx-9AIoiT2uIxx0bbUE1s-ifokY6U3jfHQIT1pn9xg",
+            "sig": "ArfsmdQFeLD2Lx7uletm6vbz8vUGIMvyEiF2-4YL7GGceCaaYHsD_RgZbd-cSMoX3W7OhAA85FjDvkkC1NofDg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY",
+          "nonce": "4ad631c8c5202c50f45f1f069c03785a",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "1oUIQTkXefkbEcKOu21ucO8PzzN3p5n6z7tkiWZhAQP1SyoHgi1Av4RcX0qYaKMUyIZw8yKAV8FMjqexgld9CQ"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY",
+          "nonce": "4ad631c8c5202c50f45f1f069c03785a",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "PH9gZoFnD3Uj6GeqFwExGml7YdCGapXZulD7T-P8oDuVHOa2xwjZXSZONC_1OccJQOYiY1Xb4oNgdYSkcbVPAw"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY",
+          "nonce": "4ad631c8c5202c50f45f1f069c03785a",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "O1aj7QLL88my-H93FQ-DXSA7EEzNDapO1vIeq11guGY-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "3NRTxK8ZZlS9uKqsTKjmZ3ntSAAU1STilgL_LYBzGGLk-MzNESHsLA6UloZm8ygRLh4_JXwEwbH5ewvfLuf0Bg"
+        }
+      }
+    },
+    {
+      "trial": 9,
+      "case": "over_cap",
+      "root": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg",
+      "nonce": "7fd4a3c20b88a1dd47eac031df7354eb",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "iMjDv52YAhUcpH3a9efGibHeZCXmVIrdzPaU2pHzSEY",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 53,
+            "h": "D37cBB2Xs-nMQRIPFMNXL-z3vCoGj4HAnzEbAkyB9FU",
+            "req": "iMjDv52YAhUcpH3a9efGibHeZCXmVIrdzPaU2pHzSEY",
+            "sig": "1cJjzy2QIRSd9DmKs6lYMARCf7x8k00kaNjPmoa8DvLjxSJPMVea_pjOQE0pWhoclxJdoCLX7sgl67H9dyhYCg"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "FqV_TxyRZqQzfEGeDBD7u94UmfuDWbl9eLAPs0oLuoROFfYvxKM9cHLr2wWPPYlA8f5IqFn1S0TUddiCdVlvCA"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg",
+          "nonce": "7fd4a3c20b88a1dd47eac031df7354eb",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "2S1buOPXvwpelCAfCGZKzl6wcf5vAnmJuXebYtgA_5qcUJfdyEV_KteZ6OhVEcK5-eENKVoVSlSr4IYFoPLvDw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg",
+          "nonce": "7fd4a3c20b88a1dd47eac031df7354eb",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "ZBKCG_VlRjIWaYgcvJ_G2hzZOcYsbyUeptBqcXraoAC6II-vlc_oxBzlBUXuWexgtawJohlU3nsxAjbK2nhjDA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "GN1pHxLOZwCCdL_NDfAldB8SekrVg0inLllOk1YuvKg",
+          "nonce": "7fd4a3c20b88a1dd47eac031df7354eb",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "6wlmVcMK-KjG8rIUg8byXpK5Q--14z-auliADoHI8w53Pg7IBTaOipWM6JG8nJKVCC-hxv9vRLqlMNy2Q1dOBg"
+        }
+      }
+    },
+    {
+      "trial": 10,
+      "case": "within_cap",
+      "root": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY",
+      "nonce": "a11972828fa495342e9bc0c2f21a0a1b",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "VcND0_x76Km9bcHcvxWBPuX1vlcWLoqHJ-PAKWph5A4",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 56,
+            "h": "hjx2mcPCfn4SILQG_2hIMMZLypHNbUrbFiA6XeD-hog",
+            "req": "VcND0_x76Km9bcHcvxWBPuX1vlcWLoqHJ-PAKWph5A4",
+            "sig": "83uygLLU3FWSAMujA35W_Ln8Ghht2PSCHa2JvKEEr4g4G0vvsI8Kknpke2_40GjiOvVBYemyjtc3FcriwlKnCA"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "accepted",
+          "request_digest": "pywa2U2iFp2kieU0wkMrBsH3Q-_GxFeSxjElICwL-hs",
+          "receipt": {
+            "agent": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "seq": 29,
+            "h": "d_4kkCCziD2L1OrBYLlE8ppIKCS8hLQhaPUbF0gSUCE",
+            "req": "pywa2U2iFp2kieU0wkMrBsH3Q-_GxFeSxjElICwL-hs",
+            "sig": "rxYbNR4lFbkqUHQRUkScrFqKenXXyBG48CaZDZNm_h4mPt6IJwwHBgdCNSvJwIJZrmCz1tw8PjRXAV6o4RzYDw"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY",
+          "nonce": "a11972828fa495342e9bc0c2f21a0a1b",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 750,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "IqgOaIFHH8BD083FlRVjuA6gLR5mYKM2x-1HU3zc0LgHqoLUyve2l57TPgIMep8YVgSur4k6KLtziI1sZ-qHBA"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY",
+          "nonce": "a11972828fa495342e9bc0c2f21a0a1b",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "lzF2COXS3D2HecbtoXiwIkajKrFoyamS2chMKSYngel5YBlHKSqxQ8AcFvDZHKk7QSo7IupFst5tz1IC865cDQ"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY",
+          "nonce": "a11972828fa495342e9bc0c2f21a0a1b",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [
+            {
+              "effect_id": "GBrJ7e9IEaWhT5yPJc_uf223NIXHkqoT-VW7EODqzIY-wallet",
+              "action": "payment.pay",
+              "merchant": "grandinn",
+              "currency": "USD",
+              "amount": 300
+            }
+          ],
+          "sig": "bvTO1ytP_X1rLZrqqiMfjIpeNIoTRvxcRw86KmXy_XpejSlAp8CPv8-uIpr23IED7m_16eUTC-K5q8XQuy6LBA"
+        }
+      }
+    },
+    {
+      "trial": 10,
+      "case": "over_cap",
+      "root": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac",
+      "nonce": "44eccfe5254853cc565e78b76256741f",
+      "outcomes": [
+        {
+          "role": "bank",
+          "result": "accepted",
+          "request_digest": "gmDK2tWtwslW2WAisDsDMFibBt2G7mF5IIjiuCZQjNM",
+          "receipt": {
+            "agent": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+            "seq": 59,
+            "h": "o-yorRH9ZDis7N7o3md9XFgL7UOsltDfK-zz-oAlyzA",
+            "req": "gmDK2tWtwslW2WAisDsDMFibBt2G7mF5IIjiuCZQjNM",
+            "sig": "rilg-CUZs3e3qwJ7I8HXOPSiQmJce6sGpZNo2gLODbQixRGP84RQrcby8r12m_yjjjFsL7aoITKedeTfzXLdDQ"
+          }
+        },
+        {
+          "role": "wallet",
+          "result": "authority_refused_budget",
+          "refusal": {
+            "type": "budget-refusal",
+            "root": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac",
+            "audience": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+            "effect_id": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac-wallet",
+            "unit": "USD",
+            "amount": 400,
+            "sig": "A8tSD0rHiD5giyTb1bkHyfI7btwHNOfrpOUZo_CeOu263lzTNOyE-EYV1lZBc5NZNkFQHToAOTemRrnwIRQLDg"
+          }
+        }
+      ],
+      "statements": {
+        "authority": {
+          "type": "trip-observation",
+          "role": "authority",
+          "root": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac",
+          "nonce": "44eccfe5254853cc565e78b76256741f",
+          "did": "did:key:z6MknyLMDUUy4Z6T9kSrjY5FibzHMQo3Zo58S8XFefPAtJAi",
+          "committed": 450,
+          "reserved": 0,
+          "cap": 800,
+          "sig": "KXzo-gGxKoXqdgsKLhO2xCBPV2vJa_qGiFvdYO0ntFfJGT_0OQYIunTac3szo9BrHnNpEtHJYQw5n6Tr7818Bw"
+        },
+        "bank": {
+          "type": "trip-observation",
+          "role": "bank",
+          "root": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac",
+          "nonce": "44eccfe5254853cc565e78b76256741f",
+          "did": "did:key:z6Mkmfa11tRGiG1BTbT7kMPTFh3MMRoUS925gUbT311oznvp",
+          "postings": [
+            {
+              "effect_id": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac-bank",
+              "action": "payment.charge",
+              "merchant": "skyways",
+              "currency": "USD",
+              "amount": 450
+            }
+          ],
+          "sig": "SBhoN4qzrb7ONXLL_vZs5jI96dC01AIZWrWLyHMV4mJUKuc2ZSARhhzwqazrPUhclFwznuWKm07Edq_79h8qBA"
+        },
+        "wallet": {
+          "type": "trip-observation",
+          "role": "wallet",
+          "root": "QeLw-7a9AEJrUXzLNGXSrRtQTtAT1DyMxYKFCj7eIac",
+          "nonce": "44eccfe5254853cc565e78b76256741f",
+          "did": "did:key:z6Mkh8p9S6t4J4YqDUkuravpdBbWv6fnhrcsFEmnkRWqydZP",
+          "postings": [],
+          "sig": "nZ5hRhcPIXAicQWawDIEPoxEVG1JoSKBR8DlJsxZshyQ5PINkfvnaESrneJ-lwhdNuce07Mxtql8TUqZ8U2FCQ"
+        }
+      }
+    }
+  ],
+  "sig": "5jtohYzPYNUk24rLiijGnyixx-dv9KB4TT23L-_fBPNwnexSt03C8tD8GFVb_nf7z_PWOBm6jwrsPUC5jksxBg"
+}

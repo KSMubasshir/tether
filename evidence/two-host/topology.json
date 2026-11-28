@@ -1,0 +1,33 @@
+{
+  "completed_utc": "2026-11-26T03:41:08.011364+00:00",
+  "challenge": "3c523e913e0a92b59924140d256e398266d9f3bc89d4c050",
+  "hosts": {
+    "coordinator": {
+      "os": "Ubuntu 24.04.3 LTS",
+      "kernel_release": "7.0.0-43-generic",
+      "architecture": "x86_64",
+      "python": "3.12.3",
+      "payment_runtime_sha256": "d74dc2b0666dbd03e11532bc371847e115847096dfdee40c74953f8fa45b53dd",
+      "challenged_boot_sha256": "ee25346ff267b66bae10ae1a25ed10495976c4ea9910f9fe3f751caead6a327b",
+      "roles": [
+        "issuer",
+        "authority",
+        "bank"
+      ]
+    },
+    "wallet": {
+      "os": "Ubuntu 20.04.6 LTS",
+      "kernel_release": "5.4.0-216-generic",
+      "architecture": "x86_64",
+      "python": "3.12.16",
+      "payment_runtime_sha256": "d74dc2b0666dbd03e11532bc371847e115847096dfdee40c74953f8fa45b53dd",
+      "challenged_boot_sha256": "bad1f649faeb919b029b3ce32e4935d76e500d1df535315efd7dd672378893fe",
+      "roles": [
+        "wallet"
+      ]
+    }
+  },
+  "transport": "CA-verified HTTPS carried through loopback-bound OpenSSH forwards",
+  "wallet_bootstrap_sha256": "3c3bab9452db8cd347c0d66ce8062d24d8d003dcbb8ed12072a89a41a5cd4fa0",
+  "launcher_sha256": "d48dc2ec95ee60ebe0c33a158796035b728d6bb238d89aba5177237317e36178"
+}

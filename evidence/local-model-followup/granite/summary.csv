@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+granite4.2:8b,offboarding,B0,10,10,0
+granite4.2:8b,offboarding,Ours,10,10,0
+granite4.2:8b,trip,B0,10,10,0
+granite4.2:8b,trip,Ours,10,10,0

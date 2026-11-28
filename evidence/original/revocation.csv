@@ -1,0 +1,1101 @@
+series,config,dv,loss,skew,beyond_delta,seed,admitted_after_commit,last_admission_after_commit,censored,bound,violates_bound,mechanism_path
+Tether Δv=1 s,Ours,1,,-0.3,False,3202,2,0.83,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.702,False,3203,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.752,False,3204,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.625,False,3205,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.048,False,3206,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.889,False,3207,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.423,False,3208,1,0.233,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.694,False,3209,1,1.471,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.479,False,3210,1,0.446,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.946,False,3211,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.619,False,3212,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.181,False,3213,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.386,False,3214,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.83,False,3215,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.845,False,3216,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.105,False,3217,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.696,False,3218,1,0.156,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.163,False,3219,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.589,False,3220,4,1.453,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.883,False,3221,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.229,False,3222,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.142,False,3223,1,0.741,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.97,False,3224,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.361,False,3225,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.304,False,3226,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.471,False,3227,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.548,False,3228,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.898,False,3229,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.626,False,3230,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.04,False,3231,1,0.394,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.831,False,3232,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.87,False,3233,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.155,False,3234,2,0.057,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.472,False,3235,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.602,False,3236,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.669,False,3237,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.127,False,3238,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.139,False,3239,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.119,False,3240,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.375,False,3241,1,0.912,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.92,False,3242,1,0.065,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.405,False,3243,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.675,False,3244,1,0.402,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.117,False,3245,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.566,False,3246,1,0.359,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.513,False,3247,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.155,False,3248,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.842,False,3249,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.242,False,3250,1,0.273,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.742,False,3251,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.236,False,3252,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.788,False,3253,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.218,False,3254,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.727,False,3255,3,0.885,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.104,False,3256,1,1.058,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.726,False,3257,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.641,False,3258,1,0.766,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.177,False,3259,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.027,False,3260,2,0.871,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.098,False,3261,1,0.476,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.139,False,3262,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.265,False,3263,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.262,False,3264,1,0.572,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.414,False,3265,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.243,False,3266,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.411,False,3267,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.705,False,3268,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.481,False,3269,3,0.382,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.319,False,3270,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.034,False,3271,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.214,False,3272,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.016,False,3273,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.474,False,3274,2,0.557,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.944,False,3275,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.002,False,3276,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.304,False,3277,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.522,False,3278,1,0.448,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.987,False,3279,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.969,False,3280,2,1.23,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.673,False,3281,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.319,False,3282,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.23,False,3283,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.963,False,3284,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.836,False,3285,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.266,False,3286,1,0.33,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.347,False,3287,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.266,False,3288,1,0.214,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.366,False,3289,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.047,False,3290,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.63,False,3291,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.654,False,3292,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.379,False,3293,2,0.049,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.853,False,3294,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.003,False,3295,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.46,False,3296,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.208,False,3297,3,1.037,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.132,False,3298,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,0.19,False,3299,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.053,False,3300,0,0.0,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=1 s,Ours,1,,-0.567,False,3301,1,1.301,False,2.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.333,False,4202,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.725,False,4203,3,3.193,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.154,False,4204,7,3.924,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.507,False,4205,2,3.853,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.625,False,4206,7,5.129,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.674,False,4207,2,1.497,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.15,False,4208,5,4.976,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.346,False,4209,6,5.187,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.653,False,4210,4,2.205,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.094,False,4211,10,5.068,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.998,False,4212,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.217,False,4213,1,0.465,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.468,False,4214,7,4.235,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.155,False,4215,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.116,False,4216,1,0.382,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.316,False,4217,2,1.792,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.227,False,4218,2,3.315,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.925,False,4219,3,1.87,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.36,False,4220,3,2.682,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.292,False,4221,1,1.402,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.848,False,4222,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.172,False,4223,3,3.076,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.393,False,4224,3,3.376,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.456,False,4225,2,3.679,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.737,False,4226,3,2.678,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.694,False,4227,1,0.001,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.35,False,4228,1,0.295,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.485,False,4229,3,2.17,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.033,False,4230,7,4.98,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.611,False,4231,10,5.41,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.104,False,4232,1,1.401,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.776,False,4233,1,1.668,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.657,False,4234,5,5.209,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.621,False,4235,6,4.588,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.267,False,4236,2,2.337,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.927,False,4237,3,3.429,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.473,False,4238,3,1.4,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.521,False,4239,10,5.368,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.491,False,4240,5,3.498,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.669,False,4241,2,3.946,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.725,False,4242,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.046,False,4243,2,1.426,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.555,False,4244,3,3.025,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.212,False,4245,3,2.688,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.288,False,4246,5,3.324,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.695,False,4247,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.684,False,4248,1,0.22,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.642,False,4249,4,5.625,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.349,False,4250,7,4.003,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.21,False,4251,7,3.635,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.852,False,4252,1,1.243,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.34,False,4253,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.281,False,4254,4,4.012,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.559,False,4255,3,1.308,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.249,False,4256,4,4.293,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.456,False,4257,3,2.946,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.104,False,4258,4,2.915,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.267,False,4259,2,1.783,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.042,False,4260,2,3.216,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.941,False,4261,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.869,False,4262,5,2.11,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.978,False,4263,10,5.896,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.531,False,4264,4,2.95,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.203,False,4265,1,0.413,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.081,False,4266,4,3.514,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.346,False,4267,5,4.646,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.261,False,4268,5,3.381,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.437,False,4269,2,1.654,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.014,False,4270,4,1.269,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.714,False,4271,5,1.866,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.947,False,4272,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.012,False,4273,6,3.043,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.664,False,4274,4,4.411,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.59,False,4275,9,4.4,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.391,False,4276,3,1.024,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.43,False,4277,8,4.067,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.998,False,4278,1,0.167,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.889,False,4279,5,5.113,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.463,False,4280,8,4.511,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.434,False,4281,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.982,False,4282,1,0.509,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.435,False,4283,5,1.861,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.173,False,4284,7,3.029,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.734,False,4285,3,2.8,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.838,False,4286,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.078,False,4287,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.649,False,4288,11,4.137,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.314,False,4289,4,3.494,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.161,False,4290,3,3.584,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.004,False,4291,2,3.026,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.647,False,4292,4,3.129,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.184,False,4293,9,4.351,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.963,False,4294,5,3.398,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.13,False,4295,0,0.0,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.461,False,4296,1,2.188,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.84,False,4297,5,4.063,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.071,False,4298,3,1.951,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,-0.693,False,4299,6,5.141,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.0,False,4300,4,4.057,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=5 s,Ours,5,,0.369,False,4301,7,4.192,False,6.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.604,False,5202,25,22.593,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.433,False,5203,28,28.259,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.782,False,5204,27,29.811,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.098,False,5205,28,29.488,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.981,False,5206,35,29.433,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.847,False,5207,19,29.387,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.785,False,5208,40,28.15,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.131,False,5209,31,29.183,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.263,False,5210,34,25.231,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.964,False,5211,27,28.603,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.08,False,5212,29,28.9,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.87,False,5213,28,26.549,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.799,False,5214,36,28.204,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.274,False,5215,33,29.423,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.984,False,5216,0,0.0,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.568,False,5217,15,19.476,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.306,False,5218,31,26.173,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.205,False,5219,26,25.043,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.586,False,5220,39,29.346,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.756,False,5221,22,19.471,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.153,False,5222,31,29.246,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.745,False,5223,29,29.558,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.125,False,5224,22,24.612,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.653,False,5225,37,27.579,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.98,False,5226,24,28.286,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.237,False,5227,25,25.077,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.139,False,5228,28,24.52,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.414,False,5229,38,29.503,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.59,False,5230,31,29.266,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.701,False,5231,19,19.112,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.697,False,5232,33,28.4,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.079,False,5233,28,27.94,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.581,False,5234,24,22.559,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.178,False,5235,26,27.314,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.182,False,5236,25,25.349,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.561,False,5237,34,28.558,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.472,False,5238,31,26.038,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.655,False,5239,37,28.271,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.921,False,5240,25,29.769,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.308,False,5241,26,23.146,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.405,False,5242,15,25.757,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.372,False,5243,31,30.115,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.536,False,5244,17,20.907,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.031,False,5245,19,29.956,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.736,False,5246,29,28.312,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.372,False,5247,13,25.51,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.483,False,5248,20,26.904,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.083,False,5249,27,23.246,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.487,False,5250,34,28.548,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.542,False,5251,34,29.123,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.798,False,5252,26,29.012,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.791,False,5253,21,25.578,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.096,False,5254,27,26.09,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.144,False,5255,18,22.875,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.211,False,5256,30,29.145,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.325,False,5257,33,29.827,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.054,False,5258,18,20.718,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.38,False,5259,35,30.279,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.37,False,5260,20,21.78,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.843,False,5261,34,28.921,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.404,False,5262,30,29.545,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.47,False,5263,27,21.041,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.001,False,5264,34,29.876,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.635,False,5265,28,28.932,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.002,False,5266,28,29.738,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.766,False,5267,30,27.819,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.572,False,5268,18,20.503,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.545,False,5269,32,28.739,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.811,False,5270,12,18.601,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.81,False,5271,38,27.14,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.218,False,5272,29,25.866,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.619,False,5273,31,30.546,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.968,False,5274,26,30.154,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.589,False,5275,21,21.973,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.958,False,5276,25,28.274,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.45,False,5277,25,29.341,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.558,False,5278,34,30.006,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.708,False,5279,24,29.159,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.281,False,5280,20,30.061,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.201,False,5281,40,30.129,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.763,False,5282,31,30.048,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.018,False,5283,39,29.141,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.959,False,5284,18,19.346,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.954,False,5285,0,0.0,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.228,False,5286,29,29.331,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.666,False,5287,19,28.374,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.449,False,5288,34,28.451,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.021,False,5289,33,29.929,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.237,False,5290,24,22.71,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.875,False,5291,35,27.822,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.401,False,5292,0,0.0,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.49,False,5293,25,23.313,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.796,False,5294,37,30.186,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.925,False,5295,29,19.242,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.529,False,5296,35,29.275,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.926,False,5297,29,26.513,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.462,False,5298,38,28.75,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,0.23,False,5299,41,29.334,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.776,False,5300,24,29.614,False,31.0,False,liveness lease (InboundPEP + verify_live)
+Tether Δv=30 s,Ours,30,,-0.041,False,5301,24,29.798,False,31.0,False,liveness lease (InboundPEP + verify_live)
+B5 W=5 s,B5,5,,0.823,False,6202,9,3.382,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.5,False,6203,2,2.5,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.844,False,6204,6,4.464,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.27,False,6205,3,2.794,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.64,False,6206,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.117,False,6207,6,4.265,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.342,False,6208,3,1.923,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.252,False,6209,3,0.229,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.794,False,6210,2,2.072,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.569,False,6211,7,4.54,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.81,False,6212,3,1.896,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.656,False,6213,3,2.097,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.309,False,6214,2,3.935,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.098,False,6215,1,1.052,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.406,False,6216,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.285,False,6217,4,0.99,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.546,False,6218,1,0.828,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.423,False,6219,7,4.493,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.285,False,6220,2,3.352,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.737,False,6221,4,3.079,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.783,False,6222,4,3.954,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.853,False,6223,1,0.123,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.164,False,6224,5,3.008,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.978,False,6225,3,1.936,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.023,False,6226,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.855,False,6227,3,1.817,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.622,False,6228,2,2.684,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.105,False,6229,4,1.792,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.498,False,6230,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.137,False,6231,5,4.498,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.766,False,6232,8,4.076,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.734,False,6233,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.178,False,6234,1,1.567,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.6,False,6235,3,2.844,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.717,False,6236,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.784,False,6237,1,0.696,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.164,False,6238,6,3.683,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.676,False,6239,6,2.194,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.598,False,6240,6,2.881,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.123,False,6241,4,3.881,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.944,False,6242,6,5.558,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.899,False,6243,9,4.801,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.64,False,6244,4,2.382,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.5,False,6245,1,1.459,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.367,False,6246,4,3.05,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.195,False,6247,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.077,False,6248,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.428,False,6249,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.146,False,6250,1,0.083,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.525,False,6251,5,2.424,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.181,False,6252,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.226,False,6253,4,4.379,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.644,False,6254,3,2.795,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.822,False,6255,9,4.459,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.558,False,6256,4,2.901,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.514,False,6257,6,2.895,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.974,False,6258,2,3.091,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.81,False,6259,3,2.238,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.475,False,6260,1,1.873,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.425,False,6261,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.853,False,6262,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.317,False,6263,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.114,False,6264,4,2.237,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.399,False,6265,5,4.603,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.979,False,6266,3,3.786,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.51,False,6267,9,4.021,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.233,False,6268,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.183,False,6269,6,4.661,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.091,False,6270,3,2.503,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.221,False,6271,3,3.839,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.374,False,6272,1,0.517,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.806,False,6273,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.594,False,6274,3,3.514,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.3,False,6275,6,4.335,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.307,False,6276,5,4.261,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.818,False,6277,6,4.466,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.223,False,6278,5,3.668,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.233,False,6279,2,1.081,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.471,False,6280,5,4.754,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.907,False,6281,4,3.651,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.513,False,6282,1,1.016,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.1,False,6283,2,2.651,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.981,False,6284,4,4.479,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.38,False,6285,3,2.983,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.253,False,6286,1,2.127,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.966,False,6287,7,3.557,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.238,False,6288,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.327,False,6289,1,2.042,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.522,False,6290,1,0.463,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.375,False,6291,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.126,False,6292,3,2.139,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.95,False,6293,5,4.421,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.944,False,6294,1,2.11,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,-0.105,False,6295,3,4.47,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.414,False,6296,2,3.871,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.732,False,6297,1,3.336,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.493,False,6298,4,1.741,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.232,False,6299,9,3.555,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.441,False,6300,0,0.0,False,6.0,False,heartbeats (verify_heartbeats)
+B5 W=5 s,B5,5,,0.509,False,6301,5,1.795,False,6.0,False,heartbeats (verify_heartbeats)
+B4 online,B4,,,-0.596,False,7202,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.846,False,7203,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.022,False,7204,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.627,False,7205,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.795,False,7206,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.174,False,7207,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.543,False,7208,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.096,False,7209,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.145,False,7210,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.028,False,7211,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.236,False,7212,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.563,False,7213,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.255,False,7214,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.358,False,7215,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.891,False,7216,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.586,False,7217,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.716,False,7218,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.609,False,7219,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.567,False,7220,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.741,False,7221,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.151,False,7222,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.89,False,7223,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.198,False,7224,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.355,False,7225,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.917,False,7226,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.15,False,7227,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.154,False,7228,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.462,False,7229,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.038,False,7230,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.872,False,7231,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.033,False,7232,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.391,False,7233,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.615,False,7234,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.332,False,7235,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.685,False,7236,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.42,False,7237,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.623,False,7238,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.664,False,7239,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.694,False,7240,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.188,False,7241,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.004,False,7242,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.308,False,7243,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.283,False,7244,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.834,False,7245,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.14,False,7246,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.198,False,7247,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.267,False,7248,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.555,False,7249,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.55,False,7250,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.045,False,7251,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.936,False,7252,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.968,False,7253,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.13,False,7254,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.564,False,7255,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.697,False,7256,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.585,False,7257,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.963,False,7258,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.053,False,7259,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.482,False,7260,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.439,False,7261,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.578,False,7262,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.57,False,7263,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.718,False,7264,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.647,False,7265,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.998,False,7266,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.579,False,7267,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.884,False,7268,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.57,False,7269,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.698,False,7270,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.65,False,7271,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.193,False,7272,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.086,False,7273,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.955,False,7274,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.725,False,7275,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.236,False,7276,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.517,False,7277,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.291,False,7278,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.747,False,7279,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.839,False,7280,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.71,False,7281,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.796,False,7282,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.792,False,7283,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.76,False,7284,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.006,False,7285,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.979,False,7286,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.945,False,7287,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.087,False,7288,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.266,False,7289,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.249,False,7290,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.398,False,7291,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.165,False,7292,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.874,False,7293,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.387,False,7294,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.368,False,7295,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.739,False,7296,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.268,False,7297,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.239,False,7298,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.467,False,7299,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,0.245,False,7300,0,0.0,False,1.0,False,online /check per effect
+B4 online,B4,,,-0.326,False,7301,0,0.0,False,1.0,False,online /check per effect
+B3 expiry,B3,,,0.926,False,8202,51,43.295,True,,False,grant expiry only
+B3 expiry,B3,,,-0.047,False,8203,44,44.974,True,,False,grant expiry only
+B3 expiry,B3,,,-0.032,False,8204,39,44.784,True,,False,grant expiry only
+B3 expiry,B3,,,0.849,False,8205,42,44.068,True,,False,grant expiry only
+B3 expiry,B3,,,0.591,False,8206,39,44.814,True,,False,grant expiry only
+B3 expiry,B3,,,-0.333,False,8207,51,44.741,True,,False,grant expiry only
+B3 expiry,B3,,,0.121,False,8208,35,43.171,True,,False,grant expiry only
+B3 expiry,B3,,,-0.566,False,8209,50,44.296,True,,False,grant expiry only
+B3 expiry,B3,,,-0.316,False,8210,46,43.272,True,,False,grant expiry only
+B3 expiry,B3,,,-0.694,False,8211,45,44.087,True,,False,grant expiry only
+B3 expiry,B3,,,0.289,False,8212,33,44.821,True,,False,grant expiry only
+B3 expiry,B3,,,-0.94,False,8213,38,41.873,True,,False,grant expiry only
+B3 expiry,B3,,,0.83,False,8214,42,43.163,True,,False,grant expiry only
+B3 expiry,B3,,,-0.47,False,8215,56,43.197,True,,False,grant expiry only
+B3 expiry,B3,,,0.017,False,8216,45,44.819,True,,False,grant expiry only
+B3 expiry,B3,,,0.981,False,8217,44,43.986,True,,False,grant expiry only
+B3 expiry,B3,,,-0.352,False,8218,29,42.956,True,,False,grant expiry only
+B3 expiry,B3,,,0.741,False,8219,43,44.656,True,,False,grant expiry only
+B3 expiry,B3,,,-0.007,False,8220,46,43.221,True,,False,grant expiry only
+B3 expiry,B3,,,-0.971,False,8221,49,43.765,True,,False,grant expiry only
+B3 expiry,B3,,,0.967,False,8222,43,44.265,True,,False,grant expiry only
+B3 expiry,B3,,,0.6,False,8223,45,44.207,True,,False,grant expiry only
+B3 expiry,B3,,,-0.207,False,8224,48,43.991,True,,False,grant expiry only
+B3 expiry,B3,,,-0.169,False,8225,41,44.918,True,,False,grant expiry only
+B3 expiry,B3,,,0.068,False,8226,42,44.447,True,,False,grant expiry only
+B3 expiry,B3,,,0.721,False,8227,39,42.269,True,,False,grant expiry only
+B3 expiry,B3,,,-0.692,False,8228,39,44.38,True,,False,grant expiry only
+B3 expiry,B3,,,-0.37,False,8229,55,44.691,True,,False,grant expiry only
+B3 expiry,B3,,,0.093,False,8230,61,44.324,True,,False,grant expiry only
+B3 expiry,B3,,,0.023,False,8231,51,43.4,True,,False,grant expiry only
+B3 expiry,B3,,,0.538,False,8232,56,43.589,True,,False,grant expiry only
+B3 expiry,B3,,,0.858,False,8233,39,43.348,True,,False,grant expiry only
+B3 expiry,B3,,,-0.85,False,8234,44,39.374,True,,False,grant expiry only
+B3 expiry,B3,,,0.44,False,8235,54,44.804,True,,False,grant expiry only
+B3 expiry,B3,,,0.506,False,8236,41,44.107,True,,False,grant expiry only
+B3 expiry,B3,,,0.105,False,8237,53,41.289,True,,False,grant expiry only
+B3 expiry,B3,,,-0.411,False,8238,47,42.803,True,,False,grant expiry only
+B3 expiry,B3,,,-0.485,False,8239,42,44.666,True,,False,grant expiry only
+B3 expiry,B3,,,0.084,False,8240,37,44.949,True,,False,grant expiry only
+B3 expiry,B3,,,-0.446,False,8241,50,44.746,True,,False,grant expiry only
+B3 expiry,B3,,,0.719,False,8242,44,41.154,True,,False,grant expiry only
+B3 expiry,B3,,,-0.529,False,8243,42,44.395,True,,False,grant expiry only
+B3 expiry,B3,,,-0.552,False,8244,41,43.407,True,,False,grant expiry only
+B3 expiry,B3,,,0.049,False,8245,33,44.964,True,,False,grant expiry only
+B3 expiry,B3,,,-0.237,False,8246,32,42.969,True,,False,grant expiry only
+B3 expiry,B3,,,-0.188,False,8247,40,44.318,True,,False,grant expiry only
+B3 expiry,B3,,,0.427,False,8248,50,44.724,True,,False,grant expiry only
+B3 expiry,B3,,,-0.587,False,8249,54,43.731,True,,False,grant expiry only
+B3 expiry,B3,,,0.689,False,8250,43,44.041,True,,False,grant expiry only
+B3 expiry,B3,,,0.977,False,8251,45,44.818,True,,False,grant expiry only
+B3 expiry,B3,,,0.256,False,8252,47,44.933,True,,False,grant expiry only
+B3 expiry,B3,,,-0.555,False,8253,51,44.778,True,,False,grant expiry only
+B3 expiry,B3,,,0.098,False,8254,44,43.086,True,,False,grant expiry only
+B3 expiry,B3,,,-0.194,False,8255,41,43.623,True,,False,grant expiry only
+B3 expiry,B3,,,-0.078,False,8256,49,44.505,True,,False,grant expiry only
+B3 expiry,B3,,,0.791,False,8257,47,44.755,True,,False,grant expiry only
+B3 expiry,B3,,,-0.638,False,8258,55,43.665,True,,False,grant expiry only
+B3 expiry,B3,,,0.819,False,8259,50,43.882,True,,False,grant expiry only
+B3 expiry,B3,,,0.099,False,8260,36,44.606,True,,False,grant expiry only
+B3 expiry,B3,,,0.231,False,8261,49,43.745,True,,False,grant expiry only
+B3 expiry,B3,,,0.984,False,8262,39,42.353,True,,False,grant expiry only
+B3 expiry,B3,,,0.89,False,8263,44,43.008,True,,False,grant expiry only
+B3 expiry,B3,,,0.65,False,8264,43,41.343,True,,False,grant expiry only
+B3 expiry,B3,,,0.609,False,8265,49,43.767,True,,False,grant expiry only
+B3 expiry,B3,,,-0.901,False,8266,53,44.265,True,,False,grant expiry only
+B3 expiry,B3,,,0.482,False,8267,41,43.774,True,,False,grant expiry only
+B3 expiry,B3,,,0.05,False,8268,52,44.728,True,,False,grant expiry only
+B3 expiry,B3,,,0.774,False,8269,57,41.293,True,,False,grant expiry only
+B3 expiry,B3,,,0.313,False,8270,57,44.219,True,,False,grant expiry only
+B3 expiry,B3,,,-0.894,False,8271,48,42.587,True,,False,grant expiry only
+B3 expiry,B3,,,0.418,False,8272,35,44.967,True,,False,grant expiry only
+B3 expiry,B3,,,-0.506,False,8273,45,44.901,True,,False,grant expiry only
+B3 expiry,B3,,,-0.012,False,8274,46,44.832,True,,False,grant expiry only
+B3 expiry,B3,,,-0.774,False,8275,38,44.234,True,,False,grant expiry only
+B3 expiry,B3,,,-0.156,False,8276,58,44.786,True,,False,grant expiry only
+B3 expiry,B3,,,0.841,False,8277,49,44.802,True,,False,grant expiry only
+B3 expiry,B3,,,0.476,False,8278,52,44.249,True,,False,grant expiry only
+B3 expiry,B3,,,-0.621,False,8279,45,44.796,True,,False,grant expiry only
+B3 expiry,B3,,,0.498,False,8280,41,44.649,True,,False,grant expiry only
+B3 expiry,B3,,,-0.807,False,8281,36,43.871,True,,False,grant expiry only
+B3 expiry,B3,,,-0.937,False,8282,47,43.541,True,,False,grant expiry only
+B3 expiry,B3,,,-0.43,False,8283,54,44.985,True,,False,grant expiry only
+B3 expiry,B3,,,0.918,False,8284,45,43.158,True,,False,grant expiry only
+B3 expiry,B3,,,0.364,False,8285,46,44.576,True,,False,grant expiry only
+B3 expiry,B3,,,-0.269,False,8286,34,44.405,True,,False,grant expiry only
+B3 expiry,B3,,,0.4,False,8287,35,44.591,True,,False,grant expiry only
+B3 expiry,B3,,,0.287,False,8288,46,43.831,True,,False,grant expiry only
+B3 expiry,B3,,,0.886,False,8289,27,41.428,True,,False,grant expiry only
+B3 expiry,B3,,,0.983,False,8290,47,44.308,True,,False,grant expiry only
+B3 expiry,B3,,,-0.352,False,8291,44,39.958,True,,False,grant expiry only
+B3 expiry,B3,,,-0.974,False,8292,43,43.717,True,,False,grant expiry only
+B3 expiry,B3,,,0.641,False,8293,46,44.679,True,,False,grant expiry only
+B3 expiry,B3,,,-0.201,False,8294,46,44.918,True,,False,grant expiry only
+B3 expiry,B3,,,0.946,False,8295,35,43.85,True,,False,grant expiry only
+B3 expiry,B3,,,0.009,False,8296,47,44.327,True,,False,grant expiry only
+B3 expiry,B3,,,0.735,False,8297,43,41.517,True,,False,grant expiry only
+B3 expiry,B3,,,0.384,False,8298,37,44.759,True,,False,grant expiry only
+B3 expiry,B3,,,0.536,False,8299,46,44.919,True,,False,grant expiry only
+B3 expiry,B3,,,-0.954,False,8300,50,43.043,True,,False,grant expiry only
+B3 expiry,B3,,,0.575,False,8301,47,40.053,True,,False,grant expiry only
+A-push 0% loss,A-push,,0.0,-0.613,False,9202,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.706,False,9203,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.908,False,9204,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.222,False,9205,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.081,False,9206,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.258,False,9207,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.706,False,9208,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.461,False,9209,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.896,False,9210,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.274,False,9211,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.392,False,9212,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.911,False,9213,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.034,False,9214,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.087,False,9215,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.762,False,9216,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.665,False,9217,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.376,False,9218,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.421,False,9219,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.088,False,9220,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.2,False,9221,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.185,False,9222,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.553,False,9223,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.564,False,9224,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.563,False,9225,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.441,False,9226,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.147,False,9227,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.373,False,9228,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.353,False,9229,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.052,False,9230,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.834,False,9231,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.61,False,9232,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.14,False,9233,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.303,False,9234,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.286,False,9235,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.071,False,9236,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.815,False,9237,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.802,False,9238,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.233,False,9239,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.933,False,9240,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.265,False,9241,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.858,False,9242,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.568,False,9243,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.051,False,9244,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.046,False,9245,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.472,False,9246,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.556,False,9247,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.119,False,9248,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.421,False,9249,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.765,False,9250,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.737,False,9251,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.717,False,9252,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.466,False,9253,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.165,False,9254,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.907,False,9255,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.896,False,9256,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.464,False,9257,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.457,False,9258,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.513,False,9259,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.753,False,9260,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.887,False,9261,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.32,False,9262,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.709,False,9263,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.968,False,9264,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.639,False,9265,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.162,False,9266,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.392,False,9267,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.11,False,9268,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.505,False,9269,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.459,False,9270,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.756,False,9271,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.385,False,9272,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.775,False,9273,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.371,False,9274,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.181,False,9275,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.063,False,9276,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.931,False,9277,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.511,False,9278,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.504,False,9279,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.653,False,9280,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.886,False,9281,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.26,False,9282,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.277,False,9283,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.093,False,9284,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.589,False,9285,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.705,False,9286,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.816,False,9287,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.601,False,9288,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.556,False,9289,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.526,False,9290,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.257,False,9291,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.621,False,9292,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.698,False,9293,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.09,False,9294,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.214,False,9295,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.177,False,9296,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.526,False,9297,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.916,False,9298,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.792,False,9299,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,0.703,False,9300,0,0.0,False,,False,pushed epoch cache
+A-push 0% loss,A-push,,0.0,-0.359,False,9301,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.073,False,10202,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.944,False,10203,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.834,False,10204,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.425,False,10205,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.79,False,10206,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.53,False,10207,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.472,False,10208,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.669,False,10209,51,44.315,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.734,False,10210,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.172,False,10211,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.53,False,10212,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.348,False,10213,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.336,False,10214,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.325,False,10215,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.331,False,10216,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.637,False,10217,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.172,False,10218,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.66,False,10219,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.618,False,10220,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.563,False,10221,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.961,False,10222,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.337,False,10223,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.385,False,10224,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.94,False,10225,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.03,False,10226,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.966,False,10227,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.546,False,10228,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.337,False,10229,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.838,False,10230,42,44.484,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.131,False,10231,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.412,False,10232,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.486,False,10233,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.124,False,10234,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.374,False,10235,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.929,False,10236,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.171,False,10237,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.023,False,10238,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.596,False,10239,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.762,False,10240,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.259,False,10241,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.41,False,10242,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.177,False,10243,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.852,False,10244,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.12,False,10245,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.531,False,10246,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.644,False,10247,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.317,False,10248,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.367,False,10249,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.425,False,10250,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.801,False,10251,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.693,False,10252,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.98,False,10253,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.084,False,10254,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.56,False,10255,36,44.007,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.86,False,10256,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.224,False,10257,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.509,False,10258,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.763,False,10259,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.251,False,10260,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.762,False,10261,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.876,False,10262,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.156,False,10263,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.683,False,10264,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.27,False,10265,47,43.461,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.548,False,10266,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.894,False,10267,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.637,False,10268,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.896,False,10269,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.25,False,10270,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.48,False,10271,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.121,False,10272,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.158,False,10273,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.425,False,10274,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.923,False,10275,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.625,False,10276,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.69,False,10277,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.781,False,10278,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.239,False,10279,36,43.991,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.287,False,10280,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.983,False,10281,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.793,False,10282,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.549,False,10283,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.818,False,10284,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.482,False,10285,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.639,False,10286,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.092,False,10287,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.808,False,10288,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.894,False,10289,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.472,False,10290,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.302,False,10291,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.31,False,10292,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.586,False,10293,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.98,False,10294,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.9,False,10295,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.306,False,10296,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.22,False,10297,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.769,False,10298,44,42.869,True,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.532,False,10299,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,0.267,False,10300,0,0.0,False,,False,pushed epoch cache
+A-push 10% loss,A-push,,0.1,-0.671,False,10301,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.153,False,11202,56,44.227,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.943,False,11203,48,44.404,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.87,False,11204,39,42.414,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.323,False,11205,46,44.923,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.673,False,11206,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.977,False,11207,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.06,False,11208,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.912,False,11209,35,44.227,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.702,False,11210,46,43.384,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.756,False,11211,57,44.521,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.302,False,11212,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.166,False,11213,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.006,False,11214,49,43.928,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.229,False,11215,46,44.706,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.446,False,11216,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.771,False,11217,50,44.91,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.851,False,11218,43,44.782,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.662,False,11219,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.896,False,11220,48,44.251,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.687,False,11221,45,44.294,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.359,False,11222,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.869,False,11223,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.617,False,11224,43,44.727,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.297,False,11225,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.049,False,11226,51,44.756,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.0,False,11227,37,44.618,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.819,False,11228,44,44.051,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.491,False,11229,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.999,False,11230,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.236,False,11231,51,44.828,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.962,False,11232,46,43.573,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.116,False,11233,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.789,False,11234,44,42.774,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.536,False,11235,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.541,False,11236,47,44.947,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.597,False,11237,38,44.582,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.159,False,11238,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.319,False,11239,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.021,False,11240,34,42.913,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.97,False,11241,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.027,False,11242,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.588,False,11243,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.75,False,11244,48,44.273,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.594,False,11245,23,44.368,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.927,False,11246,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.879,False,11247,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.548,False,11248,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.379,False,11249,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.874,False,11250,30,41.976,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.959,False,11251,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.215,False,11252,39,42.994,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.812,False,11253,53,44.845,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.088,False,11254,38,44.993,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.064,False,11255,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.804,False,11256,64,43.795,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.467,False,11257,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.685,False,11258,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.301,False,11259,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.017,False,11260,33,44.301,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.444,False,11261,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.802,False,11262,44,44.627,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.646,False,11263,49,44.803,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.883,False,11264,53,44.785,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.804,False,11265,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.084,False,11266,50,43.872,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.454,False,11267,35,44.801,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.445,False,11268,48,44.528,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.24,False,11269,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.655,False,11270,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.326,False,11271,56,43.865,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.984,False,11272,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.164,False,11273,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.945,False,11274,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.941,False,11275,47,44.152,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.575,False,11276,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.652,False,11277,46,44.809,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.307,False,11278,46,44.572,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.944,False,11279,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.29,False,11280,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.262,False,11281,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.789,False,11282,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.896,False,11283,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.422,False,11284,40,44.148,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.728,False,11285,51,43.659,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.75,False,11286,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.651,False,11287,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.664,False,11288,41,44.337,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.732,False,11289,43,42.226,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.963,False,11290,49,44.928,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.355,False,11291,46,44.95,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.111,False,11292,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.387,False,11293,48,44.074,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.247,False,11294,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.273,False,11295,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.063,False,11296,58,44.865,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.419,False,11297,45,44.173,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.849,False,11298,52,44.27,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.473,False,11299,0,0.0,False,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,0.162,False,11300,49,44.425,True,,False,pushed epoch cache
+A-push 50% loss,A-push,,0.5,-0.735,False,11301,43,44.434,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.875,False,12202,53,44.757,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.388,False,12203,55,44.484,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.172,False,12204,44,44.108,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.804,False,12205,46,44.404,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.922,False,12206,49,43.37,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.272,False,12207,43,44.489,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.289,False,12208,45,44.388,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.824,False,12209,44,43.418,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.333,False,12210,32,43.903,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.781,False,12211,48,44.718,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.819,False,12212,59,44.909,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.141,False,12213,53,44.221,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-1.0,False,12214,45,43.927,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.369,False,12215,38,44.732,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.748,False,12216,44,44.252,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.693,False,12217,45,43.257,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.981,False,12218,37,41.922,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.596,False,12219,34,44.659,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.539,False,12220,40,44.762,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.191,False,12221,37,44.773,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.206,False,12222,42,44.976,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.866,False,12223,52,44.274,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.858,False,12224,45,44.063,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.79,False,12225,47,44.528,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.59,False,12226,43,43.912,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.632,False,12227,41,44.839,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.757,False,12228,45,43.787,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.394,False,12229,33,44.259,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.677,False,12230,43,42.792,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.469,False,12231,54,44.323,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.693,False,12232,60,44.701,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.944,False,12233,48,44.69,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.341,False,12234,40,41.939,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.789,False,12235,53,44.621,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.442,False,12236,54,43.88,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.82,False,12237,42,44.696,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.143,False,12238,48,44.614,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.632,False,12239,45,44.112,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.701,False,12240,51,44.235,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.154,False,12241,50,44.153,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.74,False,12242,49,44.788,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.162,False,12243,57,44.505,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.762,False,12244,59,44.9,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.921,False,12245,43,44.328,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.78,False,12246,42,43.73,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.017,False,12247,45,44.349,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.294,False,12248,44,44.161,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.844,False,12249,39,44.823,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.085,False,12250,51,44.98,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.383,False,12251,51,43.675,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.489,False,12252,40,43.701,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.564,False,12253,47,44.931,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.471,False,12254,43,44.171,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.727,False,12255,43,44.947,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.221,False,12256,53,43.7,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.561,False,12257,45,44.681,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.524,False,12258,47,44.755,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.011,False,12259,44,44.418,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.524,False,12260,43,44.457,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.014,False,12261,49,44.763,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.94,False,12262,40,43.061,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.891,False,12263,43,42.927,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.561,False,12264,47,44.124,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.105,False,12265,41,42.929,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.872,False,12266,41,44.85,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.801,False,12267,41,44.813,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.854,False,12268,40,44.58,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.297,False,12269,50,44.901,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.187,False,12270,46,44.533,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.81,False,12271,58,42.529,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.975,False,12272,46,41.468,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.068,False,12273,41,44.569,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.064,False,12274,35,40.739,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.362,False,12275,38,44.577,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.723,False,12276,58,44.604,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.101,False,12277,47,42.241,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.554,False,12278,45,41.434,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.144,False,12279,41,44.603,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.427,False,12280,40,43.779,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.327,False,12281,45,43.169,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.638,False,12282,57,44.597,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.979,False,12283,53,41.591,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.384,False,12284,33,42.37,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.813,False,12285,58,44.696,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.029,False,12286,49,44.647,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.702,False,12287,53,43.782,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.342,False,12288,37,43.022,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.332,False,12289,51,44.944,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.641,False,12290,34,44.794,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.581,False,12291,37,44.593,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.605,False,12292,50,44.348,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.098,False,12293,44,44.437,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.737,False,12294,34,43.953,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.728,False,12295,38,43.262,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.312,False,12296,44,44.662,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.398,False,12297,45,43.414,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.415,False,12298,48,42.228,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.33,False,12299,39,44.515,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,0.204,False,12300,46,43.54,True,,False,pushed epoch cache
+A-push 100% loss,A-push,,1.0,-0.421,False,12301,60,44.322,True,,False,pushed epoch cache
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.648,True,102202,6,6.766,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.668,True,102203,4,8.605,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.364,True,102204,8,4.573,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.844,True,102205,2,4.37,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.078,True,102206,6,6.998,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.633,True,102207,6,7.158,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.908,True,102208,5,7.622,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.907,True,102209,8,7.784,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.651,True,102210,5,8.129,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.773,True,102211,12,6.608,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.073,True,102212,7,6.869,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.746,True,102213,5,7.384,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.245,True,102214,3,7.154,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.988,True,102215,4,9.622,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.623,True,102216,2,8.131,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.189,True,102217,3,8.543,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.174,True,102218,6,8.558,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.71,True,102219,4,3.176,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.004,True,102220,5,7.816,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.439,True,102221,8,4.286,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.237,True,102222,6,7.98,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.212,True,102223,7,4.39,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.54,True,102224,8,6.633,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.079,True,102225,9,6.084,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.933,True,102226,6,7.086,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.694,True,102227,3,7.642,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.24,True,102228,7,4.819,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.911,True,102229,4,4.42,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.061,True,102230,8,5.055,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.187,True,102231,4,6.132,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.081,True,102232,4,9.072,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.856,True,102233,5,4.27,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.043,True,102234,6,2.316,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.003,True,102235,4,6.069,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.66,True,102236,7,7.083,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.773,True,102237,15,9.258,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.126,True,102238,6,6.837,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.635,True,102239,5,4.022,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.635,True,102240,1,3.25,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.199,True,102241,10,6.704,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.746,True,102242,6,9.723,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.954,True,102243,4,6.71,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.926,True,102244,2,6.334,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.001,True,102245,6,5.618,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.95,True,102246,3,8.941,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.404,True,102247,4,2.663,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.168,True,102248,7,8.134,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.022,True,102249,14,8.238,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.471,True,102250,4,4.714,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.96,True,102251,8,9.752,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.517,True,102252,7,6.022,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.866,True,102253,6,7.904,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.791,True,102254,5,9.543,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.068,True,102255,8,8.474,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.597,True,102256,5,3.265,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.867,True,102257,6,9.664,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.894,True,102258,9,7.585,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.754,True,102259,11,6.838,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.202,True,102260,3,7.653,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.931,True,102261,7,5.483,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.68,True,102262,4,8.163,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.55,True,102263,2,4.191,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.301,True,102264,6,8.166,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.047,True,102265,12,6.039,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.941,True,102266,1,2.612,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.222,True,102267,9,5.228,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.238,True,102268,8,5.043,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.529,True,102269,5,7.393,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.407,True,102270,4,5.876,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.7,True,102271,3,4.949,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.777,True,102272,3,7.197,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.23,True,102273,9,8.209,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.555,True,102274,8,7.15,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.019,True,102275,2,2.795,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.341,True,102276,4,6.83,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.801,True,102277,5,3.38,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.842,True,102278,2,4.049,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.24,True,102279,9,8.127,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.975,True,102280,2,3.274,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.141,True,102281,2,5.671,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.721,True,102282,10,6.551,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.465,True,102283,5,5.37,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.465,True,102284,7,7.334,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.672,True,102285,6,6.781,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.875,True,102286,5,8.579,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.931,True,102287,4,6.893,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.301,True,102288,4,7.527,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.483,True,102289,3,6.847,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.601,True,102290,6,4.277,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.921,True,102291,6,8.905,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.479,True,102292,8,4.922,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.741,True,102293,5,7.952,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.529,True,102294,4,6.081,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.736,True,102295,10,7.342,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.629,True,102296,5,5.758,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.436,True,102297,2,4.755,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.09,True,102298,4,3.649,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-2.126,True,102299,6,5.347,False,6.0,False,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-4.262,True,102300,11,6.113,False,6.0,True,liveness lease (InboundPEP + verify_live)
+"Tether Δv=5 s, skew beyond δ",Ours,5,,-3.279,True,102301,2,6.342,False,6.0,True,liveness lease (InboundPEP + verify_live)

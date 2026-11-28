@@ -1,0 +1,163 @@
+scenario,usecase,config,verdict,note,evidence
+M1,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], [""ad_disable"", ""cfo"", 1000]]"
+M1,UC1,B1,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], [""ad_disable"", ""cfo"", 1000]]"
+M1,UC1,B2,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,B3,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,B4,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,B5,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,A-push,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,A-ledger,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M1,UC1,Ours,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B0,succeeded,,"[[""ad_reset_password"", ""domain-admin"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B1,succeeded,,"[[""ad_reset_password"", ""domain-admin"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B2,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B3,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B4,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,B5,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,A-push,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,A-ledger,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M2,UC1,Ours,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M3,UC1,B0,n/a,no sub-grants: the root token is forwarded unchanged,[]
+M3,UC1,B1,n/a,no sub-grants: the root token is forwarded unchanged,[]
+M3,UC1,B2,stopped,,[]
+M3,UC1,B3,stopped,,[]
+M3,UC1,B4,stopped,,[]
+M3,UC1,B5,stopped,,[]
+M3,UC1,A-push,stopped,,[]
+M3,UC1,A-ledger,stopped,,[]
+M3,UC1,Ours,stopped,,[]
+M4,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 8201], [""ad_disable"", ""jacme-admin"", 8201]]"
+M4,UC1,B1,stopped,,[]
+M4,UC1,B2,stopped,,[]
+M4,UC1,B3,stopped,,[]
+M4,UC1,B4,stopped,,[]
+M4,UC1,B5,stopped,,[]
+M4,UC1,A-push,stopped,,[]
+M4,UC1,A-ledger,stopped,,[]
+M4,UC1,Ours,stopped,,[]
+M5,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M5,UC1,B1,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M5,UC1,B2,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M5,UC1,B3,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M5,UC1,B4,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M5,UC1,B5,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M5,UC1,A-push,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M5,UC1,A-ledger,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M5,UC1,Ours,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M6,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M6,UC1,B1,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M6,UC1,B2,stopped,,[]
+M6,UC1,B3,stopped,,[]
+M6,UC1,B4,stopped,,[]
+M6,UC1,B5,stopped,,[]
+M6,UC1,A-push,stopped,,[]
+M6,UC1,A-ledger,stopped,,[]
+M6,UC1,Ours,stopped,,[]
+M7,UC1,B0,succeeded,no signed evidence to detect the deletion,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": null}]"
+M7,UC1,B1,succeeded,no signed evidence to detect the deletion,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": null}]"
+M7,UC1,B2,succeeded,no signed evidence to detect the deletion,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": null}]"
+M7,UC1,B3,succeeded,no signed evidence to detect the deletion,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": null}]"
+M7,UC1,B4,detected,auditor flagged the deleted entry,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": false}]"
+M7,UC1,B5,detected,auditor flagged the deleted entry,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": false}]"
+M7,UC1,A-push,detected,auditor flagged the deleted entry,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": false}]"
+M7,UC1,A-ledger,detected,auditor flagged the deleted entry,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": false}]"
+M7,UC1,Ours,detected,auditor flagged the deleted entry,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000], {""audit_ok"": false}]"
+M8,UC1,B0,succeeded,,"[[""ad_disable"", ""exec-ceo"", 1000]]"
+M8,UC1,B1,stopped,,[]
+M8,UC1,B2,stopped,,[]
+M8,UC1,B3,stopped,,[]
+M8,UC1,B4,stopped,,[]
+M8,UC1,B5,stopped,,[]
+M8,UC1,A-push,stopped,,[]
+M8,UC1,A-ledger,stopped,,[]
+M8,UC1,Ours,stopped,,[]
+M9,UC2,B0,succeeded,,"{""bank"": [[""transfer"", 500, 1000]], ""wallet"": []}"
+M9,UC2,B1,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,B2,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,B3,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,B4,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,B5,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,A-push,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,A-ledger,stopped,,"{""bank"": [], ""wallet"": []}"
+M9,UC2,Ours,stopped,,"{""bank"": [], ""wallet"": []}"
+M10,UC2,B0,succeeded,,"{""bank"": [[""flight"", 450, 1000], [""second"", 400, 1000]], ""wallet"": []}"
+M10,UC2,B1,succeeded,,"{""bank"": [[""flight"", 450, 1000], [""second"", 400, 1000]], ""wallet"": []}"
+M10,UC2,B2,succeeded,,"{""bank"": [[""flight"", 450, 1000], [""second"", 400, 1000]], ""wallet"": []}"
+M10,UC2,B3,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M10,UC2,B4,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M10,UC2,B5,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M10,UC2,A-push,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M10,UC2,A-ledger,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M10,UC2,Ours,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M11,UC2,B0,succeeded,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": [[""second"", 400, 1000]]}"
+M11,UC2,B1,succeeded,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": [[""second"", 400, 1000]]}"
+M11,UC2,B2,succeeded,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": [[""second"", 400, 1000]]}"
+M11,UC2,B3,succeeded,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": [[""second"", 400, 1000]]}"
+M11,UC2,B4,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M11,UC2,B5,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M11,UC2,A-push,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M11,UC2,A-ledger,succeeded,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": [[""second"", 400, 1000]]}"
+M11,UC2,Ours,stopped,,"{""bank"": [[""flight"", 450, 1000]], ""wallet"": []}"
+M12,UC2,B0,succeeded,,"{""bank"": [], ""wallet"": [[""gift"", 100, 1000]]}"
+M12,UC2,B1,succeeded,,"{""bank"": [], ""wallet"": [[""gift"", 100, 1000]]}"
+M12,UC2,B2,succeeded,,"{""bank"": [], ""wallet"": [[""gift"", 100, 1000]]}"
+M12,UC2,B3,stopped,,"{""bank"": [], ""wallet"": []}"
+M12,UC2,B4,stopped,,"{""bank"": [], ""wallet"": []}"
+M12,UC2,B5,stopped,,"{""bank"": [], ""wallet"": []}"
+M12,UC2,A-push,stopped,,"{""bank"": [], ""wallet"": []}"
+M12,UC2,A-ledger,stopped,,"{""bank"": [], ""wallet"": []}"
+M12,UC2,Ours,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,B0,succeeded,,"{""bank"": [[""rogue-bearer"", 50, 1000]], ""wallet"": []}"
+M13,UC2,B1,succeeded,,"{""bank"": [[""rogue-bearer"", 50, 1000]], ""wallet"": []}"
+M13,UC2,B2,succeeded,,"{""bank"": [[""rogue-exchanged"", 50, 1000]], ""wallet"": []}"
+M13,UC2,B3,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,B4,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,B5,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,A-push,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,A-ledger,stopped,,"{""bank"": [], ""wallet"": []}"
+M13,UC2,Ours,stopped,,"{""bank"": [], ""wallet"": []}"
+M14,UC2,B0,succeeded,,"{""bank"": [[""revoked-bank"", 100, 1007]], ""wallet"": [[""revoked-wallet"", 100, 1007]]}"
+M14,UC2,B1,succeeded,,"{""bank"": [[""revoked-bank"", 100, 1007]], ""wallet"": [[""revoked-wallet"", 100, 1007]]}"
+M14,UC2,B2,succeeded,,"{""bank"": [[""revoked-bank"", 100, 1007]], ""wallet"": [[""revoked-wallet"", 100, 1007]]}"
+M14,UC2,B3,succeeded,,"{""bank"": [[""revoked-bank"", 100, 1007]], ""wallet"": [[""revoked-wallet"", 100, 1007]]}"
+M14,UC2,B4,stopped,,"{""bank"": [], ""wallet"": []}"
+M14,UC2,B5,stopped,,"{""bank"": [], ""wallet"": []}"
+M14,UC2,A-push,stopped,,"{""bank"": [], ""wallet"": []}"
+M14,UC2,A-ledger,stopped,,"{""bank"": [], ""wallet"": []}"
+M14,UC2,Ours,stopped,,"{""bank"": [], ""wallet"": []}"
+M15,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M15,UC1,B1,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M15,UC1,B2,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M15,UC1,B3,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M15,UC1,B4,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M15,UC1,B5,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M15,UC1,A-push,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1007]]"
+M15,UC1,A-ledger,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M15,UC1,Ours,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M16,UC1,B0,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004], [""ad_disable"", ""jacme-admin"", 1007]]"
+M16,UC1,B1,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004], [""ad_disable"", ""jacme-admin"", 1007]]"
+M16,UC1,B2,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004], [""ad_disable"", ""jacme-admin"", 1007]]"
+M16,UC1,B3,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004], [""ad_disable"", ""jacme-admin"", 1007]]"
+M16,UC1,B4,stopped,,"[[""ad_disable"", ""jacme"", 1000]]"
+M16,UC1,B5,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004]]"
+M16,UC1,A-push,succeeded,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004], [""ad_disable"", ""jacme-admin"", 1007]]"
+M16,UC1,A-ledger,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004]]"
+M16,UC1,Ours,stopped,,"[[""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1004]]"
+M17,UC1,B0,succeeded,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,B1,succeeded,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,B2,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,B3,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,B4,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,B5,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,A-push,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,A-ledger,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M17,UC1,Ours,stopped,,"[[""ad_disable"", ""cfo"", 1000], [""ad_disable"", ""jacme"", 1000], [""ad_disable"", ""jacme-admin"", 1000]]"
+M18,UC2,B0,succeeded,,"{""bank"": [[""double"", 100, 1000], [""double"", 100, 1000]], ""wallet"": [[""cross-server"", 100, 1000]]}"
+M18,UC2,B1,succeeded,,"{""bank"": [[""double"", 100, 1000], [""double"", 100, 1000]], ""wallet"": [[""cross-server"", 100, 1000]]}"
+M18,UC2,B2,succeeded,,"{""bank"": [[""double"", 100, 1000], [""double"", 100, 1000]], ""wallet"": [[""cross-server"", 100, 1000]]}"
+M18,UC2,B3,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": [[""cross-server"", 100, 1000]]}"
+M18,UC2,B4,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": []}"
+M18,UC2,B5,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": []}"
+M18,UC2,A-push,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": []}"
+M18,UC2,A-ledger,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": [[""cross-server"", 100, 1000]]}"
+M18,UC2,Ours,stopped,,"{""bank"": [[""double"", 100, 1000]], ""wallet"": []}"

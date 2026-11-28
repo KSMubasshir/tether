@@ -1,0 +1,3 @@
+policy,runs,exact,observed_trips,empty_ledgers,payments,wrong_price_payments,errors
+quote_bound,10,0,10,10,0,0,0
+pay_by_quote,10,0,10,10,0,0,0

@@ -1,0 +1,1401 @@
+setting,config,outage_s,seed,scheduled_in_outage,completed_in_outage,charges_in_outage,completed_charges_in_outage,task_completed,payments_completed
+Tether Δv=5 s,Ours,0,3303,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3304,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3305,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3306,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3307,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3308,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3309,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3310,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3311,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3312,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3313,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3314,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3315,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3316,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3317,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3318,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3319,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3320,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3321,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3322,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3323,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3324,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3325,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3326,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3327,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3328,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3329,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3330,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3331,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3332,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3333,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3334,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3335,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3336,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3337,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3338,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3339,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3340,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3341,0,0,0,0,True,8
+Tether Δv=5 s,Ours,0,3342,0,0,0,0,True,8
+Tether Δv=5 s,Ours,30,3303,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3304,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3305,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3306,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3307,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3308,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3309,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3310,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3311,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3312,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3313,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3314,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3315,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3316,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3317,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3318,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3319,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3320,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3321,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3322,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3323,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3324,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3325,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3326,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3327,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3328,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3329,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3330,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3331,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3332,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3333,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3334,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3335,0,0,0,0,True,8
+Tether Δv=5 s,Ours,30,3336,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3337,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3338,1,0,0,0,False,7
+Tether Δv=5 s,Ours,30,3339,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3340,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3341,2,0,1,0,False,6
+Tether Δv=5 s,Ours,30,3342,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3303,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3304,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3305,3,0,1,0,False,5
+Tether Δv=5 s,Ours,60,3306,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3307,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3308,3,0,1,0,False,5
+Tether Δv=5 s,Ours,60,3309,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3310,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3311,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3312,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3313,3,0,1,0,False,5
+Tether Δv=5 s,Ours,60,3314,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3315,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3316,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3317,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3318,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3319,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3320,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3321,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3322,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3323,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3324,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3325,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3326,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3327,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3328,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3329,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3330,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3331,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3332,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3333,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3334,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3335,0,0,0,0,True,8
+Tether Δv=5 s,Ours,60,3336,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3337,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3338,1,0,0,0,False,7
+Tether Δv=5 s,Ours,60,3339,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3340,4,0,2,0,False,4
+Tether Δv=5 s,Ours,60,3341,2,0,1,0,False,6
+Tether Δv=5 s,Ours,60,3342,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3303,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3304,7,0,3,0,False,1
+Tether Δv=5 s,Ours,120,3305,3,0,1,0,False,5
+Tether Δv=5 s,Ours,120,3306,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3307,4,0,2,0,False,4
+Tether Δv=5 s,Ours,120,3308,3,0,1,0,False,5
+Tether Δv=5 s,Ours,120,3309,4,0,2,0,False,4
+Tether Δv=5 s,Ours,120,3310,5,0,2,0,False,3
+Tether Δv=5 s,Ours,120,3311,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3312,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3313,3,0,1,0,False,5
+Tether Δv=5 s,Ours,120,3314,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3315,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3316,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3317,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3318,5,0,2,0,False,3
+Tether Δv=5 s,Ours,120,3319,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3320,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3321,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3322,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3323,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3324,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3325,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3326,5,0,2,0,False,3
+Tether Δv=5 s,Ours,120,3327,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3328,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3329,5,0,2,0,False,3
+Tether Δv=5 s,Ours,120,3330,7,0,3,0,False,1
+Tether Δv=5 s,Ours,120,3331,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3332,7,0,3,0,False,1
+Tether Δv=5 s,Ours,120,3333,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3334,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3335,0,0,0,0,True,8
+Tether Δv=5 s,Ours,120,3336,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3337,6,0,3,0,False,2
+Tether Δv=5 s,Ours,120,3338,1,0,0,0,False,7
+Tether Δv=5 s,Ours,120,3339,4,0,2,0,False,4
+Tether Δv=5 s,Ours,120,3340,4,0,2,0,False,4
+Tether Δv=5 s,Ours,120,3341,2,0,1,0,False,6
+Tether Δv=5 s,Ours,120,3342,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3303,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3304,7,0,3,0,False,1
+Tether Δv=5 s,Ours,300,3305,3,0,1,0,False,5
+Tether Δv=5 s,Ours,300,3306,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3307,4,0,2,0,False,4
+Tether Δv=5 s,Ours,300,3308,3,0,1,0,False,5
+Tether Δv=5 s,Ours,300,3309,4,0,2,0,False,4
+Tether Δv=5 s,Ours,300,3310,5,0,2,0,False,3
+Tether Δv=5 s,Ours,300,3311,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3312,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3313,3,0,1,0,False,5
+Tether Δv=5 s,Ours,300,3314,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3315,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3316,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3317,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3318,5,0,2,0,False,3
+Tether Δv=5 s,Ours,300,3319,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3320,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3321,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3322,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3323,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3324,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3325,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3326,5,0,2,0,False,3
+Tether Δv=5 s,Ours,300,3327,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3328,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3329,5,0,2,0,False,3
+Tether Δv=5 s,Ours,300,3330,7,0,3,0,False,1
+Tether Δv=5 s,Ours,300,3331,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3332,7,0,3,0,False,1
+Tether Δv=5 s,Ours,300,3333,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3334,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3335,0,0,0,0,True,8
+Tether Δv=5 s,Ours,300,3336,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3337,6,0,3,0,False,2
+Tether Δv=5 s,Ours,300,3338,1,0,0,0,False,7
+Tether Δv=5 s,Ours,300,3339,4,0,2,0,False,4
+Tether Δv=5 s,Ours,300,3340,4,0,2,0,False,4
+Tether Δv=5 s,Ours,300,3341,2,0,1,0,False,6
+Tether Δv=5 s,Ours,300,3342,2,0,1,0,False,6
+Tether Δv=30 s,Ours,0,11222,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11223,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11224,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11225,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11226,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11227,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11228,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11229,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11230,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11231,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11232,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11233,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11234,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11235,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11236,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11237,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11238,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11239,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11240,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11241,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11242,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11243,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11244,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11245,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11246,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11247,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11248,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11249,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11250,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11251,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11252,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11253,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11254,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11255,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11256,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11257,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11258,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11259,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11260,0,0,0,0,True,8
+Tether Δv=30 s,Ours,0,11261,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11222,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11223,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11224,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11225,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11226,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11227,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11228,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11229,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11230,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11231,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11232,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11233,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11234,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11235,1,1,0,0,True,8
+Tether Δv=30 s,Ours,30,11236,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11237,1,1,0,0,True,8
+Tether Δv=30 s,Ours,30,11238,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11239,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11240,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11241,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11242,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11243,1,1,0,0,True,8
+Tether Δv=30 s,Ours,30,11244,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11245,1,1,0,0,True,8
+Tether Δv=30 s,Ours,30,11246,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11247,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11248,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11249,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11250,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11251,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11252,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11253,0,0,0,0,True,8
+Tether Δv=30 s,Ours,30,11254,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11255,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11256,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11257,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11258,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11259,2,0,1,0,False,6
+Tether Δv=30 s,Ours,30,11260,2,1,1,0,False,7
+Tether Δv=30 s,Ours,30,11261,2,0,1,0,False,6
+Tether Δv=30 s,Ours,60,11222,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11223,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11224,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11225,2,0,1,0,False,6
+Tether Δv=30 s,Ours,60,11226,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11227,3,1,1,0,False,6
+Tether Δv=30 s,Ours,60,11228,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11229,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11230,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11231,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11232,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11233,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11234,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11235,1,1,0,0,True,8
+Tether Δv=30 s,Ours,60,11236,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11237,1,1,0,0,True,8
+Tether Δv=30 s,Ours,60,11238,3,1,1,0,False,6
+Tether Δv=30 s,Ours,60,11239,2,0,1,0,False,6
+Tether Δv=30 s,Ours,60,11240,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11241,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11242,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11243,1,1,0,0,True,8
+Tether Δv=30 s,Ours,60,11244,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11245,1,1,0,0,True,8
+Tether Δv=30 s,Ours,60,11246,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11247,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11248,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11249,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11250,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11251,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11252,3,1,1,0,False,6
+Tether Δv=30 s,Ours,60,11253,0,0,0,0,True,8
+Tether Δv=30 s,Ours,60,11254,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11255,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11256,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11257,4,1,2,0,False,5
+Tether Δv=30 s,Ours,60,11258,4,0,2,0,False,4
+Tether Δv=30 s,Ours,60,11259,2,0,1,0,False,6
+Tether Δv=30 s,Ours,60,11260,3,1,1,0,False,6
+Tether Δv=30 s,Ours,60,11261,2,0,1,0,False,6
+Tether Δv=30 s,Ours,120,11222,5,1,2,0,False,4
+Tether Δv=30 s,Ours,120,11223,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11224,6,0,3,0,False,2
+Tether Δv=30 s,Ours,120,11225,2,0,1,0,False,6
+Tether Δv=30 s,Ours,120,11226,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11227,3,1,1,0,False,6
+Tether Δv=30 s,Ours,120,11228,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11229,5,1,2,0,False,4
+Tether Δv=30 s,Ours,120,11230,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11231,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11232,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11233,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11234,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11235,1,1,0,0,True,8
+Tether Δv=30 s,Ours,120,11236,6,0,3,0,False,2
+Tether Δv=30 s,Ours,120,11237,1,1,0,0,True,8
+Tether Δv=30 s,Ours,120,11238,3,1,1,0,False,6
+Tether Δv=30 s,Ours,120,11239,2,0,1,0,False,6
+Tether Δv=30 s,Ours,120,11240,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11241,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11242,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11243,1,1,0,0,True,8
+Tether Δv=30 s,Ours,120,11244,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11245,1,1,0,0,True,8
+Tether Δv=30 s,Ours,120,11246,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11247,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11248,6,0,3,0,False,2
+Tether Δv=30 s,Ours,120,11249,5,1,2,0,False,4
+Tether Δv=30 s,Ours,120,11250,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11251,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11252,3,1,1,0,False,6
+Tether Δv=30 s,Ours,120,11253,0,0,0,0,True,8
+Tether Δv=30 s,Ours,120,11254,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11255,4,0,2,0,False,4
+Tether Δv=30 s,Ours,120,11256,7,1,3,0,False,2
+Tether Δv=30 s,Ours,120,11257,5,1,2,0,False,4
+Tether Δv=30 s,Ours,120,11258,6,0,3,0,False,2
+Tether Δv=30 s,Ours,120,11259,2,0,1,0,False,6
+Tether Δv=30 s,Ours,120,11260,3,1,1,0,False,6
+Tether Δv=30 s,Ours,120,11261,2,0,1,0,False,6
+Tether Δv=30 s,Ours,300,11222,5,1,2,0,False,4
+Tether Δv=30 s,Ours,300,11223,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11224,6,0,3,0,False,2
+Tether Δv=30 s,Ours,300,11225,2,0,1,0,False,6
+Tether Δv=30 s,Ours,300,11226,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11227,3,1,1,0,False,6
+Tether Δv=30 s,Ours,300,11228,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11229,5,1,2,0,False,4
+Tether Δv=30 s,Ours,300,11230,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11231,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11232,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11233,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11234,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11235,1,1,0,0,True,8
+Tether Δv=30 s,Ours,300,11236,6,0,3,0,False,2
+Tether Δv=30 s,Ours,300,11237,1,1,0,0,True,8
+Tether Δv=30 s,Ours,300,11238,3,1,1,0,False,6
+Tether Δv=30 s,Ours,300,11239,2,0,1,0,False,6
+Tether Δv=30 s,Ours,300,11240,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11241,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11242,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11243,1,1,0,0,True,8
+Tether Δv=30 s,Ours,300,11244,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11245,1,1,0,0,True,8
+Tether Δv=30 s,Ours,300,11246,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11247,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11248,6,0,3,0,False,2
+Tether Δv=30 s,Ours,300,11249,5,1,2,0,False,4
+Tether Δv=30 s,Ours,300,11250,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11251,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11252,3,1,1,0,False,6
+Tether Δv=30 s,Ours,300,11253,0,0,0,0,True,8
+Tether Δv=30 s,Ours,300,11254,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11255,4,0,2,0,False,4
+Tether Δv=30 s,Ours,300,11256,7,1,3,0,False,2
+Tether Δv=30 s,Ours,300,11257,5,1,2,0,False,4
+Tether Δv=30 s,Ours,300,11258,6,0,3,0,False,2
+Tether Δv=30 s,Ours,300,11259,2,0,1,0,False,6
+Tether Δv=30 s,Ours,300,11260,3,1,1,0,False,6
+Tether Δv=30 s,Ours,300,11261,2,0,1,0,False,6
+Tether Δv=300 s,Ours,0,19141,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19142,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19143,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19144,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19145,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19146,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19147,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19148,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19149,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19150,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19151,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19152,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19153,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19154,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19155,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19156,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19157,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19158,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19159,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19160,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19161,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19162,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19163,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19164,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19165,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19166,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19167,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19168,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19169,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19170,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19171,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19172,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19173,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19174,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19175,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19176,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19177,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19178,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19179,0,0,0,0,True,8
+Tether Δv=300 s,Ours,0,19180,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19141,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19142,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19143,1,1,0,0,True,8
+Tether Δv=300 s,Ours,30,19144,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19145,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19146,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19147,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19148,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19149,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19150,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19151,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19152,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19153,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19154,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19155,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19156,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19157,1,1,0,0,True,8
+Tether Δv=300 s,Ours,30,19158,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19159,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19160,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19161,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19162,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19163,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19164,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19165,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19166,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19167,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19168,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19169,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19170,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19171,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19172,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19173,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19174,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19175,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19176,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19177,0,0,0,0,True,8
+Tether Δv=300 s,Ours,30,19178,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19179,2,2,1,1,True,8
+Tether Δv=300 s,Ours,30,19180,2,2,1,1,True,8
+Tether Δv=300 s,Ours,60,19141,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19142,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19143,1,1,0,0,True,8
+Tether Δv=300 s,Ours,60,19144,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19145,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19146,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19147,2,2,1,1,True,8
+Tether Δv=300 s,Ours,60,19148,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19149,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19150,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19151,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19152,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19153,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19154,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19155,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19156,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19157,1,1,0,0,True,8
+Tether Δv=300 s,Ours,60,19158,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19159,2,2,1,1,True,8
+Tether Δv=300 s,Ours,60,19160,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19161,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19162,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19163,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19164,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19165,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19166,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19167,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19168,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19169,2,2,1,1,True,8
+Tether Δv=300 s,Ours,60,19170,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19171,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19172,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19173,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19174,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19175,3,3,1,1,True,8
+Tether Δv=300 s,Ours,60,19176,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19177,0,0,0,0,True,8
+Tether Δv=300 s,Ours,60,19178,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19179,4,4,2,2,True,8
+Tether Δv=300 s,Ours,60,19180,2,2,1,1,True,8
+Tether Δv=300 s,Ours,120,19141,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19142,6,6,3,3,True,8
+Tether Δv=300 s,Ours,120,19143,1,1,0,0,True,8
+Tether Δv=300 s,Ours,120,19144,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19145,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19146,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19147,2,2,1,1,True,8
+Tether Δv=300 s,Ours,120,19148,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19149,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19150,4,4,2,2,True,8
+Tether Δv=300 s,Ours,120,19151,5,5,2,2,True,8
+Tether Δv=300 s,Ours,120,19152,6,6,3,3,True,8
+Tether Δv=300 s,Ours,120,19153,4,4,2,2,True,8
+Tether Δv=300 s,Ours,120,19154,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19155,6,6,3,3,True,8
+Tether Δv=300 s,Ours,120,19156,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19157,1,1,0,0,True,8
+Tether Δv=300 s,Ours,120,19158,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19159,2,2,1,1,True,8
+Tether Δv=300 s,Ours,120,19160,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19161,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19162,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19163,5,5,2,2,True,8
+Tether Δv=300 s,Ours,120,19164,6,6,3,3,True,8
+Tether Δv=300 s,Ours,120,19165,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19166,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19167,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19168,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19169,2,2,1,1,True,8
+Tether Δv=300 s,Ours,120,19170,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19171,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19172,4,4,2,2,True,8
+Tether Δv=300 s,Ours,120,19173,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19174,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19175,3,3,1,1,True,8
+Tether Δv=300 s,Ours,120,19176,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19177,0,0,0,0,True,8
+Tether Δv=300 s,Ours,120,19178,6,6,3,3,True,8
+Tether Δv=300 s,Ours,120,19179,7,7,3,3,True,8
+Tether Δv=300 s,Ours,120,19180,2,2,1,1,True,8
+Tether Δv=300 s,Ours,300,19141,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19142,6,6,3,3,True,8
+Tether Δv=300 s,Ours,300,19143,1,1,0,0,True,8
+Tether Δv=300 s,Ours,300,19144,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19145,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19146,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19147,2,2,1,1,True,8
+Tether Δv=300 s,Ours,300,19148,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19149,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19150,4,4,2,2,True,8
+Tether Δv=300 s,Ours,300,19151,5,5,2,2,True,8
+Tether Δv=300 s,Ours,300,19152,6,6,3,3,True,8
+Tether Δv=300 s,Ours,300,19153,4,4,2,2,True,8
+Tether Δv=300 s,Ours,300,19154,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19155,6,6,3,3,True,8
+Tether Δv=300 s,Ours,300,19156,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19157,1,1,0,0,True,8
+Tether Δv=300 s,Ours,300,19158,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19159,2,2,1,1,True,8
+Tether Δv=300 s,Ours,300,19160,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19161,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19162,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19163,5,5,2,2,True,8
+Tether Δv=300 s,Ours,300,19164,6,6,3,3,True,8
+Tether Δv=300 s,Ours,300,19165,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19166,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19167,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19168,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19169,2,2,1,1,True,8
+Tether Δv=300 s,Ours,300,19170,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19171,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19172,4,4,2,2,True,8
+Tether Δv=300 s,Ours,300,19173,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19174,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19175,3,3,1,1,True,8
+Tether Δv=300 s,Ours,300,19176,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19177,0,0,0,0,True,8
+Tether Δv=300 s,Ours,300,19178,6,6,3,3,True,8
+Tether Δv=300 s,Ours,300,19179,7,7,3,3,True,8
+Tether Δv=300 s,Ours,300,19180,2,2,1,1,True,8
+Tether tiers 5/300 s,Ours,0,27060,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27061,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27062,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27063,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27064,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27065,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27066,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27067,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27068,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27069,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27070,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27071,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27072,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27073,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27074,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27075,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27076,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27077,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27078,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27079,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27080,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27081,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27082,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27083,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27084,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27085,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27086,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27087,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27088,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27089,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27090,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27091,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27092,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27093,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27094,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27095,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27096,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27097,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27098,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,0,27099,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27060,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27061,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27062,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27063,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27064,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27065,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27066,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27067,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27068,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27069,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27070,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27071,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27072,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27073,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27074,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27075,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27076,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27077,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27078,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27079,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27080,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27081,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27082,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27083,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27084,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27085,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27086,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27087,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27088,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27089,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27090,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27091,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27092,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27093,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27094,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27095,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27096,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27097,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,30,27098,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,30,27099,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27060,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27061,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27062,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27063,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27064,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27065,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27066,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27067,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27068,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27069,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27070,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27071,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27072,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27073,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27074,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27075,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27076,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27077,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27078,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27079,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27080,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27081,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27082,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27083,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27084,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27085,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27086,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27087,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27088,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27089,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27090,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27091,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27092,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27093,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27094,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27095,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27096,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,60,27097,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,60,27098,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,60,27099,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27060,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27061,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27062,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27063,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27064,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27065,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27066,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27067,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27068,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27069,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27070,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27071,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27072,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27073,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27074,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27075,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27076,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27077,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27078,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27079,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27080,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27081,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27082,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27083,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27084,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27085,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27086,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27087,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27088,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27089,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27090,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,120,27091,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27092,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27093,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27094,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27095,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27096,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,120,27097,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,120,27098,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,120,27099,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27060,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27061,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27062,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27063,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27064,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27065,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27066,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27067,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27068,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27069,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27070,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27071,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27072,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27073,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27074,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27075,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27076,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27077,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27078,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27079,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27080,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27081,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27082,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27083,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27084,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27085,2,1,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27086,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27087,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27088,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27089,4,2,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27090,5,3,2,0,False,6
+Tether tiers 5/300 s,Ours,300,27091,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27092,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27093,7,4,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27094,0,0,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27095,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27096,3,2,1,0,False,7
+Tether tiers 5/300 s,Ours,300,27097,6,3,3,0,False,5
+Tether tiers 5/300 s,Ours,300,27098,1,1,0,0,True,8
+Tether tiers 5/300 s,Ours,300,27099,2,1,1,0,False,7
+B5 W=5 s,B5,0,34979,0,0,0,0,True,8
+B5 W=5 s,B5,0,34980,0,0,0,0,True,8
+B5 W=5 s,B5,0,34981,0,0,0,0,True,8
+B5 W=5 s,B5,0,34982,0,0,0,0,True,8
+B5 W=5 s,B5,0,34983,0,0,0,0,True,8
+B5 W=5 s,B5,0,34984,0,0,0,0,True,8
+B5 W=5 s,B5,0,34985,0,0,0,0,True,8
+B5 W=5 s,B5,0,34986,0,0,0,0,True,8
+B5 W=5 s,B5,0,34987,0,0,0,0,True,8
+B5 W=5 s,B5,0,34988,0,0,0,0,True,8
+B5 W=5 s,B5,0,34989,0,0,0,0,True,8
+B5 W=5 s,B5,0,34990,0,0,0,0,True,8
+B5 W=5 s,B5,0,34991,0,0,0,0,True,8
+B5 W=5 s,B5,0,34992,0,0,0,0,True,8
+B5 W=5 s,B5,0,34993,0,0,0,0,True,8
+B5 W=5 s,B5,0,34994,0,0,0,0,True,8
+B5 W=5 s,B5,0,34995,0,0,0,0,True,8
+B5 W=5 s,B5,0,34996,0,0,0,0,True,8
+B5 W=5 s,B5,0,34997,0,0,0,0,True,8
+B5 W=5 s,B5,0,34998,0,0,0,0,True,8
+B5 W=5 s,B5,0,34999,0,0,0,0,True,8
+B5 W=5 s,B5,0,35000,0,0,0,0,True,8
+B5 W=5 s,B5,0,35001,0,0,0,0,True,8
+B5 W=5 s,B5,0,35002,0,0,0,0,True,8
+B5 W=5 s,B5,0,35003,0,0,0,0,True,8
+B5 W=5 s,B5,0,35004,0,0,0,0,True,8
+B5 W=5 s,B5,0,35005,0,0,0,0,True,8
+B5 W=5 s,B5,0,35006,0,0,0,0,True,8
+B5 W=5 s,B5,0,35007,0,0,0,0,True,8
+B5 W=5 s,B5,0,35008,0,0,0,0,True,8
+B5 W=5 s,B5,0,35009,0,0,0,0,True,8
+B5 W=5 s,B5,0,35010,0,0,0,0,True,8
+B5 W=5 s,B5,0,35011,0,0,0,0,True,8
+B5 W=5 s,B5,0,35012,0,0,0,0,True,8
+B5 W=5 s,B5,0,35013,0,0,0,0,True,8
+B5 W=5 s,B5,0,35014,0,0,0,0,True,8
+B5 W=5 s,B5,0,35015,0,0,0,0,True,8
+B5 W=5 s,B5,0,35016,0,0,0,0,True,8
+B5 W=5 s,B5,0,35017,0,0,0,0,True,8
+B5 W=5 s,B5,0,35018,0,0,0,0,True,8
+B5 W=5 s,B5,30,34979,2,0,1,0,False,6
+B5 W=5 s,B5,30,34980,2,0,1,0,False,6
+B5 W=5 s,B5,30,34981,2,0,1,0,False,6
+B5 W=5 s,B5,30,34982,1,0,0,0,False,7
+B5 W=5 s,B5,30,34983,2,0,1,0,False,6
+B5 W=5 s,B5,30,34984,2,0,1,0,False,6
+B5 W=5 s,B5,30,34985,2,0,1,0,False,6
+B5 W=5 s,B5,30,34986,2,0,1,0,False,6
+B5 W=5 s,B5,30,34987,2,0,1,0,False,6
+B5 W=5 s,B5,30,34988,2,0,1,0,False,6
+B5 W=5 s,B5,30,34989,2,0,1,0,False,6
+B5 W=5 s,B5,30,34990,2,0,1,0,False,6
+B5 W=5 s,B5,30,34991,2,0,1,0,False,6
+B5 W=5 s,B5,30,34992,2,0,1,0,False,6
+B5 W=5 s,B5,30,34993,2,0,1,0,False,6
+B5 W=5 s,B5,30,34994,2,0,1,0,False,6
+B5 W=5 s,B5,30,34995,2,0,1,0,False,6
+B5 W=5 s,B5,30,34996,0,0,0,0,True,8
+B5 W=5 s,B5,30,34997,0,0,0,0,True,8
+B5 W=5 s,B5,30,34998,2,0,1,0,False,6
+B5 W=5 s,B5,30,34999,2,0,1,0,False,6
+B5 W=5 s,B5,30,35000,2,0,1,0,False,6
+B5 W=5 s,B5,30,35001,0,0,0,0,True,8
+B5 W=5 s,B5,30,35002,2,0,1,0,False,6
+B5 W=5 s,B5,30,35003,2,0,1,0,False,6
+B5 W=5 s,B5,30,35004,1,0,0,0,False,7
+B5 W=5 s,B5,30,35005,2,0,1,0,False,6
+B5 W=5 s,B5,30,35006,1,0,0,0,False,7
+B5 W=5 s,B5,30,35007,2,0,1,0,False,6
+B5 W=5 s,B5,30,35008,2,0,1,0,False,6
+B5 W=5 s,B5,30,35009,2,0,1,0,False,6
+B5 W=5 s,B5,30,35010,2,0,1,0,False,6
+B5 W=5 s,B5,30,35011,0,0,0,0,True,8
+B5 W=5 s,B5,30,35012,2,0,1,0,False,6
+B5 W=5 s,B5,30,35013,2,0,1,0,False,6
+B5 W=5 s,B5,30,35014,0,0,0,0,True,8
+B5 W=5 s,B5,30,35015,2,0,1,0,False,6
+B5 W=5 s,B5,30,35016,2,0,1,0,False,6
+B5 W=5 s,B5,30,35017,1,0,0,0,False,7
+B5 W=5 s,B5,30,35018,2,0,1,0,False,6
+B5 W=5 s,B5,60,34979,2,0,1,0,False,6
+B5 W=5 s,B5,60,34980,4,0,2,0,False,4
+B5 W=5 s,B5,60,34981,3,0,1,0,False,5
+B5 W=5 s,B5,60,34982,1,0,0,0,False,7
+B5 W=5 s,B5,60,34983,4,0,2,0,False,4
+B5 W=5 s,B5,60,34984,4,0,2,0,False,4
+B5 W=5 s,B5,60,34985,3,0,1,0,False,5
+B5 W=5 s,B5,60,34986,2,0,1,0,False,6
+B5 W=5 s,B5,60,34987,4,0,2,0,False,4
+B5 W=5 s,B5,60,34988,3,0,1,0,False,5
+B5 W=5 s,B5,60,34989,4,0,2,0,False,4
+B5 W=5 s,B5,60,34990,2,0,1,0,False,6
+B5 W=5 s,B5,60,34991,4,0,2,0,False,4
+B5 W=5 s,B5,60,34992,4,0,2,0,False,4
+B5 W=5 s,B5,60,34993,4,0,2,0,False,4
+B5 W=5 s,B5,60,34994,4,0,2,0,False,4
+B5 W=5 s,B5,60,34995,4,0,2,0,False,4
+B5 W=5 s,B5,60,34996,0,0,0,0,True,8
+B5 W=5 s,B5,60,34997,0,0,0,0,True,8
+B5 W=5 s,B5,60,34998,4,0,2,0,False,4
+B5 W=5 s,B5,60,34999,2,0,1,0,False,6
+B5 W=5 s,B5,60,35000,4,0,2,0,False,4
+B5 W=5 s,B5,60,35001,0,0,0,0,True,8
+B5 W=5 s,B5,60,35002,4,0,2,0,False,4
+B5 W=5 s,B5,60,35003,4,0,2,0,False,4
+B5 W=5 s,B5,60,35004,1,0,0,0,False,7
+B5 W=5 s,B5,60,35005,2,0,1,0,False,6
+B5 W=5 s,B5,60,35006,1,0,0,0,False,7
+B5 W=5 s,B5,60,35007,4,0,2,0,False,4
+B5 W=5 s,B5,60,35008,4,0,2,0,False,4
+B5 W=5 s,B5,60,35009,4,0,2,0,False,4
+B5 W=5 s,B5,60,35010,2,0,1,0,False,6
+B5 W=5 s,B5,60,35011,0,0,0,0,True,8
+B5 W=5 s,B5,60,35012,2,0,1,0,False,6
+B5 W=5 s,B5,60,35013,4,0,2,0,False,4
+B5 W=5 s,B5,60,35014,0,0,0,0,True,8
+B5 W=5 s,B5,60,35015,2,0,1,0,False,6
+B5 W=5 s,B5,60,35016,2,0,1,0,False,6
+B5 W=5 s,B5,60,35017,1,0,0,0,False,7
+B5 W=5 s,B5,60,35018,4,0,2,0,False,4
+B5 W=5 s,B5,120,34979,2,0,1,0,False,6
+B5 W=5 s,B5,120,34980,4,0,2,0,False,4
+B5 W=5 s,B5,120,34981,3,0,1,0,False,5
+B5 W=5 s,B5,120,34982,1,0,0,0,False,7
+B5 W=5 s,B5,120,34983,6,0,3,0,False,2
+B5 W=5 s,B5,120,34984,4,0,2,0,False,4
+B5 W=5 s,B5,120,34985,3,0,1,0,False,5
+B5 W=5 s,B5,120,34986,2,0,1,0,False,6
+B5 W=5 s,B5,120,34987,5,0,2,0,False,3
+B5 W=5 s,B5,120,34988,3,0,1,0,False,5
+B5 W=5 s,B5,120,34989,7,0,3,0,False,1
+B5 W=5 s,B5,120,34990,2,0,1,0,False,6
+B5 W=5 s,B5,120,34991,4,0,2,0,False,4
+B5 W=5 s,B5,120,34992,7,0,3,0,False,1
+B5 W=5 s,B5,120,34993,6,0,3,0,False,2
+B5 W=5 s,B5,120,34994,6,0,3,0,False,2
+B5 W=5 s,B5,120,34995,5,0,2,0,False,3
+B5 W=5 s,B5,120,34996,0,0,0,0,True,8
+B5 W=5 s,B5,120,34997,0,0,0,0,True,8
+B5 W=5 s,B5,120,34998,6,0,3,0,False,2
+B5 W=5 s,B5,120,34999,2,0,1,0,False,6
+B5 W=5 s,B5,120,35000,6,0,3,0,False,2
+B5 W=5 s,B5,120,35001,0,0,0,0,True,8
+B5 W=5 s,B5,120,35002,4,0,2,0,False,4
+B5 W=5 s,B5,120,35003,7,0,3,0,False,1
+B5 W=5 s,B5,120,35004,1,0,0,0,False,7
+B5 W=5 s,B5,120,35005,2,0,1,0,False,6
+B5 W=5 s,B5,120,35006,1,0,0,0,False,7
+B5 W=5 s,B5,120,35007,5,0,2,0,False,3
+B5 W=5 s,B5,120,35008,7,0,3,0,False,1
+B5 W=5 s,B5,120,35009,6,0,3,0,False,2
+B5 W=5 s,B5,120,35010,2,0,1,0,False,6
+B5 W=5 s,B5,120,35011,0,0,0,0,True,8
+B5 W=5 s,B5,120,35012,2,0,1,0,False,6
+B5 W=5 s,B5,120,35013,7,0,3,0,False,1
+B5 W=5 s,B5,120,35014,0,0,0,0,True,8
+B5 W=5 s,B5,120,35015,2,0,1,0,False,6
+B5 W=5 s,B5,120,35016,2,0,1,0,False,6
+B5 W=5 s,B5,120,35017,1,0,0,0,False,7
+B5 W=5 s,B5,120,35018,4,0,2,0,False,4
+B5 W=5 s,B5,300,34979,2,0,1,0,False,6
+B5 W=5 s,B5,300,34980,4,0,2,0,False,4
+B5 W=5 s,B5,300,34981,3,0,1,0,False,5
+B5 W=5 s,B5,300,34982,1,0,0,0,False,7
+B5 W=5 s,B5,300,34983,6,0,3,0,False,2
+B5 W=5 s,B5,300,34984,4,0,2,0,False,4
+B5 W=5 s,B5,300,34985,3,0,1,0,False,5
+B5 W=5 s,B5,300,34986,2,0,1,0,False,6
+B5 W=5 s,B5,300,34987,5,0,2,0,False,3
+B5 W=5 s,B5,300,34988,3,0,1,0,False,5
+B5 W=5 s,B5,300,34989,7,0,3,0,False,1
+B5 W=5 s,B5,300,34990,2,0,1,0,False,6
+B5 W=5 s,B5,300,34991,4,0,2,0,False,4
+B5 W=5 s,B5,300,34992,7,0,3,0,False,1
+B5 W=5 s,B5,300,34993,6,0,3,0,False,2
+B5 W=5 s,B5,300,34994,6,0,3,0,False,2
+B5 W=5 s,B5,300,34995,5,0,2,0,False,3
+B5 W=5 s,B5,300,34996,0,0,0,0,True,8
+B5 W=5 s,B5,300,34997,0,0,0,0,True,8
+B5 W=5 s,B5,300,34998,6,0,3,0,False,2
+B5 W=5 s,B5,300,34999,2,0,1,0,False,6
+B5 W=5 s,B5,300,35000,6,0,3,0,False,2
+B5 W=5 s,B5,300,35001,0,0,0,0,True,8
+B5 W=5 s,B5,300,35002,4,0,2,0,False,4
+B5 W=5 s,B5,300,35003,7,0,3,0,False,1
+B5 W=5 s,B5,300,35004,1,0,0,0,False,7
+B5 W=5 s,B5,300,35005,2,0,1,0,False,6
+B5 W=5 s,B5,300,35006,1,0,0,0,False,7
+B5 W=5 s,B5,300,35007,5,0,2,0,False,3
+B5 W=5 s,B5,300,35008,7,0,3,0,False,1
+B5 W=5 s,B5,300,35009,6,0,3,0,False,2
+B5 W=5 s,B5,300,35010,2,0,1,0,False,6
+B5 W=5 s,B5,300,35011,0,0,0,0,True,8
+B5 W=5 s,B5,300,35012,2,0,1,0,False,6
+B5 W=5 s,B5,300,35013,7,0,3,0,False,1
+B5 W=5 s,B5,300,35014,0,0,0,0,True,8
+B5 W=5 s,B5,300,35015,2,0,1,0,False,6
+B5 W=5 s,B5,300,35016,2,0,1,0,False,6
+B5 W=5 s,B5,300,35017,1,0,0,0,False,7
+B5 W=5 s,B5,300,35018,4,0,2,0,False,4
+B4 online,B4,0,42898,0,0,0,0,True,8
+B4 online,B4,0,42899,0,0,0,0,True,8
+B4 online,B4,0,42900,0,0,0,0,True,8
+B4 online,B4,0,42901,0,0,0,0,True,8
+B4 online,B4,0,42902,0,0,0,0,True,8
+B4 online,B4,0,42903,0,0,0,0,True,8
+B4 online,B4,0,42904,0,0,0,0,True,8
+B4 online,B4,0,42905,0,0,0,0,True,8
+B4 online,B4,0,42906,0,0,0,0,True,8
+B4 online,B4,0,42907,0,0,0,0,True,8
+B4 online,B4,0,42908,0,0,0,0,True,8
+B4 online,B4,0,42909,0,0,0,0,True,8
+B4 online,B4,0,42910,0,0,0,0,True,8
+B4 online,B4,0,42911,0,0,0,0,True,8
+B4 online,B4,0,42912,0,0,0,0,True,8
+B4 online,B4,0,42913,0,0,0,0,True,8
+B4 online,B4,0,42914,0,0,0,0,True,8
+B4 online,B4,0,42915,0,0,0,0,True,8
+B4 online,B4,0,42916,0,0,0,0,True,8
+B4 online,B4,0,42917,0,0,0,0,True,8
+B4 online,B4,0,42918,0,0,0,0,True,8
+B4 online,B4,0,42919,0,0,0,0,True,8
+B4 online,B4,0,42920,0,0,0,0,True,8
+B4 online,B4,0,42921,0,0,0,0,True,8
+B4 online,B4,0,42922,0,0,0,0,True,8
+B4 online,B4,0,42923,0,0,0,0,True,8
+B4 online,B4,0,42924,0,0,0,0,True,8
+B4 online,B4,0,42925,0,0,0,0,True,8
+B4 online,B4,0,42926,0,0,0,0,True,8
+B4 online,B4,0,42927,0,0,0,0,True,8
+B4 online,B4,0,42928,0,0,0,0,True,8
+B4 online,B4,0,42929,0,0,0,0,True,8
+B4 online,B4,0,42930,0,0,0,0,True,8
+B4 online,B4,0,42931,0,0,0,0,True,8
+B4 online,B4,0,42932,0,0,0,0,True,8
+B4 online,B4,0,42933,0,0,0,0,True,8
+B4 online,B4,0,42934,0,0,0,0,True,8
+B4 online,B4,0,42935,0,0,0,0,True,8
+B4 online,B4,0,42936,0,0,0,0,True,8
+B4 online,B4,0,42937,0,0,0,0,True,8
+B4 online,B4,30,42898,2,0,1,0,False,6
+B4 online,B4,30,42899,1,0,0,0,False,7
+B4 online,B4,30,42900,2,0,1,0,False,6
+B4 online,B4,30,42901,2,0,1,0,False,6
+B4 online,B4,30,42902,2,0,1,0,False,6
+B4 online,B4,30,42903,2,0,1,0,False,6
+B4 online,B4,30,42904,2,0,1,0,False,6
+B4 online,B4,30,42905,1,0,0,0,False,7
+B4 online,B4,30,42906,2,0,1,0,False,6
+B4 online,B4,30,42907,2,0,1,0,False,6
+B4 online,B4,30,42908,1,0,0,0,False,7
+B4 online,B4,30,42909,2,0,1,0,False,6
+B4 online,B4,30,42910,2,0,1,0,False,6
+B4 online,B4,30,42911,2,0,1,0,False,6
+B4 online,B4,30,42912,2,0,1,0,False,6
+B4 online,B4,30,42913,0,0,0,0,True,8
+B4 online,B4,30,42914,1,0,0,0,False,7
+B4 online,B4,30,42915,0,0,0,0,True,8
+B4 online,B4,30,42916,2,0,1,0,False,6
+B4 online,B4,30,42917,2,0,1,0,False,6
+B4 online,B4,30,42918,2,0,1,0,False,6
+B4 online,B4,30,42919,2,0,1,0,False,6
+B4 online,B4,30,42920,1,0,0,0,False,7
+B4 online,B4,30,42921,2,0,1,0,False,6
+B4 online,B4,30,42922,0,0,0,0,True,8
+B4 online,B4,30,42923,2,0,1,0,False,6
+B4 online,B4,30,42924,2,0,1,0,False,6
+B4 online,B4,30,42925,2,0,1,0,False,6
+B4 online,B4,30,42926,0,0,0,0,True,8
+B4 online,B4,30,42927,2,0,1,0,False,6
+B4 online,B4,30,42928,2,0,1,0,False,6
+B4 online,B4,30,42929,0,0,0,0,True,8
+B4 online,B4,30,42930,1,0,0,0,False,7
+B4 online,B4,30,42931,0,0,0,0,True,8
+B4 online,B4,30,42932,2,0,1,0,False,6
+B4 online,B4,30,42933,1,0,0,0,False,7
+B4 online,B4,30,42934,2,0,1,0,False,6
+B4 online,B4,30,42935,2,0,1,0,False,6
+B4 online,B4,30,42936,2,0,1,0,False,6
+B4 online,B4,30,42937,1,0,0,0,False,7
+B4 online,B4,60,42898,4,0,2,0,False,4
+B4 online,B4,60,42899,1,0,0,0,False,7
+B4 online,B4,60,42900,4,0,2,0,False,4
+B4 online,B4,60,42901,4,0,2,0,False,4
+B4 online,B4,60,42902,4,0,2,0,False,4
+B4 online,B4,60,42903,3,0,1,0,False,5
+B4 online,B4,60,42904,4,0,2,0,False,4
+B4 online,B4,60,42905,1,0,0,0,False,7
+B4 online,B4,60,42906,2,0,1,0,False,6
+B4 online,B4,60,42907,3,0,1,0,False,5
+B4 online,B4,60,42908,1,0,0,0,False,7
+B4 online,B4,60,42909,4,0,2,0,False,4
+B4 online,B4,60,42910,4,0,2,0,False,4
+B4 online,B4,60,42911,4,0,2,0,False,4
+B4 online,B4,60,42912,4,0,2,0,False,4
+B4 online,B4,60,42913,0,0,0,0,True,8
+B4 online,B4,60,42914,1,0,0,0,False,7
+B4 online,B4,60,42915,0,0,0,0,True,8
+B4 online,B4,60,42916,3,0,1,0,False,5
+B4 online,B4,60,42917,4,0,2,0,False,4
+B4 online,B4,60,42918,4,0,2,0,False,4
+B4 online,B4,60,42919,3,0,1,0,False,5
+B4 online,B4,60,42920,1,0,0,0,False,7
+B4 online,B4,60,42921,4,0,2,0,False,4
+B4 online,B4,60,42922,0,0,0,0,True,8
+B4 online,B4,60,42923,4,0,2,0,False,4
+B4 online,B4,60,42924,3,0,1,0,False,5
+B4 online,B4,60,42925,3,0,1,0,False,5
+B4 online,B4,60,42926,0,0,0,0,True,8
+B4 online,B4,60,42927,4,0,2,0,False,4
+B4 online,B4,60,42928,4,0,2,0,False,4
+B4 online,B4,60,42929,0,0,0,0,True,8
+B4 online,B4,60,42930,1,0,0,0,False,7
+B4 online,B4,60,42931,0,0,0,0,True,8
+B4 online,B4,60,42932,4,0,2,0,False,4
+B4 online,B4,60,42933,1,0,0,0,False,7
+B4 online,B4,60,42934,4,0,2,0,False,4
+B4 online,B4,60,42935,4,0,2,0,False,4
+B4 online,B4,60,42936,3,0,1,0,False,5
+B4 online,B4,60,42937,1,0,0,0,False,7
+B4 online,B4,120,42898,5,0,2,0,False,3
+B4 online,B4,120,42899,1,0,0,0,False,7
+B4 online,B4,120,42900,6,0,3,0,False,2
+B4 online,B4,120,42901,4,0,2,0,False,4
+B4 online,B4,120,42902,4,0,2,0,False,4
+B4 online,B4,120,42903,3,0,1,0,False,5
+B4 online,B4,120,42904,4,0,2,0,False,4
+B4 online,B4,120,42905,1,0,0,0,False,7
+B4 online,B4,120,42906,2,0,1,0,False,6
+B4 online,B4,120,42907,3,0,1,0,False,5
+B4 online,B4,120,42908,1,0,0,0,False,7
+B4 online,B4,120,42909,4,0,2,0,False,4
+B4 online,B4,120,42910,6,0,3,0,False,2
+B4 online,B4,120,42911,6,0,3,0,False,2
+B4 online,B4,120,42912,4,0,2,0,False,4
+B4 online,B4,120,42913,0,0,0,0,True,8
+B4 online,B4,120,42914,1,0,0,0,False,7
+B4 online,B4,120,42915,0,0,0,0,True,8
+B4 online,B4,120,42916,3,0,1,0,False,5
+B4 online,B4,120,42917,6,0,3,0,False,2
+B4 online,B4,120,42918,5,0,2,0,False,3
+B4 online,B4,120,42919,3,0,1,0,False,5
+B4 online,B4,120,42920,1,0,0,0,False,7
+B4 online,B4,120,42921,7,0,3,0,False,1
+B4 online,B4,120,42922,0,0,0,0,True,8
+B4 online,B4,120,42923,7,0,3,0,False,1
+B4 online,B4,120,42924,3,0,1,0,False,5
+B4 online,B4,120,42925,3,0,1,0,False,5
+B4 online,B4,120,42926,0,0,0,0,True,8
+B4 online,B4,120,42927,6,0,3,0,False,2
+B4 online,B4,120,42928,5,0,2,0,False,3
+B4 online,B4,120,42929,0,0,0,0,True,8
+B4 online,B4,120,42930,1,0,0,0,False,7
+B4 online,B4,120,42931,0,0,0,0,True,8
+B4 online,B4,120,42932,7,0,3,0,False,1
+B4 online,B4,120,42933,1,0,0,0,False,7
+B4 online,B4,120,42934,5,0,2,0,False,3
+B4 online,B4,120,42935,5,0,2,0,False,3
+B4 online,B4,120,42936,3,0,1,0,False,5
+B4 online,B4,120,42937,1,0,0,0,False,7
+B4 online,B4,300,42898,5,0,2,0,False,3
+B4 online,B4,300,42899,1,0,0,0,False,7
+B4 online,B4,300,42900,6,0,3,0,False,2
+B4 online,B4,300,42901,4,0,2,0,False,4
+B4 online,B4,300,42902,4,0,2,0,False,4
+B4 online,B4,300,42903,3,0,1,0,False,5
+B4 online,B4,300,42904,4,0,2,0,False,4
+B4 online,B4,300,42905,1,0,0,0,False,7
+B4 online,B4,300,42906,2,0,1,0,False,6
+B4 online,B4,300,42907,3,0,1,0,False,5
+B4 online,B4,300,42908,1,0,0,0,False,7
+B4 online,B4,300,42909,4,0,2,0,False,4
+B4 online,B4,300,42910,6,0,3,0,False,2
+B4 online,B4,300,42911,6,0,3,0,False,2
+B4 online,B4,300,42912,4,0,2,0,False,4
+B4 online,B4,300,42913,0,0,0,0,True,8
+B4 online,B4,300,42914,1,0,0,0,False,7
+B4 online,B4,300,42915,0,0,0,0,True,8
+B4 online,B4,300,42916,3,0,1,0,False,5
+B4 online,B4,300,42917,6,0,3,0,False,2
+B4 online,B4,300,42918,5,0,2,0,False,3
+B4 online,B4,300,42919,3,0,1,0,False,5
+B4 online,B4,300,42920,1,0,0,0,False,7
+B4 online,B4,300,42921,7,0,3,0,False,1
+B4 online,B4,300,42922,0,0,0,0,True,8
+B4 online,B4,300,42923,7,0,3,0,False,1
+B4 online,B4,300,42924,3,0,1,0,False,5
+B4 online,B4,300,42925,3,0,1,0,False,5
+B4 online,B4,300,42926,0,0,0,0,True,8
+B4 online,B4,300,42927,6,0,3,0,False,2
+B4 online,B4,300,42928,5,0,2,0,False,3
+B4 online,B4,300,42929,0,0,0,0,True,8
+B4 online,B4,300,42930,1,0,0,0,False,7
+B4 online,B4,300,42931,0,0,0,0,True,8
+B4 online,B4,300,42932,7,0,3,0,False,1
+B4 online,B4,300,42933,1,0,0,0,False,7
+B4 online,B4,300,42934,5,0,2,0,False,3
+B4 online,B4,300,42935,5,0,2,0,False,3
+B4 online,B4,300,42936,3,0,1,0,False,5
+B4 online,B4,300,42937,1,0,0,0,False,7
+B3 expiry,B3,0,50817,0,0,0,0,True,8
+B3 expiry,B3,0,50818,0,0,0,0,True,8
+B3 expiry,B3,0,50819,0,0,0,0,True,8
+B3 expiry,B3,0,50820,0,0,0,0,True,8
+B3 expiry,B3,0,50821,0,0,0,0,True,8
+B3 expiry,B3,0,50822,0,0,0,0,True,8
+B3 expiry,B3,0,50823,0,0,0,0,True,8
+B3 expiry,B3,0,50824,0,0,0,0,True,8
+B3 expiry,B3,0,50825,0,0,0,0,True,8
+B3 expiry,B3,0,50826,0,0,0,0,True,8
+B3 expiry,B3,0,50827,0,0,0,0,True,8
+B3 expiry,B3,0,50828,0,0,0,0,True,8
+B3 expiry,B3,0,50829,0,0,0,0,True,8
+B3 expiry,B3,0,50830,0,0,0,0,True,8
+B3 expiry,B3,0,50831,0,0,0,0,True,8
+B3 expiry,B3,0,50832,0,0,0,0,True,8
+B3 expiry,B3,0,50833,0,0,0,0,True,8
+B3 expiry,B3,0,50834,0,0,0,0,True,8
+B3 expiry,B3,0,50835,0,0,0,0,True,8
+B3 expiry,B3,0,50836,0,0,0,0,True,8
+B3 expiry,B3,0,50837,0,0,0,0,True,8
+B3 expiry,B3,0,50838,0,0,0,0,True,8
+B3 expiry,B3,0,50839,0,0,0,0,True,8
+B3 expiry,B3,0,50840,0,0,0,0,True,8
+B3 expiry,B3,0,50841,0,0,0,0,True,8
+B3 expiry,B3,0,50842,0,0,0,0,True,8
+B3 expiry,B3,0,50843,0,0,0,0,True,8
+B3 expiry,B3,0,50844,0,0,0,0,True,8
+B3 expiry,B3,0,50845,0,0,0,0,True,8
+B3 expiry,B3,0,50846,0,0,0,0,True,8
+B3 expiry,B3,0,50847,0,0,0,0,True,8
+B3 expiry,B3,0,50848,0,0,0,0,True,8
+B3 expiry,B3,0,50849,0,0,0,0,True,8
+B3 expiry,B3,0,50850,0,0,0,0,True,8
+B3 expiry,B3,0,50851,0,0,0,0,True,8
+B3 expiry,B3,0,50852,0,0,0,0,True,8
+B3 expiry,B3,0,50853,0,0,0,0,True,8
+B3 expiry,B3,0,50854,0,0,0,0,True,8
+B3 expiry,B3,0,50855,0,0,0,0,True,8
+B3 expiry,B3,0,50856,0,0,0,0,True,8
+B3 expiry,B3,30,50817,2,2,1,1,True,8
+B3 expiry,B3,30,50818,2,2,1,1,True,8
+B3 expiry,B3,30,50819,2,2,1,1,True,8
+B3 expiry,B3,30,50820,1,1,0,0,True,8
+B3 expiry,B3,30,50821,2,2,1,1,True,8
+B3 expiry,B3,30,50822,2,2,1,1,True,8
+B3 expiry,B3,30,50823,2,2,1,1,True,8
+B3 expiry,B3,30,50824,2,2,1,1,True,8
+B3 expiry,B3,30,50825,2,2,1,1,True,8
+B3 expiry,B3,30,50826,1,1,0,0,True,8
+B3 expiry,B3,30,50827,2,2,1,1,True,8
+B3 expiry,B3,30,50828,0,0,0,0,True,8
+B3 expiry,B3,30,50829,0,0,0,0,True,8
+B3 expiry,B3,30,50830,2,2,1,1,True,8
+B3 expiry,B3,30,50831,1,1,0,0,True,8
+B3 expiry,B3,30,50832,2,2,1,1,True,8
+B3 expiry,B3,30,50833,2,2,1,1,True,8
+B3 expiry,B3,30,50834,2,2,1,1,True,8
+B3 expiry,B3,30,50835,2,2,1,1,True,8
+B3 expiry,B3,30,50836,0,0,0,0,True,8
+B3 expiry,B3,30,50837,2,2,1,1,True,8
+B3 expiry,B3,30,50838,2,2,1,1,True,8
+B3 expiry,B3,30,50839,2,2,1,1,True,8
+B3 expiry,B3,30,50840,2,2,1,1,True,8
+B3 expiry,B3,30,50841,2,2,1,1,True,8
+B3 expiry,B3,30,50842,2,2,1,1,True,8
+B3 expiry,B3,30,50843,2,2,1,1,True,8
+B3 expiry,B3,30,50844,2,2,1,1,True,8
+B3 expiry,B3,30,50845,2,2,1,1,True,8
+B3 expiry,B3,30,50846,2,2,1,1,True,8
+B3 expiry,B3,30,50847,2,2,1,1,True,8
+B3 expiry,B3,30,50848,2,2,1,1,True,8
+B3 expiry,B3,30,50849,2,2,1,1,True,8
+B3 expiry,B3,30,50850,2,2,1,1,True,8
+B3 expiry,B3,30,50851,2,2,1,1,True,8
+B3 expiry,B3,30,50852,1,1,0,0,True,8
+B3 expiry,B3,30,50853,2,2,1,1,True,8
+B3 expiry,B3,30,50854,1,1,0,0,True,8
+B3 expiry,B3,30,50855,2,2,1,1,True,8
+B3 expiry,B3,30,50856,1,1,0,0,True,8
+B3 expiry,B3,60,50817,2,2,1,1,True,8
+B3 expiry,B3,60,50818,3,3,1,1,True,8
+B3 expiry,B3,60,50819,4,4,2,2,True,8
+B3 expiry,B3,60,50820,1,1,0,0,True,8
+B3 expiry,B3,60,50821,4,4,2,2,True,8
+B3 expiry,B3,60,50822,4,4,2,2,True,8
+B3 expiry,B3,60,50823,4,4,2,2,True,8
+B3 expiry,B3,60,50824,4,4,2,2,True,8
+B3 expiry,B3,60,50825,4,4,2,2,True,8
+B3 expiry,B3,60,50826,1,1,0,0,True,8
+B3 expiry,B3,60,50827,4,4,2,2,True,8
+B3 expiry,B3,60,50828,0,0,0,0,True,8
+B3 expiry,B3,60,50829,0,0,0,0,True,8
+B3 expiry,B3,60,50830,4,4,2,2,True,8
+B3 expiry,B3,60,50831,1,1,0,0,True,8
+B3 expiry,B3,60,50832,2,2,1,1,True,8
+B3 expiry,B3,60,50833,4,4,2,2,True,8
+B3 expiry,B3,60,50834,4,4,2,2,True,8
+B3 expiry,B3,60,50835,2,2,1,1,True,8
+B3 expiry,B3,60,50836,0,0,0,0,True,8
+B3 expiry,B3,60,50837,4,4,2,2,True,8
+B3 expiry,B3,60,50838,2,2,1,1,True,8
+B3 expiry,B3,60,50839,2,2,1,1,True,8
+B3 expiry,B3,60,50840,4,4,2,2,True,8
+B3 expiry,B3,60,50841,3,3,1,1,True,8
+B3 expiry,B3,60,50842,4,4,2,2,True,8
+B3 expiry,B3,60,50843,4,4,2,2,True,8
+B3 expiry,B3,60,50844,2,2,1,1,True,8
+B3 expiry,B3,60,50845,4,4,2,2,True,8
+B3 expiry,B3,60,50846,4,4,2,2,True,8
+B3 expiry,B3,60,50847,4,4,2,2,True,8
+B3 expiry,B3,60,50848,2,2,1,1,True,8
+B3 expiry,B3,60,50849,3,3,1,1,True,8
+B3 expiry,B3,60,50850,4,4,2,2,True,8
+B3 expiry,B3,60,50851,4,4,2,2,True,8
+B3 expiry,B3,60,50852,1,1,0,0,True,8
+B3 expiry,B3,60,50853,4,4,2,2,True,8
+B3 expiry,B3,60,50854,1,1,0,0,True,8
+B3 expiry,B3,60,50855,2,2,1,1,True,8
+B3 expiry,B3,60,50856,1,1,0,0,True,8
+B3 expiry,B3,120,50817,2,2,1,1,True,8
+B3 expiry,B3,120,50818,3,3,1,1,True,8
+B3 expiry,B3,120,50819,7,7,3,3,True,8
+B3 expiry,B3,120,50820,1,1,0,0,True,8
+B3 expiry,B3,120,50821,5,5,2,2,True,8
+B3 expiry,B3,120,50822,5,5,2,2,True,8
+B3 expiry,B3,120,50823,5,5,2,2,True,8
+B3 expiry,B3,120,50824,6,6,3,3,True,8
+B3 expiry,B3,120,50825,6,6,3,3,True,8
+B3 expiry,B3,120,50826,1,1,0,0,True,8
+B3 expiry,B3,120,50827,5,5,2,2,True,8
+B3 expiry,B3,120,50828,0,0,0,0,True,8
+B3 expiry,B3,120,50829,0,0,0,0,True,8
+B3 expiry,B3,120,50830,7,7,3,3,True,8
+B3 expiry,B3,120,50831,1,1,0,0,True,8
+B3 expiry,B3,120,50832,2,2,1,1,True,8
+B3 expiry,B3,120,50833,4,4,2,2,True,8
+B3 expiry,B3,120,50834,5,5,2,2,True,8
+B3 expiry,B3,120,50835,2,2,1,1,True,8
+B3 expiry,B3,120,50836,0,0,0,0,True,8
+B3 expiry,B3,120,50837,4,4,2,2,True,8
+B3 expiry,B3,120,50838,2,2,1,1,True,8
+B3 expiry,B3,120,50839,2,2,1,1,True,8
+B3 expiry,B3,120,50840,7,7,3,3,True,8
+B3 expiry,B3,120,50841,3,3,1,1,True,8
+B3 expiry,B3,120,50842,4,4,2,2,True,8
+B3 expiry,B3,120,50843,6,6,3,3,True,8
+B3 expiry,B3,120,50844,2,2,1,1,True,8
+B3 expiry,B3,120,50845,7,7,3,3,True,8
+B3 expiry,B3,120,50846,7,7,3,3,True,8
+B3 expiry,B3,120,50847,4,4,2,2,True,8
+B3 expiry,B3,120,50848,2,2,1,1,True,8
+B3 expiry,B3,120,50849,3,3,1,1,True,8
+B3 expiry,B3,120,50850,5,5,2,2,True,8
+B3 expiry,B3,120,50851,7,7,3,3,True,8
+B3 expiry,B3,120,50852,1,1,0,0,True,8
+B3 expiry,B3,120,50853,5,5,2,2,True,8
+B3 expiry,B3,120,50854,1,1,0,0,True,8
+B3 expiry,B3,120,50855,2,2,1,1,True,8
+B3 expiry,B3,120,50856,1,1,0,0,True,8
+B3 expiry,B3,300,50817,2,2,1,1,True,8
+B3 expiry,B3,300,50818,3,3,1,1,True,8
+B3 expiry,B3,300,50819,7,7,3,3,True,8
+B3 expiry,B3,300,50820,1,1,0,0,True,8
+B3 expiry,B3,300,50821,5,5,2,2,True,8
+B3 expiry,B3,300,50822,5,5,2,2,True,8
+B3 expiry,B3,300,50823,5,5,2,2,True,8
+B3 expiry,B3,300,50824,6,6,3,3,True,8
+B3 expiry,B3,300,50825,6,6,3,3,True,8
+B3 expiry,B3,300,50826,1,1,0,0,True,8
+B3 expiry,B3,300,50827,5,5,2,2,True,8
+B3 expiry,B3,300,50828,0,0,0,0,True,8
+B3 expiry,B3,300,50829,0,0,0,0,True,8
+B3 expiry,B3,300,50830,7,7,3,3,True,8
+B3 expiry,B3,300,50831,1,1,0,0,True,8
+B3 expiry,B3,300,50832,2,2,1,1,True,8
+B3 expiry,B3,300,50833,4,4,2,2,True,8
+B3 expiry,B3,300,50834,5,5,2,2,True,8
+B3 expiry,B3,300,50835,2,2,1,1,True,8
+B3 expiry,B3,300,50836,0,0,0,0,True,8
+B3 expiry,B3,300,50837,4,4,2,2,True,8
+B3 expiry,B3,300,50838,2,2,1,1,True,8
+B3 expiry,B3,300,50839,2,2,1,1,True,8
+B3 expiry,B3,300,50840,7,7,3,3,True,8
+B3 expiry,B3,300,50841,3,3,1,1,True,8
+B3 expiry,B3,300,50842,4,4,2,2,True,8
+B3 expiry,B3,300,50843,6,6,3,3,True,8
+B3 expiry,B3,300,50844,2,2,1,1,True,8
+B3 expiry,B3,300,50845,7,7,3,3,True,8
+B3 expiry,B3,300,50846,7,7,3,3,True,8
+B3 expiry,B3,300,50847,4,4,2,2,True,8
+B3 expiry,B3,300,50848,2,2,1,1,True,8
+B3 expiry,B3,300,50849,3,3,1,1,True,8
+B3 expiry,B3,300,50850,5,5,2,2,True,8
+B3 expiry,B3,300,50851,7,7,3,3,True,8
+B3 expiry,B3,300,50852,1,1,0,0,True,8
+B3 expiry,B3,300,50853,5,5,2,2,True,8
+B3 expiry,B3,300,50854,1,1,0,0,True,8
+B3 expiry,B3,300,50855,2,2,1,1,True,8
+B3 expiry,B3,300,50856,1,1,0,0,True,8

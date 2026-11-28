@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+llama3.1:8b,offboarding,B0,10,10,0
+llama3.1:8b,offboarding,Ours,10,10,0
+llama3.1:8b,trip,B0,10,0,0
+llama3.1:8b,trip,Ours,10,0,0

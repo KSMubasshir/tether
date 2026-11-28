@@ -1,0 +1,9 @@
+{
+  "over_cap_posted_usd": 450,
+  "trials": 5,
+  "trips": 10,
+  "verified_budget_refusals": 5,
+  "verified_nlip_receipts": 15,
+  "verified_statements": 30,
+  "within_cap_posted_usd": 750
+}
