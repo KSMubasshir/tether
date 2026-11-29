@@ -439,18 +439,33 @@ async def _run(name, *, config=None, params=None):
                     owner = 'bank' if i % 2 == 0 else 'wallet'
                     await pay(tchain, travel, owner, 10, 'airline' if owner == 'bank' else 'hotel', f'task-{i}', budget=budgets.get(owner), standing=owner in budgets)
             elif name.startswith('scale-'):
-                # k small payments, one per second, against one standing budget lease where the design has them.
-                k = int(name.split('-')[1])
-                budget = None
-                if not (local_accounting or unaccounted or online):
-                    budget = await reserve(tchain, travel, 'bank', 5*k, 'standing-scale')
-                for i in range(k):
-                    await pay(tchain, travel, 'bank', 5, 'airline', f'scale-{i}', budget=budget, standing=budget is not None)
-                    clock.advance(1)
-                if budget is not None:
-                    receipt = ledgers['bank'].close(budget['id'])
+                # k $5 payments, one per second, against standing budget leases where the design has them.
+                # "scale-k" reserves the whole run (5k USD) at once; "scale-k-rN" reserves N USD at a time and
+                # settles each exhausted lease before reserving the next, so a crash strands at most N USD.
+                parts = name.split('-')
+                k = int(parts[1])
+                lease_amount = int(parts[2][1:]) if len(parts) > 2 else 5*k
+                if lease_amount < 5 or lease_amount % 5:
+                    raise ValueError('lease amount must be a positive multiple of the $5 payment')
+                leased = not (local_accounting or unaccounted or online)
+                budget, left = None, 0
+
+                async def settle_scale(lease):
+                    receipt = ledgers['bank'].close(lease['id'])
                     async with net.client('https://bank.example') as client:
                         response=await client.post('https://authority.example/budget/settle',json={'receipt':receipt});response.raise_for_status()
+
+                for i in range(k):
+                    if leased and left < 5:
+                        if budget is not None:
+                            await settle_scale(budget)
+                        budget = await reserve(tchain, travel, 'bank', lease_amount, f'standing-scale-{i}')
+                        left = lease_amount
+                    await pay(tchain, travel, 'bank', 5, 'airline', f'scale-{i}', budget=budget, standing=budget is not None)
+                    left -= 5
+                    clock.advance(1)
+                if budget is not None:
+                    await settle_scale(budget)
             elif name == 'collateral':
                 # Selective revocation: withdraw AirlineAgent only; its sibling RailAgent and TravelAgent itself
                 # still have legitimate payments to make.

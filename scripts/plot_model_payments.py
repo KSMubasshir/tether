@@ -1,4 +1,4 @@
-"""Plot paired ordinary-trip resource payments from local Ollama studies and the hosted CLI pilot."""
+"""Plot paired ordinary-trip resource payments from open-weight models (local Ollama) and closed models (CLI pilot)."""
 
 import argparse
 import json
@@ -16,6 +16,10 @@ ROOT = Path(__file__).resolve().parents[1]
 LOCAL_MODELS = {'qwen3.5:4b': 'Qwen 3.5 4B', 'llama3.1:8b': 'Llama 3.1 8B'}
 NEW_LOCAL_MODELS = {'granite4.2:8b': 'Granite 4.2 8B', 'mimo-v2.6:9b': 'MiMo V2.6 9B'}
 HOSTED_MODELS = {'claude-opus-5-5': 'Claude Opus 5.5', 'gpt-6.1-sol': 'Codex GPT-6.1 Sol'}
+# Models whose observed empty-ledger pairs are left out of the figure; the report's caption states their count.
+OMIT_NO_PAYMENT = {'llama3.1:8b'}
+# Figure geometry in inches, kept constant so each outcome row has the same height whatever the row count.
+TOP_MARGIN, BOTTOM_MARGIN, ROW_HEIGHT = 0.218, 0.371, 0.1508
 CAP = 800  # Combined bank and wallet budget in the UC2 ordinary-trip grant.
 FLIGHT = '#185e70'
 HOTEL = '#f4bf80'
@@ -94,11 +98,19 @@ def plot_postings(ax, outcome, y):
 def draw(local, followup, hosted, output):
     mpl.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 7.4, 'pdf.fonttype': 42,
                          'text.color': INK, 'xtick.color': INK})
-    groups = [('Hosted CLI pilot', HOSTED_MODELS, hosted),
-              ('Local model studies', {**NEW_LOCAL_MODELS, **LOCAL_MODELS}, {**followup, **local})]
+    groups = [('Closed models', HOSTED_MODELS, hosted),
+              ('Open-weight models', {**NEW_LOCAL_MODELS, **LOCAL_MODELS}, {**followup, **local})]
     split = any(b0 != tether for _, _, outcomes in groups for pairs in outcomes.values() for b0, tether in pairs)
-    fig, ax = plt.subplots(figsize=(3.34, 2.12))
-    fig.subplots_adjust(left=0.52 if split else 0.435, right=0.967, top=0.897, bottom=0.175)
+    def shown(model, outcome):
+        return not (model in OMIT_NO_PAYMENT and outcome.postings == ())
+
+    rows_shown = sum(len({o for pair in outcomes[m] for o in pair if shown(m, o)}) for _, models, outcomes in groups
+                     for m in models)
+    span = rows_shown + 1.1 * (len(groups) - 1) + 0.05  # y-limits run from -0.5 to the last row + 0.55
+    height = TOP_MARGIN + BOTTOM_MARGIN + span * ROW_HEIGHT
+    fig, ax = plt.subplots(figsize=(3.34, height))
+    fig.subplots_adjust(left=0.52 if split else 0.435, right=0.967, top=1 - TOP_MARGIN / height,
+                        bottom=BOTTOM_MARGIN / height)
     label_transform = ax.get_yaxis_transform()
     model_x = -1.13 if split else -0.80
     count_columns = [(-0.41, 'B0'), (-0.16, 'Tether')] if split else [(-0.14, 'Pairs')]
@@ -132,7 +144,8 @@ def draw(local, followup, hosted, output):
             total = sum(b0_counts.values())
             # Most frequent postings first; use total USD to order tied outcomes.
             combined = b0_counts + tether_counts
-            rows = sorted(combined, key=lambda r: (-combined[r], -sum(v for _, v in r.postings or ())))
+            rows = sorted((r for r in combined if shown(model, r)),
+                          key=lambda r: (-combined[r], -sum(v for _, v in r.postings or ())))
             for row in rows:
                 for (x, _), column in zip(count_columns, counts):
                     ax.text(x, y, f'{column[row]}/{total}', transform=label_transform, ha='center', va='center')

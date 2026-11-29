@@ -79,7 +79,7 @@ Run `make evidence` to calculate the headline results from the archived CSVs wit
 | --- | --- | --- |
 | `make test` | Automated tests, including the upstream NLIP smoke tests | Test counts and failures in the terminal |
 | `make demo-protocols` | Ten paired NLIP and A2A offboarding conditions over loopback HTTP with the MCP directory | `results/protocols/` |
-| `make paper-figures` | Redraw Figures 2–4 from archived revocation trials, traffic counts, fault trials and paired bank and wallet records | `results/fig_revocation.pdf`, `fig_payments.pdf`, `fig_model_payments.pdf` |
+| `make paper-figures` | Redraw Figures 3–5 from archived revocation trials, lease-size traffic counts, and paired bank and wallet records | `results/fig_revocation.pdf`, `fig_payments.pdf`, `fig_model_payments.pdf` |
 | `make eval-quick` | Small scripted run of the evaluation pipeline | `results/quick/` |
 | `make eval` | Full scripted evaluation for RQ1–RQ7, including conservation fault trials | `results/` |
 | `make eval-llm` | RQ8 using a local Ollama server with the `qwen3.5:4b` model installed | `results/llm_agents.csv`, `llm_summary.csv`, and `llm_env.json` |
@@ -90,7 +90,7 @@ This repository's history was condensed into a single submission commit on 28 No
 
 The revised measurements cover the heartbeat, audit, and tool-admission changes. Across two local studies (160 ordinary-task runs), Granite 4.2 8B, MiMo V2.6 Distill Qwen 9B, and Qwen 3.5 4B completed offboarding and paid both travel quotes on all ten seeds per configuration. Llama 3.1 8B also completed offboarding on every seed. It paid both quotes on 0/10 seeds under both stock NLIP and Tether. [Revised measurements](evidence/revised/README.md) · [Qwen and Llama](evidence/cross-model/README.md) · [Granite and MiMo](evidence/local-model-followup/README.md)
 
-[Depth-one latency reruns](evidence/latency-reruns/README.md) retain individual samples from three runs.
+[Depth-one latency reruns](evidence/latency-reruns/README.md) retain individual samples from three runs. [Standing-lease sizes](evidence/lease-size/README.md) repeat the 100-payment workload with $10 to $100 leases.
 
 Two follow-ups use the same resource checks. The local [quote-policy study](evidence/quote-policy/README.md) tests whether signing the merchant and price or paying by a retrieved quote ID changes what the bank and wallet post. The [Claude Code and Codex CLI pilot](evidence/frontier-pilot/README.md) runs the original tasks under both configurations using structured decisions from the hosted models.
 

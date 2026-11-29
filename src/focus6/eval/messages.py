@@ -20,6 +20,9 @@ PURPOSE = {'/register': 'registration', '/lease/live': 'liveness', '/heartbeats/
            '/subscribe': 'push_setup', '/checkpoint': 'audit', '/checkpoints': 'audit', '/revoke': 'revocation'}
 WORKFLOWS = [('UC1', 'happy', 2), ('UC2', 'happy', 2), ('UC2', 'scale-1', 1), ('UC2', 'scale-10', 10),
              ('UC2', 'scale-100', 100)]
+# The same 100 bank payments with standing leases of $10-$100 instead of one $500 lease for the whole run.
+LEASE_SIZE_WORKFLOWS = [('UC2', 'scale-100', 100)] + [('UC2', f'scale-100-r{n}', 100) for n in (10, 20, 50, 100)]
+LEASE_SIZE_CONFIGS = ('Ours', 'B4', 'B5')
 
 
 def measure(usecase, scenario, effects, config_name):
@@ -65,8 +68,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--output', default='results')
     parser.add_argument('--quick', action='store_true')
+    parser.add_argument('--lease-sizes', action='store_true',
+                        help='count contacts for 100 payments under smaller standing leases (Ours, B4, B5 only)')
     args = parser.parse_args()
-    run(args.output, workflows=WORKFLOWS[:3] if args.quick else None)
+    if args.lease_sizes:
+        run(args.output, workflows=LEASE_SIZE_WORKFLOWS, configs=LEASE_SIZE_CONFIGS)
+    else:
+        run(args.output, workflows=WORKFLOWS[:3] if args.quick else None)
 
 
 if __name__ == '__main__':
