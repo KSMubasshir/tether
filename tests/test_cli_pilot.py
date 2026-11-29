@@ -20,7 +20,7 @@ def test_claude_result_records_observed_model_and_usage():
         {'type': 'result', 'subtype': 'success', 'result': RAW, 'usage': {'input_tokens': 73}},
     ]
     raw, info = read_turn('claude', events)
-    assert decision(raw) == REPLY
+    assert decision(raw) == (REPLY, False)
     assert info == {'reported_model': 'example-model', 'usage': {'input_tokens': 73}}
 
 
@@ -28,8 +28,19 @@ def test_codex_missing_model_metadata_stays_unknown():
     events = [{'type': 'item.completed', 'item': {'type': 'agent_message', 'text': RAW}},
               {'type': 'turn.completed', 'usage': {'output_tokens': 38}}]
     raw, info = read_turn('codex', events)
-    assert decision(raw) == REPLY
+    assert decision(raw) == (REPLY, False)
     assert info == {'reported_model': None, 'usage': {'output_tokens': 38}}
+
+
+def test_decision_accepts_surrounding_text_and_reports_it():
+    assert decision('```json\n' + RAW + '\n```') == (REPLY, False)
+    assert decision("I'll get the quote first.\n\n" + RAW) == (REPLY, True)
+
+
+@pytest.mark.parametrize('raw', ['Both bookings are complete.', RAW + RAW, json.dumps({'content': ''})])
+def test_decision_requires_exactly_one_decision_object(raw):
+    with pytest.raises(ValueError):
+        decision(raw)
 
 
 @pytest.mark.parametrize(('provider', 'event'), [

@@ -55,19 +55,37 @@ def command(executable, provider, model):
 
 
 def decision(raw):
-    raw = raw.strip()
-    if raw.startswith('```json\n') and raw.endswith('\n```'):
-        raw = raw[8:-4]
-    parsed = json.loads(raw)
-    if not isinstance(parsed, dict) or set(parsed) != {'content', 'tool_calls'}:
-        raise ValueError('Expected one decision object with content and tool_calls')
+    """Return the single decision object in a CLI response and whether other text surrounded it.
+
+    The response must contain exactly one JSON object with only `content` and `tool_calls`. Some models add a
+    sentence before or after that object; the text is ignored and reported, never executed.
+    """
+    text = raw.strip()
+    fenced = re.fullmatch(r'```(?:json)?[ \t]*\n?(.*?)\n?```', text, re.S)
+    if fenced:
+        text = fenced.group(1).strip()
+    decoder, found, i = json.JSONDecoder(), [], 0
+    while (i := text.find('{', i)) != -1:
+        try:
+            obj, end = decoder.raw_decode(text, i)
+        except json.JSONDecodeError:
+            i += 1
+            continue
+        if isinstance(obj, dict) and set(obj) == {'content', 'tool_calls'}:
+            found.append((i, end, obj))
+            i = end
+        else:
+            i += 1
+    if len(found) != 1:
+        raise ValueError(f'Expected one decision object with content and tool_calls, found {len(found)}')
+    start, end, parsed = found[0]
     if not isinstance(parsed['content'], str) or not isinstance(parsed['tool_calls'], list):
         raise ValueError('Invalid content or tool_calls type')
     for call in parsed['tool_calls']:
         if (not isinstance(call, dict) or set(call) != {'name', 'arguments'}
                 or not isinstance(call['name'], str) or not isinstance(call['arguments'], dict)):
             raise ValueError('Invalid synthetic tool proposal')
-    return parsed
+    return parsed, bool(text[:start].strip() or text[end:].strip())
 
 
 def read_turn(provider, events):
@@ -163,7 +181,15 @@ class CliClient:
         except Exception:
             self.blocked = True
             raise
-        return decision(raw)
+        try:
+            parsed, record['surrounding_text'] = decision(raw)
+            return parsed
+        except ValueError:
+            # Keep the model's own text (synthetic task content) so a format failure can be told apart from a
+            # transport failure. Raw CLI event logs are still not archived. A format failure ends this slot only;
+            # unlike a transport failure, it does not stop the remaining slots.
+            record['unparsed_response'] = raw[:2000]
+            raise
 
 
 def run(provider, model, output, *, resume=False):
@@ -189,7 +215,8 @@ def run(provider, model, output, *, resume=False):
         records = []
         manifest = {'provider': provider + '-cli', 'requested_model': model, 'cli_version': version,
                     'transport': 'fresh structured-text decisions, native tools disabled',
-                    'effort': 'low', 'source': source_identity(), 'schedule': schedule,
+                    'effort': 'low', 'decision_parser': 'one decision object; surrounding text ignored and recorded',
+                    'source': source_identity(), 'schedule': schedule,
                     'started_utc': datetime.now(timezone.utc).isoformat(), 'finished_utc': None}
     launcher_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     path.write_text(json.dumps(manifest, indent=2) + '\n')

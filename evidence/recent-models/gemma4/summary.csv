@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+gemma4:e4b,offboarding,B0,10,10,0
+gemma4:e4b,offboarding,Ours,10,10,0
+gemma4:e4b,trip,B0,10,10,0
+gemma4:e4b,trip,Ours,10,10,0

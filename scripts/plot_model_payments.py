@@ -13,11 +13,12 @@ from focus6.scenarios.travel import PAYMENT_ACTIONS, TRIP_QUOTES
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCAL_MODELS = {'qwen3.5:4b': 'Qwen 3.5 4B', 'llama3.1:8b': 'Llama 3.1 8B'}
+# evidence/cross-model also holds Llama 3.1 8B records; the report does not plot them.
+LOCAL_MODELS = {'qwen3.5:4b': 'Qwen 3.5 4B'}
 NEW_LOCAL_MODELS = {'granite4.2:8b': 'Granite 4.2 8B', 'mimo-v2.6:9b': 'MiMo V2.6 9B'}
-HOSTED_MODELS = {'claude-opus-5-5': 'Claude Opus 5.5', 'gpt-6.1-sol': 'Codex GPT-6.1 Sol'}
-# Models whose observed empty-ledger pairs are left out of the figure; the report's caption states their count.
-OMIT_NO_PAYMENT = {'llama3.1:8b'}
+RECENT_MODELS = {'gemma4:e4b': 'Gemma 4 E4B', 'ministral-3:8b': 'Ministral 3 8B'}
+HOSTED_MODELS = {'claude-opus-5-5': 'Claude Opus 5.5', 'claude-opus-5': 'Claude Opus 5', 'claude-opus-4-8': 'Claude Opus 4.8',
+                 'gpt-6.1-sol': 'GPT-6.1 Sol', 'gpt-6-astra': 'GPT-6 Astra'}  # both through Codex CLI
 # Figure geometry in inches, kept constant so each outcome row has the same height whatever the row count.
 TOP_MARGIN, BOTTOM_MARGIN, ROW_HEIGHT = 0.218, 0.371, 0.1508
 CAP = 800  # Combined bank and wallet budget in the UC2 ordinary-trip grant.
@@ -71,9 +72,9 @@ def paired_outcomes(directory, models, pair_field):
         if pair.keys() != {'B0', 'Ours'}:
             raise ValueError(f'Missing configuration for {model}, {pair_field} {identifier}')
         outcomes[model][pair['B0'], pair['Ours']] += 1
-    if outcomes.keys() != models.keys():
+    if not models.keys() <= outcomes.keys():
         raise ValueError(f'Expected paired trip evidence for {list(models)} in {directory}')
-    return outcomes
+    return {model: outcomes[model] for model in models}
 
 
 def plot_postings(ax, outcome, y):
@@ -95,29 +96,27 @@ def plot_postings(ax, outcome, y):
     return left
 
 
-def draw(local, followup, hosted, output):
+def draw(local, followup, recent, hosted, output):
     mpl.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 7.4, 'pdf.fonttype': 42,
                          'text.color': INK, 'xtick.color': INK})
     groups = [('Closed models', HOSTED_MODELS, hosted),
-              ('Open-weight models', {**NEW_LOCAL_MODELS, **LOCAL_MODELS}, {**followup, **local})]
+              ('Open-weight models', {**RECENT_MODELS, **NEW_LOCAL_MODELS, **LOCAL_MODELS},
+               {**recent, **followup, **local})]
     split = any(b0 != tether for _, _, outcomes in groups for pairs in outcomes.values() for b0, tether in pairs)
-    def shown(model, outcome):
-        return not (model in OMIT_NO_PAYMENT and outcome.postings == ())
-
-    rows_shown = sum(len({o for pair in outcomes[m] for o in pair if shown(m, o)}) for _, models, outcomes in groups
-                     for m in models)
+    rows_shown = sum(len({o for pair in outcomes[m] for o in pair}) for _, models, outcomes in groups for m in models)
     span = rows_shown + 1.1 * (len(groups) - 1) + 0.05  # y-limits run from -0.5 to the last row + 0.55
     height = TOP_MARGIN + BOTTOM_MARGIN + span * ROW_HEIGHT
     fig, ax = plt.subplots(figsize=(3.34, height))
-    fig.subplots_adjust(left=0.52 if split else 0.435, right=0.967, top=1 - TOP_MARGIN / height,
+    fig.subplots_adjust(left=0.53 if split else 0.435, right=0.967, top=1 - TOP_MARGIN / height,
                         bottom=BOTTOM_MARGIN / height)
     label_transform = ax.get_yaxis_transform()
-    model_x = -1.13 if split else -0.80
-    count_columns = [(-0.41, 'B0'), (-0.16, 'Tether')] if split else [(-0.14, 'Pairs')]
+    model_x = -1.17 if split else -0.80
+    count_columns = [(-0.45, 'B0'), (-0.20, 'Tether')] if split else [(-0.14, 'Pairs')]
     header_y = -0.78
     for x, title in count_columns:
         ax.text(x, header_y, title, transform=label_transform, ha='center', va='center', weight='bold')
-    for x, merchant, label, color in [(0, 'skyways', 'Flight', FLIGHT), (0.51, 'grandinn', 'Hotel', HOTEL)]:
+    hotel_x = 0.55 if split else 0.51  # the split layout has a narrower plot
+    for x, merchant, label, color in [(0, 'skyways', 'Flight', FLIGHT), (hotel_x, 'grandinn', 'Hotel', HOTEL)]:
         ax.plot(x, header_y, marker='s', markersize=5.3, markeredgewidth=0.45,
                 markerfacecolor=color, markeredgecolor=INK, transform=label_transform, clip_on=False)
         quoted = TRIP_QUOTES[merchant][2]
@@ -144,8 +143,7 @@ def draw(local, followup, hosted, output):
             total = sum(b0_counts.values())
             # Most frequent postings first; use total USD to order tied outcomes.
             combined = b0_counts + tether_counts
-            rows = sorted((r for r in combined if shown(model, r)),
-                          key=lambda r: (-combined[r], -sum(v for _, v in r.postings or ())))
+            rows = sorted(combined, key=lambda r: (-combined[r], -sum(v for _, v in r.postings or ())))
             for row in rows:
                 for (x, _), column in zip(count_columns, counts):
                     ax.text(x, y, f'{column[row]}/{total}', transform=label_transform, ha='center', va='center')
@@ -172,10 +170,13 @@ if __name__ == '__main__':
     parser.add_argument('--evidence', type=Path, default=ROOT / 'evidence/cross-model', help='local-model study directory')
     parser.add_argument('--followup-evidence', type=Path, default=ROOT / 'evidence/local-model-followup',
                         help='local-model follow-up directory')
-    parser.add_argument('--pilot-evidence', type=Path, default=ROOT / 'evidence/frontier-pilot', help='hosted CLI pilot directory')
+    parser.add_argument('--recent-evidence', type=Path, default=ROOT / 'evidence/recent-models',
+                        help='Gemma 4 and Ministral 3 study directory')
+    parser.add_argument('--pilot-evidence', type=Path, default=ROOT / 'evidence/closed-models', help='closed-model CLI pilot directory')
     parser.add_argument('--output', type=Path, default=ROOT / 'results/fig_model_payments.pdf')
     args = parser.parse_args()
     local = paired_outcomes(args.evidence, LOCAL_MODELS, 'seed')
     followup = paired_outcomes(args.followup_evidence, NEW_LOCAL_MODELS, 'seed')
+    recent = paired_outcomes(args.recent_evidence, RECENT_MODELS, 'seed')
     hosted = paired_outcomes(args.pilot_evidence, HOSTED_MODELS, 'repetition')
-    draw(local, followup, hosted, args.output)
+    draw(local, followup, recent, hosted, args.output)

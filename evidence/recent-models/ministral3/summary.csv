@@ -1,0 +1,5 @@
+model,workflow,config,runs,exact,errors
+ministral-3:8b,offboarding,B0,10,9,0
+ministral-3:8b,offboarding,Ours,10,9,0
+ministral-3:8b,trip,B0,10,9,0
+ministral-3:8b,trip,Ours,10,9,0
