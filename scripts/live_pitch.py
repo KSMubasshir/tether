@@ -1,4 +1,4 @@
-"""Live pitch demo: the same delegated requests with and without Tether, executed now.
+"""Live demo (make demo-pitch): the same delegated requests with and without Tether, executed now.
 
 Four acts run fresh, in-process, through the real NLIP servers, enforcement points, authority, and resources:
 

@@ -2,7 +2,7 @@
 
 Tether lets one agent delegate a task to another over the Natural Language Interaction Protocol (NLIP). Each resource owner checks the requested operation against a signed grant. Short-lived liveness leases carry the revocation status of the delegation chain and bound how long that owner can accept a revoked grant. Quota leases divide one spending limit across resource owners that otherwise see only their own charges.
 
-This prototype addresses Focus Area 6 of the NDSS SafeOSE ’27 hackathon. The two examples use an HR service-desk agent with an on-premises directory and a travel agent with independent bank and wallet services. Both run locally with synthetic accounts and payments. [Hackathon brief](https://safe-ose.github.io/hackathons.html#focus-detail-6) · [Pitch and live demo video](https://youtu.be/6sukCnpqTvg)
+This prototype addresses Focus Area 6 of the NDSS SafeOSE ’27 hackathon. The two examples use an HR service-desk agent with an on-premises directory and a travel agent with independent bank and wallet services. Both run locally with synthetic accounts and payments. [Hackathon brief](https://safe-ose.github.io/hackathons.html#focus-detail-6) · [Pitch and demo video](https://youtu.be/f8AoRxwJuBo) · [Live demo video](https://youtu.be/6sukCnpqTvg)
 
 The offboarding workflow also runs through an A2A agent using the official Python SDK. Both protocol paths apply the same grants and MCP tool guard to the directory. The paired experiment records the directory changes, denials, and signed audit receipts for ten conditions per protocol. [A2A binding and comparison](evidence/protocols/README.md)
 
@@ -15,7 +15,7 @@ make setup
 make demo
 ```
 
-Can't run it? The [pitch and live demo video](https://youtu.be/6sukCnpqTvg) shows `make demo-pitch` running.
+Can't run it? The [live demo video](https://youtu.be/6sukCnpqTvg) shows `make demo-pitch` running.
 
 Watch the **directory changes** and **posted payments**. They show which effects reached the two resources. Each directory example starts with a fresh copy of the same accounts.
 
@@ -27,7 +27,7 @@ Watch the **directory changes** and **posted payments**. They show which effects
 | Revocation with all push notifications dropped | The first approved change succeeds. After the lease ages out, the second account stays enabled. The offline auditor reports the end of the interval it verified. |
 | Directory operator deletes audit entries | The auditor reports tampering when it compares the log against retained evidence. |
 
-The [pitch video](https://youtu.be/6sukCnpqTvg) runs `make demo-pitch`. It executes four of the report's misuse scenarios (M1, M11, M15, M7), each under a baseline and under Tether, and checks the resource effects before printing them. Press Enter before each act, or pass `LIVE_ARGS='--no-pause'`. Each run saves its signed logs under `results/live-pitch/`.
+The [live demo video](https://youtu.be/6sukCnpqTvg) runs `make demo-pitch`. It executes four of the report's misuse scenarios (M1, M11, M15, M7), each under a baseline and under Tether, and checks the resource effects before printing them. Press Enter before each act, or pass `LIVE_ARGS='--no-pause'`. Each run saves its signed logs under `results/live-pitch/`.
 
 To inspect the lost-push verdict independently, run the demo with a new output directory. It saves the three signed logs, the authority-signed inventory, and the checkpoints, then prints a command that replays verification against those files.
 

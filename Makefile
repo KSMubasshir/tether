@@ -29,7 +29,7 @@ demo:
 demo-custom:
 	$(PY) -m focus6.demo $(DEMO_ARGS)
 
-# The demo in the pitch video: four misuse scenarios, each under a baseline and under Tether.
+# The live demo video runs this: four misuse scenarios, each under a baseline and under Tether.
 # Pauses before each act; LIVE_ARGS='--no-pause' for rehearsal, LIVE_ARGS='--act 2' for one act.
 demo-pitch:
 	$(PY) scripts/live_pitch.py $(LIVE_ARGS)
