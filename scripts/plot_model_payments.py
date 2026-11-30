@@ -16,9 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 # evidence/cross-model also holds Llama 3.1 8B records; the report does not plot them.
 LOCAL_MODELS = {'qwen3.5:4b': 'Qwen 3.5 4B'}
 NEW_LOCAL_MODELS = {'granite4.2:8b': 'Granite 4.2 8B', 'mimo-v2.6:9b': 'MiMo V2.6 9B'}
-RECENT_MODELS = {'gemma4:e4b': 'Gemma 4 E4B', 'ministral-3:8b': 'Ministral 3 8B'}
-HOSTED_MODELS = {'claude-opus-5-5': 'Claude Opus 5.5', 'claude-opus-5': 'Claude Opus 5', 'claude-opus-4-8': 'Claude Opus 4.8',
-                 'gpt-6.1-sol': 'GPT-6.1 Sol', 'gpt-6-astra': 'GPT-6 Astra'}  # both through Codex CLI
+# evidence/recent-models also holds Ministral 3 8B records; the report does not plot them.
+RECENT_MODELS = {'gemma4:e4b': 'Gemma 4 E4B'}
+# evidence/closed-models also holds Claude Opus 4.8 records; the report does not plot them.
+HOSTED_MODELS = {'claude-opus-5-5': 'Claude Opus 5.5', 'claude-opus-5': 'Claude Opus 5',
+                 'gpt-6.1-sol': 'GPT-6.1 Sol', 'gpt-6-astra': 'GPT-6 Astra'}  # GPT models through Codex CLI
 # Figure geometry in inches, kept constant so each outcome row has the same height whatever the row count.
 TOP_MARGIN, BOTTOM_MARGIN, ROW_HEIGHT = 0.218, 0.371, 0.1508
 CAP = 800  # Combined bank and wallet budget in the UC2 ordinary-trip grant.
@@ -171,7 +173,7 @@ if __name__ == '__main__':
     parser.add_argument('--followup-evidence', type=Path, default=ROOT / 'evidence/local-model-followup',
                         help='local-model follow-up directory')
     parser.add_argument('--recent-evidence', type=Path, default=ROOT / 'evidence/recent-models',
-                        help='Gemma 4 and Ministral 3 study directory')
+                        help='recent open-weight model study directory')
     parser.add_argument('--pilot-evidence', type=Path, default=ROOT / 'evidence/closed-models', help='closed-model CLI pilot directory')
     parser.add_argument('--output', type=Path, default=ROOT / 'results/fig_model_payments.pdf')
     args = parser.parse_args()
