@@ -4,7 +4,7 @@ eval-quick: RESULTS = results/quick
 endif
 RESULTS ?= results
 
-.PHONY: setup test demo demo-custom demo-distributed demo-protocols fetch evidence verify-deployments paper-figures
+.PHONY: setup test demo demo-custom demo-pitch demo-distributed demo-protocols fetch evidence verify-deployments paper-figures
 
 setup:
 	python3 -m venv .venv && .venv/bin/python -m pip install -e '.[dev]'
@@ -28,6 +28,11 @@ demo:
 # For example: make demo-custom DEMO_ARGS='--example travel --budget 1000'
 demo-custom:
 	$(PY) -m focus6.demo $(DEMO_ARGS)
+
+# The demo in the pitch video: four misuse scenarios, each under a baseline and under Tether.
+# Pauses before each act; LIVE_ARGS='--no-pause' for rehearsal, LIVE_ARGS='--act 2' for one act.
+demo-pitch:
+	$(PY) scripts/live_pitch.py $(LIVE_ARGS)
 
 demo-distributed:
 	$(PY) scripts/demo_distributed.py
