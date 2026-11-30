@@ -1,4 +1,4 @@
-# Hackathon requirements (summarised from the official page, fetched 2026-11-20)
+# Hackathon requirements (summarised from the official page, checked 2026-11-29)
 
 Source: https://safe-ose.github.io/hackathons.html. Re-check the page before submitting, since the details can change.
 
@@ -19,7 +19,7 @@ The page gives no example projects or extra deliverables for this area. The shar
 
 | Item | Date |
 |---|---|
-| Submission deadline | **2026-11-30 AoE** |
+| Submission deadline | **2026-12-04 AoE** (extended from November 30) |
 | Winner notification | 2027-01-20 |
 | Workshop (NDSS SafeOSE '27) | 2027-03-22, Seoul |
 

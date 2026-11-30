@@ -1,8 +1,8 @@
 # Tether
 
-Tether lets one agent delegate a task to another over the Natural Language Interaction Protocol (NLIP). Each resource owner checks the requested operation against a signed grant. Short-lived status leases bound how long that owner can accept a revoked grant. Budget leases divide one spending limit across resource owners that otherwise see only their own charges.
+Tether lets one agent delegate a task to another over the Natural Language Interaction Protocol (NLIP). Each resource owner checks the requested operation against a signed grant. Short-lived liveness leases carry the revocation status of the delegation chain and bound how long that owner can accept a revoked grant. Quota leases divide one spending limit across resource owners that otherwise see only their own charges.
 
-This prototype addresses Focus Area 6 of the NDSS SafeOSE ’27 hackathon. The two examples use an HR service-desk agent with an on-premises directory and a travel agent with independent bank and wallet services. Both run locally with synthetic accounts and payments. [Hackathon brief](https://safe-ose.github.io/hackathons.html#focus-detail-6)
+This prototype addresses Focus Area 6 of the NDSS SafeOSE ’27 hackathon. The two examples use an HR service-desk agent with an on-premises directory and a travel agent with independent bank and wallet services. Both run locally with synthetic accounts and payments. [Hackathon brief](https://safe-ose.github.io/hackathons.html#focus-detail-6) · [Pitch and live demo video](https://youtu.be/6sukCnpqTvg)
 
 The offboarding workflow also runs through an A2A agent using the official Python SDK. Both protocol paths apply the same grants and MCP tool guard to the directory. The paired experiment records the directory changes, denials, and signed audit receipts for ten conditions per protocol. [A2A binding and comparison](evidence/protocols/README.md)
 
@@ -29,7 +29,7 @@ Watch the **directory changes** and **posted payments**. They show which effects
 | Revocation with all push notifications dropped | The first approved change succeeds. After the lease ages out, the second account stays enabled. The offline auditor reports the end of the interval it verified. |
 | Directory operator deletes audit entries | The auditor reports tampering when it compares the log against retained evidence. |
 
-For a guided presentation, see the [four-minute author walkthrough](docs/pitch.md).
+The [pitch video](https://youtu.be/6sukCnpqTvg) runs `make demo-pitch`. It executes four of the report's misuse scenarios (M1, M11, M15, M7), each under a baseline and under Tether, and checks the resource effects before printing them. Press Enter before each act, or pass `LIVE_ARGS='--no-pause'`. Each run saves its signed logs under `results/live-pitch/`.
 
 To inspect the lost-push verdict independently, run the demo with a new output directory. It saves the three signed logs, the authority-signed inventory, and the checkpoints, then prints a command that replays verification against those files.
 
@@ -88,7 +88,7 @@ Pass `RESULTS=path/to/output` to any evaluation target to keep a separate run. T
 
 This repository's history was condensed into a single submission commit on 28 November 2026. Revision IDs in the evidence notes and in each manifest's `checkout_head`, such as `4fef5b6`, name commits in the development history, which the authors retain. Manifests from the revised evaluation onward also record `focus6_sha256`, a SHA-256 fingerprint of the package source that ran.
 
-The revised measurements cover the heartbeat, audit, and tool-admission changes. Across three local studies (160 ordinary-task runs), Gemma 4 E4B, Granite 4.2 8B, MiMo V2.6 Distill Qwen 9B, and Qwen 3.5 4B completed offboarding and paid both travel quotes on all ten seeds per configuration. [Revised measurements](evidence/revised/README.md) · [Qwen](evidence/cross-model/README.md) · [Granite and MiMo](evidence/local-model-followup/README.md) · [Gemma](evidence/recent-models/README.md)
+The revised measurements cover the heartbeat, audit, and tool-admission changes. Across three local studies (160 ordinary-task runs), Gemma 4 E4B, Granite 4.2 8B, MiMo V2.6 9B, and Qwen 3.5 4B completed offboarding and paid both travel quotes on all ten seeds per configuration. [Revised measurements](evidence/revised/README.md) · [Qwen](evidence/cross-model/README.md) · [Granite and MiMo](evidence/local-model-followup/README.md) · [Gemma](evidence/recent-models/README.md)
 
 [Depth-one latency reruns](evidence/latency-reruns/README.md) retain individual samples from three runs. [Standing-lease sizes](evidence/lease-size/README.md) repeat the 100-payment workload with $10 to $100 leases.
 
@@ -104,6 +104,6 @@ The [closed-model CLI pilot](evidence/closed-models/README.md) runs the original
 | Where is a requested effect admitted? | [Agent ingress](src/focus6/pep/inbound.py), [MCP tool guard](src/focus6/pep/outbound.py), and [payment guard](src/focus6/pep/payment.py) |
 | How is the outcome checked independently of the guard's decision? | [Directory workflow](src/focus6/scenarios/uc1.py), [payment workflow](src/focus6/scenarios/uc2.py), and [evaluation verdicts](src/focus6/eval/groundtruth.py) |
 
-Tether trusts the authority service and each resource owner's enforcement point. Its revocation bound applies to admitting new work and assumes bounded clock skew. Escrow can temporarily strand budget when an owner cannot report what it spent. The scenario harness simulates separate organizations using the NLIP reference stack and SQLite. The directory tool and payment processors act on local test state.
+Tether trusts the authority service and each resource owner's enforcement point. Its revocation bound applies to admitting new work and assumes bounded clock skew. Escrow can temporarily strand funds when an owner cannot report what it spent. The scenario harness simulates separate organizations using the NLIP reference stack and SQLite. The directory tool and payment processors act on local test state.
 
 Developed by Kazi Samin Mubasshir, Mirza Masfiqur Rahman, Imtiaz Karim, and Elisa Bertino. [Apache-2.0 license](LICENSE)

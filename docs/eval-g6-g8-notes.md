@@ -1,5 +1,7 @@
 # G6–G8 evaluation notes
 
+> Historical milestone notes from development. The [README](../README.md) and the report describe the current system. The report calls status and budget leases *liveness* and *quota* leases.
+
 ## Conservation
 
 `python -m focus6.eval.conservation` runs named fault trials for Ours, B4,

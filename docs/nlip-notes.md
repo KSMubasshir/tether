@@ -1,5 +1,7 @@
 # NLIP notes relevant to Focus Area 6
 
+> Background notes taken from the NLIP standards before the design was settled. The report and the [README](../README.md) describe the design Tether implements.
+
 Read from the standards in `references/specs/` and the nlip-project repos in `third_party/nlip/`.
 These are facts for the design discussion, not design decisions.
 

@@ -3,7 +3,7 @@ requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "safeose-focus6"            # working name — rename once the design is settled
+name = "safeose-focus6"
 version = "0.0.1"
 description = "NDSS SafeOSE'27 hackathon, Focus Area 6: single-agent access control and cross-agent privilege delegation for NLIP agents"
 readme = "README.md"

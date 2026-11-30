@@ -1,6 +1,8 @@
 # Slice 1: library and tests
 
-This slice implements the library portions of plan §§5.2–5.6 and 5.8. The authority uses SQLite WAL and `BEGIN IMMEDIATE` to serialize registrations, revocations, issuance, escrow and settlement. A resource server has its own durable debit/outbox database and fences a lease before signing its final receipt.
+> Historical milestone notes from development. The [README](../README.md) and the report describe the current system. The report calls status and budget leases *liveness* and *quota* leases.
+
+This slice implements the library for grants and registration, enforcement points, the authority service, liveness and budget leases, and policy conflicts (report §§4.1–4.5). The authority uses SQLite WAL and `BEGIN IMMEDIATE` to serialize registrations, revocations, issuance, escrow and settlement. A resource server has its own durable debit/outbox database and fences a lease before signing its final receipt.
 
 ## Module and API map
 
@@ -49,7 +51,7 @@ Names refer to `tests/test_slice1.py` and `tests/test_slice1_followup.py`.
 
 ## Design limits and slice 2
 
-Policy witness search enumerates representative pattern and scalar boundaries and validates every reported witness with runtime predicates. As plan §5.8 states, witnesses are sound examples rather than proof of complete conflict detection. Analysis rejects unsupported values and searches exceeding its complexity limit rather than silently accepting those inputs. Python's JSON encoder is deterministic for this implementation but is not a cross-language RFC 8785 implementation; interoperability needs a shared canonicalization profile. Signed receipts include amount and unit as described above. The in-memory ledger remains only for the draft-compatible baseline and is not the durable escrow path.
+Policy witness search enumerates representative pattern and scalar boundaries and validates every reported witness with runtime predicates. Witnesses are sound examples rather than proof of complete conflict detection. Analysis rejects unsupported values and searches exceeding its complexity limit rather than silently accepting those inputs. Python's JSON encoder is deterministic for this implementation but is not a cross-language RFC 8785 implementation; interoperability needs a shared canonicalization profile. Signed receipts include amount and unit as described above. The in-memory ledger remains only for the draft-compatible baseline and is not the durable escrow path.
 
 The slice does not implement HTTP endpoints, NLIP middleware, task contexts, postcards, the auditor, agents or scenarios; those remain for subsequent slices. The existing HTTP smoke test was verified by the lead outside the sandbox and is excluded here because its AnyIO portal hangs inside the sandbox.
 

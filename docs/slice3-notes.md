@@ -1,5 +1,7 @@
 # Slice 3: UC2, baselines on the full workflows, evaluation harness
 
+> Historical milestone notes from development. The [README](../README.md) and the report describe the current system. The report calls status and budget leases *liveness* and *quota* leases.
+
 ## What slice 3 adds
 
 - **Durable use caps.** `max_uses` is a cumulative budget unit (`uses`). Use-capped tools go through a standing budget
