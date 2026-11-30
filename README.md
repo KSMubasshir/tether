@@ -15,9 +15,7 @@ make setup
 make demo
 ```
 
-Can't run it? [Watch the recorded run](docs/recorded-run/tether-demo.mp4) (75-second MP4). It shows these commands and the deployment checks, and the [transcript](docs/recorded-run/transcript.txt) has the full output.
-
-[![Still from the recorded run of make demo](docs/recorded-run/tether-demo-still.png)](docs/recorded-run/tether-demo.mp4)
+Can't run it? The [pitch and live demo video](https://youtu.be/6sukCnpqTvg) shows `make demo-pitch` running.
 
 Watch the **directory changes** and **posted payments**. They show which effects reached the two resources. Each directory example starts with a fresh copy of the same accounts.
 
